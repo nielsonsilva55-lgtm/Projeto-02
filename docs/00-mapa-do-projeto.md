@@ -38,7 +38,7 @@
 ## Fase 3: Fórmula do roteiro (o "como contar")
 | Passo | O que decidir | Opções / observações | Status |
 |---|---|---|---|
-| 12 | **Estrutura do arco** | 3 partes: injustiça → descoberta → karma; 65–90 s cada; o que acontece em cada segundo | 🟡 3 partes aprovadas como ideia |
+| 12 | **Estrutura do arco** | 3 partes: injustiça → descoberta → karma; 65–90 s cada; o que acontece em cada segundo | 🟡 proposta em `docs/04-formula-arco.md`, aguardando ajustes |
 | 13 | **Gatilhos e regras** | O que prende (injustiça, ironia dramática, objeto plantado) e o que evitar (pedir comentário, política, marcas reais, violência, cara infantil) | ⬜ |
 | 14 | **Banco de histórias** | Lista de 10–20 ideias de arcos: as suas e as minhas | ⬜ |
 | 15 | **Modelo de roteiro** | Formato padrão (já existe a base em JSON) + "skill" de roteiro para acelerar | ⬜ |
