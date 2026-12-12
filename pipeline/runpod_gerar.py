@@ -18,7 +18,7 @@ HEAD = {"Authorization": f"Bearer {os.environ.get('RUNPOD_API_KEY', 'proxy-injec
 LOCK = threading.Lock()
 
 
-def rodar(endpoint, entrada, limite=900):
+def rodar(endpoint, entrada, limite=2400):
     r = requests.post(f"{BASE}/{endpoint}/run", headers=HEAD, json={"input": entrada}, timeout=60)
     if r.status_code >= 300:
         raise RuntimeError(f"{endpoint}: HTTP {r.status_code} {r.text[:300]}")

@@ -1,0 +1,77 @@
+{
+  "ref_sheila": {
+    "url": "https://image.runpod.ai/seedream-v4-t2i/f6c6cf69708a499f8d69c7c294fdc982/result.jpeg",
+    "arquivo": "gerado/ref_sheila.png",
+    "custo": 0.027
+  },
+  "ref_joao": {
+    "url": "https://image.runpod.ai/seedream-v4-t2i/28a54386977243f2845e7736f1a17ba2/result.jpeg",
+    "arquivo": "gerado/ref_joao.png",
+    "custo": 0.027
+  },
+  "ref_bia": {
+    "url": "https://image.runpod.ai/seedream-v4-t2i/73009c8a81f54ade82515fcccdb8c84d/result.jpeg",
+    "arquivo": "gerado/ref_bia.png",
+    "custo": 0.027
+  },
+  "voz_02_0": {
+    "url": "https://d2h7xmz5gqybh9.cloudfront.net/output/202612121810-0fba26ba-5016-4780-bb23-1b7771d06ef8.mp3",
+    "arquivo": "gerado/voz_02_0.mp3",
+    "custo": 0.0027
+  },
+  "voz_03_1": {
+    "url": "https://d2h7xmz5gqybh9.cloudfront.net/output/202612121810-773a2127-71bc-4a04-8105-43bf36a6832a.mp3",
+    "arquivo": "gerado/voz_03_1.mp3",
+    "custo": 0.00055
+  },
+  "voz_03_2": {
+    "url": "https://d2h7xmz5gqybh9.cloudfront.net/output/202612121810-15321a6b-dd2d-4aaf-9191-440105ee9b14.mp3",
+    "arquivo": "gerado/voz_03_2.mp3",
+    "custo": 0.0004
+  },
+  "voz_01_0": {
+    "url": "https://d2h7xmz5gqybh9.cloudfront.net/output/202612121810-7deabd4f-a650-4e8d-9e19-dc7e090178bd.mp3",
+    "arquivo": "gerado/voz_01_0.mp3",
+    "custo": 0.0034000000000000002
+  },
+  "voz_04_0": {
+    "url": "https://d2h7xmz5gqybh9.cloudfront.net/output/202612121811-8835b39c-33ff-4b76-beff-293fd871c71c.mp3",
+    "arquivo": "gerado/voz_04_0.mp3",
+    "custo": 0.00255
+  },
+  "voz_03_0": {
+    "url": "https://d2h7xmz5gqybh9.cloudfront.net/output/202612121811-edb5ce9c-72fb-48e8-b05f-29b982774c09.mp3",
+    "arquivo": "gerado/voz_03_0.mp3",
+    "custo": 0.00185
+  },
+  "voz_05_0": {
+    "url": "https://d2h7xmz5gqybh9.cloudfront.net/output/202612121811-7d749d2f-01a6-4bd2-acfe-5f17fcfb37d0.mp3",
+    "arquivo": "gerado/voz_05_0.mp3",
+    "custo": 0.0033500000000000005
+  },
+  "cena_03": {
+    "url": "https://image.runpod.ai/google-nano-banana-2-edit/fa6dc9a40f3f4464a5317a8c88e84fd9/result.png",
+    "arquivo": "gerado/cena_03.png",
+    "custo": 0.0875
+  },
+  "cena_01": {
+    "url": "https://image.runpod.ai/google-nano-banana-2-edit/6650a857502c4c6882ae4a34f887411a/result.png",
+    "arquivo": "gerado/cena_01.png",
+    "custo": 0.0875
+  },
+  "cena_04": {
+    "url": "https://image.runpod.ai/google-nano-banana-2-edit/0d50091dc22c4591869ab4f75d0509a7/result.png",
+    "arquivo": "gerado/cena_04.png",
+    "custo": 0.0875
+  },
+  "cena_05": {
+    "url": "https://image.runpod.ai/google-nano-banana-2-edit/e65fff45f5a248f498e247fd90df3345/result.png",
+    "arquivo": "gerado/cena_05.png",
+    "custo": 0.0875
+  },
+  "cena_02": {
+    "url": "https://image.runpod.ai/google-nano-banana-2-edit/efa83711ec0e4ca39a018eec1ed301d4/result.png",
+    "arquivo": "gerado/cena_02.png",
+    "custo": 0.0875
+  }
+}
