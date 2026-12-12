@@ -1,6 +1,6 @@
 # Passo 12: estrutura do arco de 3 partes
 
-> 🟡 **Proposta (rascunho), aguardando os ajustes do dono.** Baseada na análise da referência e na pesquisa (`reports/Novelinhas com IA que viralizam.md`).
+> ✅ **Estrutura base aprovada para os primeiros testes** (o dono quer testar e medir o que performa melhor). Baseada na análise da referência e na pesquisa (`reports/Novelinhas com IA que viralizam.md`).
 > Decisões que valem aqui: elenco fixo e histórias soltas · arcos de 3 partes (injustiça → descoberta → karma) · drama com humor como base, suspense de vez em quando.
 
 ## Regras gerais (valem para todo arco)
@@ -20,11 +20,14 @@
 ### Parte 1: INJUSTIÇA (~70 s)
 | Tempo | Momento | O que acontece | Função |
 |---|---|---|---|
-| 0–3 s | **Gancho** | O vilão já em ação: a frase ou a imagem da injustiça logo no primeiro segundo | Ninguém passa o vídeo |
+| 0–4 s | **Gancho (modelo B: "começar pelo fim")** | Abre no **momento mais chocante da própria parte 1** (ex.: a vilã gritando na festa) → cartão "3 DIAS ANTES…" | Ninguém passa o vídeo: o público fica para entender como chegou ali |
 | 3–15 s | **Quem é a vítima** | O que ela ama ou sonha (o "objeto plantado": dinheiro guardado, bolo, vestido, emprego…) | Criar carinho |
 | 15–45 s | **Escalada** | 2–3 humilhações que vão piorando + **1 respiro cômico** (a vó ou o fofoqueiro reage) | Raiva + leveza |
 | 45–60 s | **A pista** | Um detalhe que **o público vê e a vítima não** (ironia dramática) | Vira a descoberta na parte 2 |
-| 60–70 s | **Golpe + corte** | O pior momento; corta na frase ou no olhar → "PARTE 2" | Vontade de ver a próxima |
+| 60–70 s | **Golpe + corte** | A história alcança a cena do começo e **vai um pouco além**; corta na frase ou no olhar → "PARTE 2" | Vontade de ver a próxima |
+
+> 💡 **Custo zero a mais:** a abertura do modelo B **reaproveita um trecho do clipe do clímax**. Não precisa gerar cena nova.
+> ⚠️ A abertura mostra o auge da **parte 1**, nunca o karma da parte 3, para não estragar o final.
 
 ### Parte 2: DESCOBERTA (~70 s)
 | Tempo | Momento | O que acontece | Função |
@@ -64,7 +67,20 @@ O suspense gera **palpite nos comentários de forma natural**, sem a gente pedir
 
 ---
 
-## Em aberto (decisões do dono)
-- [ ] A estrutura bate com o que você imagina? O que mudaria?
-- [ ] Gancho inicial: **(a)** começar direto na injustiça ou **(b)** começar pelo momento mais chocante e voltar ("3 dias antes…")?
-- [ ] O karma é sempre na parte 3, ou alguns arcos podem ter 4 partes quando a história render?
+## Decisões do dono
+- [x] Estrutura base aprovada para começar; vamos **testar e ajustar pelo desempenho**.
+- [x] Gancho inicial da parte 1: **modelo B ("começar pelo fim" + "3 dias antes…")** nos primeiros arcos.
+- [ ] O karma é sempre na parte 3, ou alguns arcos podem ter 4 partes quando a história render? (decidir com os testes)
+
+## Plano de testes (depois de publicar os primeiros arcos)
+Mudar **uma coisa por vez** e comparar estes números de cada plataforma:
+- **Retenção nos 3 primeiros segundos:** mede o gancho.
+- **% que assiste até o fim:** mede o ritmo e o roteiro.
+- **Comentários a cada mil views** e **compartilhamentos:** medem a emoção.
+
+| Teste | Variante 1 | Variante 2 |
+|---|---|---|
+| Gancho da parte 1 | **B: começar pelo fim** (padrão inicial) | A: direto na injustiça |
+| Duração da parte | ~65 s | ~85 s |
+| Tom do arco | drama com humor | suspense "quem foi?" |
+| Karma | cômico (vergonha) | mais dramático (perda) |
