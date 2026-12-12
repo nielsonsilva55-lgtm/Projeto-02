@@ -1,0 +1,78 @@
+{
+  "serie": "A MADRASTA",
+  "episodio": "EP. 1",
+  "estilo": "3D animated cartoon movie still, stylized characters with big expressive eyes and soft rounded features, smooth subsurface-scattering skin, cinematic warm lighting with soft shadows, shallow depth of field, highly detailed environment of a simple Brazilian working-class home (exposed brick, worn furniture, tiled floor), rich colors, vertical composition with the characters centered and full action in the middle of the frame, no text, no watermark, no logos",
+  "personagens": {
+    "sheila": {
+      "descricao": "Sheila, the stepmother, 35-year-old Brazilian woman, light tan skin, platinum blonde straight hair with visible dark roots tied in a high ponytail, thin arched eyebrows, smug expression, big gold hoop earrings, long red acrylic nails, hot pink fitted top, white jeans shorts, white flip-flops",
+      "voz": "coral",
+      "instrucao_voz": "Fale em português do Brasil com sotaque carioca. Mulher de 35 anos, debochada, arrogante e fria, com um sorriso irônico na voz. Ritmo rápido de novela."
+    },
+    "bia": {
+      "descricao": "Bia, 15-year-old Brazilian girl, warm brown skin, big voluminous dark curly hair, large sad brown eyes, small freckles, lilac oversized t-shirt, faded denim shorts, barefoot or worn sneakers",
+      "voz": "sage",
+      "instrucao_voz": "Fale em português do Brasil. Adolescente de 15 anos, voz jovem e delicada, emocionada, com a voz embargada de choro contido."
+    },
+    "joao": {
+      "descricao": "Seu João, 60-year-old pawn shop owner, bald with a grey mustache, reading glasses on the tip of his nose, beige button shirt",
+      "voz": "ash",
+      "instrucao_voz": "Fale em português do Brasil. Homem de 60 anos, comerciante, tom seco e desconfiado."
+    }
+  },
+  "cenas": [
+    {
+      "id": 1,
+      "duracao_min": 6,
+      "personagens": ["sheila"],
+      "imagem": "Sheila lounging on a worn brown sofa in a small brick-walled living room, legs crossed, holding a smartphone, looking straight at the viewer with a smug triumphant smile, late afternoon warm light from a small window",
+      "movimento": "zoom_in",
+      "falas": [
+        {"personagem": "sheila", "texto": "Teu pai viajou a trabalho. Então agora quem manda nessa casa sou eu."}
+      ]
+    },
+    {
+      "id": 2,
+      "duracao_min": 6,
+      "personagens": ["bia"],
+      "imagem": "Bia sitting on a simple single bed in a tiny bedroom at night, holding a delicate gold necklace with a small heart pendant in her open hands, an old framed photo of a smiling woman on the nightstand, a small wooden jewelry box open beside her, soft lamp light, teary eyes",
+      "movimento": "zoom_in_lento",
+      "falas": [
+        {"personagem": "bia", "texto": "Mãe, essa corrente é a única coisa que sobrou de você."}
+      ]
+    },
+    {
+      "id": 3,
+      "duracao_min": 6,
+      "personagens": ["sheila", "joao"],
+      "imagem": "Inside a small cluttered pawn shop with a glass counter, Sheila leaning on the counter handing the same delicate gold necklace with a small heart pendant to Seu João behind the counter, who examines it with a jeweler loupe, shelves with old watches and electronics behind, fluorescent light",
+      "movimento": "pan_direita",
+      "falas": [
+        {"personagem": "sheila", "texto": "Quanto o senhor me dá nessa corrente?"},
+        {"personagem": "joao", "texto": "Oitocentos."},
+        {"personagem": "sheila", "texto": "Fechado."}
+      ]
+    },
+    {
+      "id": 4,
+      "duracao_min": 6,
+      "personagens": ["bia"],
+      "imagem": "Bia kneeling on the bedroom floor in shock, holding the small wooden jewelry box open and EMPTY toward the viewer, mouth open, tears streaming, dramatic cold blue moonlight from the window, same bedroom as before",
+      "movimento": "zoom_in_rapido",
+      "sfx": "impacto",
+      "falas": [
+        {"personagem": "bia", "texto": "Não... não, não, não. Cadê a corrente da minha mãe?"}
+      ]
+    },
+    {
+      "id": 5,
+      "duracao_min": 6,
+      "personagens": ["sheila", "bia"],
+      "imagem": "Living room with brick walls, Sheila in the foreground showing off a brand new shiny gold sequin dress on a hanger and shopping bags, smug cruel smile, while Bia stands in the background doorway crying with clenched fists, dramatic contrast lighting",
+      "movimento": "zoom_out",
+      "falas": [
+        {"personagem": "sheila", "texto": "Corrente velha não enche barriga, garota. Vai chorar no teu quarto."}
+      ],
+      "final": "CONTINUA..."
+    }
+  ]
+}
