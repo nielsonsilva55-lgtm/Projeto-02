@@ -121,12 +121,17 @@ def main():
         "Style: Fim,Montserrat Black,110,&H0000E5FF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,2,0,1,8,5,5,60,60,0,1",
         "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
     ]
+    eventos = []
     for b in blocos(legendas):
         for i, (p, s, e) in enumerate(b):
             fim = b[i + 1][1] if i + 1 < len(b) else e + 0.12
             txt = " ".join((f"{{\\c{AMARELO}}}" if j == i else f"{{\\c{BRANCO}}}") + q.upper()
                            for j, (q, _, _) in enumerate(b))
-            ass.append(f"Dialogue: 0,{ts(s)},{ts(fim)},Leg,,0,0,0,,{txt}")
+            eventos.append([s, fim, txt])
+    for i, ev in enumerate(eventos):           # nunca duas legendas na tela ao mesmo tempo
+        if i + 1 < len(eventos):
+            ev[1] = min(ev[1], eventos[i + 1][0])
+        ass.append(f"Dialogue: 0,{ts(ev[0])},{ts(ev[1])},Leg,,0,0,0,,{ev[2]}")
     ass.append(f"Dialogue: 0,{ts(0)},{ts(2.6)},Topo,,0,0,0,,{{\\fad(150,300)}}{rot['serie']}  •  {rot['episodio']}")
     ass.append(f"Dialogue: 0,{ts(t + 0.1)},{ts(total)},Fim,,0,0,0,,{{\\fad(200,0)}}CONTINUA...\\N{{\\fs64\\c{BRANCO}}}PARTE 2 AMANHÃ")
     (tmp / "leg.ass").write_text("\n".join(ass) + "\n")

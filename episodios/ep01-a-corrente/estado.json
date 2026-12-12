@@ -73,5 +73,30 @@
     "url": "https://image.runpod.ai/google-nano-banana-2-edit/efa83711ec0e4ca39a018eec1ed301d4/result.png",
     "arquivo": "gerado/cena_02.png",
     "custo": 0.0875
+  },
+  "video_03": {
+    "url": "https://image.runpod.ai/google-veo3.1-fast-i2v/422de6576f104efb903ba4cf14b0d788/result.mp4",
+    "arquivo": "gerado/video_03.mp4",
+    "custo": 0.6
+  },
+  "video_01": {
+    "url": "https://image.runpod.ai/infinitetalk/4232ea2e8956448c9316f8ad71a8b94b/result.mp4",
+    "arquivo": "gerado/video_01.mp4",
+    "custo": 0.25
+  },
+  "video_02": {
+    "url": "https://image.runpod.ai/infinitetalk/7e3b5893471644f69a9858bc5d6108d2/result.mp4",
+    "arquivo": "gerado/video_02.mp4",
+    "custo": 0.25
+  },
+  "video_04": {
+    "url": "https://image.runpod.ai/infinitetalk/5840dea3d3a847e5a59517fd02b6bcdd/result.mp4",
+    "arquivo": "gerado/video_04.mp4",
+    "custo": 0.25
+  },
+  "video_05": {
+    "url": "https://image.runpod.ai/infinitetalk/afc0a7b8fd3d455a8ec4c47dc8f90a71/result.mp4",
+    "arquivo": "gerado/video_05.mp4",
+    "custo": 0.25
   }
 }
