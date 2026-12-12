@@ -24,7 +24,7 @@
 | 3 | **Público** | Mulheres 25–55 · jovens · religioso · amplo | ✅ Amplo |
 | 4 | **Nicho / formato** | A) Novela de bairro · B) O Disfarce (karma) · C) Novelão diário · D) Bichos | ✅ **Elenco fixo + histórias soltas em arcos de 3 partes.** Base inicial no bairro (🟡 provisória), expansível para outros lugares |
 | 5 | **Universo / "pele"** | Humanos estilizados · objetos/bichos personificados (Padaria, Quintal da Vó, Festa, Casa, Caramelos) · estilo próprio (crochê, massinha) | ⬜ aguardando a parte gráfica do dono · ideias em `docs/03-ideias-identidade.md` |
-| 6 | **Tom das histórias** | Drama puro · drama com humor · suspense ("quem foi?") · mistura | ⬜ |
+| 6 | **Tom das histórias** | Drama puro · drama com humor · suspense ("quem foi?") · mistura | ✅ **Drama com humor como base + arcos de suspense de vez em quando** |
 
 ## Fase 2: Identidade (a "cara" do canal)
 | Passo | O que decidir | Opções / observações | Status |
@@ -69,4 +69,4 @@
 
 ---
 
-### 👉 Próximo passo: **Passo 6, tom das histórias** (o Passo 5 espera a parte gráfica)
+### 👉 Próximo passo: **Passo 12, estrutura detalhada do arco** (os Passos 5 e 7–11 dependem da parte gráfica do dono; a Fase 3 não depende)
