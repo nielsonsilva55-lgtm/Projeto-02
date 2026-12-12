@@ -39,7 +39,7 @@
 | Passo | O que decidir | Opções / observações | Status |
 |---|---|---|---|
 | 12 | **Estrutura do arco** | 3 partes: injustiça → descoberta → karma; 65–90 s cada; o que acontece em cada segundo | ✅ estrutura base aprovada (gancho "começar pelo fim") · plano de testes em `docs/04-formula-arco.md` |
-| 13 | **Gatilhos e regras** | O que prende (injustiça, ironia dramática, objeto plantado) e o que evitar (pedir comentário, política, marcas reais, violência, cara infantil) | ⬜ |
+| 13 | **Gatilhos e regras** | O que prende (injustiça, ironia dramática, objeto plantado) e o que evitar (pedir comentário, política, marcas reais, violência, cara infantil) | 🟡 rascunho em `docs/05-gatilhos-regras.md` |
 | 14 | **Banco de histórias** | Lista de 10–20 ideias de arcos: as suas e as minhas | ⬜ |
 | 15 | **Modelo de roteiro** | Formato padrão (já existe a base em JSON) + "skill" de roteiro para acelerar | ⬜ |
 
