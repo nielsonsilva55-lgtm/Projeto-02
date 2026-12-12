@@ -1,0 +1,72 @@
+# 🗺️ Mapa do projeto: do zero até a produção
+
+> **Como usar:** seguimos **um passo por vez**, de cima para baixo. Cada passo diz o que decidir e as opções principais. Só gastamos crédito (Runpod) na Fase 6.
+>
+> Legenda: ✅ decidido · 🟡 em andamento / provisório · ⬜ pendente
+
+---
+
+## Fase 0: Base técnica e conhecimento (já feito)
+| Passo | O que foi feito | Status | Onde está |
+|---|---|---|---|
+| 0.1 | Análise do vídeo de referência | ✅ | `docs/01-analise-video-referencia.md` |
+| 0.2 | Teste técnico: piloto "A Madrasta" (28 s, US$ 2,13) | ✅ | `episodios/ep01-a-corrente/` |
+| 0.3 | Pesquisa de mercado: o que viraliza, quanto paga, riscos | ✅ | `reports/Novelinhas com IA que viralizam.md` |
+| 0.4 | Controle de gastos | ✅ | `docs/custos.md` |
+
+---
+
+## Fase 1: Direção do canal (o "quê" e o "para quem")
+| Passo | O que decidir | Opções principais | Status |
+|---|---|---|---|
+| 1 | **Objetivo** | Monetização · vendas · os dois · testar | ✅ Monetização |
+| 2 | **Plataformas** | YouTube, TikTok, Instagram/Facebook, Kwai | ✅ Todas |
+| 3 | **Público** | Mulheres 25–55 · jovens · religioso · amplo | ✅ Amplo |
+| 4 | **Nicho / formato** | A) Novela de bairro · B) O Disfarce (karma) · C) Novelão diário · D) Bichos | 🟡 **A, preferida, a confirmar** |
+| 5 | **Universo / "pele"** | Humanos estilizados · objetos/bichos personificados (Padaria, Quintal da Vó, Festa, Casa, Caramelos) · estilo próprio (crochê, massinha) | ⬜ ideias em `docs/03-ideias-identidade.md` |
+| 6 | **Tom das histórias** | Drama puro · drama com humor · suspense ("quem foi?") · mistura | ⬜ |
+
+## Fase 2: Identidade (a "cara" do canal)
+| Passo | O que decidir | Opções / observações | Status |
+|---|---|---|---|
+| 7 | **Nome do canal e da série** | Nome curto, fácil de buscar, livre como @ nas 4 plataformas | ⬜ |
+| 8 | **Identidade visual** | Estilo de arte, cores, logo, vinheta de abertura, capa, fonte e cor da legenda | ⬜ (o dono está desenvolvendo a parte gráfica) |
+| 9 | **Elenco fixo** ("bíblia" dos personagens) | Nome, personalidade, visual, figurino fixo, voz, bordão de cada um | ⬜ |
+| 10 | **Cenários fixos** (o "mapa do bairro") | Ex.: casa da família, padaria, salão, feira, escola, igreja/praça, mansão do rico | ⬜ |
+| 11 | **Vozes e narração** | Só diálogo · narrador + diálogo. Provedor: Minimax (Runpod) · Gemini · outro. Teste de vozes antes | ⬜ (o dono não gostou da narração do piloto) |
+
+## Fase 3: Fórmula do roteiro (o "como contar")
+| Passo | O que decidir | Opções / observações | Status |
+|---|---|---|---|
+| 12 | **Estrutura do arco** | 3 partes: injustiça → descoberta → karma; 65–90 s cada; o que acontece em cada segundo | 🟡 3 partes aprovadas como ideia |
+| 13 | **Gatilhos e regras** | O que prende (injustiça, ironia dramática, objeto plantado) e o que evitar (pedir comentário, política, marcas reais, violência, cara infantil) | ⬜ |
+| 14 | **Banco de histórias** | Lista de 10–20 ideias de arcos: as suas e as minhas | ⬜ |
+| 15 | **Modelo de roteiro** | Formato padrão (já existe a base em JSON) + "skill" de roteiro para acelerar | ⬜ |
+
+## Fase 4: Planejamento da produção (ainda sem gastar)
+| Passo | O que decidir | Opções / observações | Status |
+|---|---|---|---|
+| 16 | **Ferramentas de cada etapa** | Imagem (Nano Banana) · animação (InfiniteTalk / Veo / outra) · voz · trilha | 🟡 testadas no piloto |
+| 17 | **Qualidade x custo** | 480p barato · 720p/1080p mais caro; quantas cenas animadas por episódio | ⬜ |
+| 18 | **Orçamento** | Teto mensal, custo-alvo por episódio, quanto aguentar sem receita (~90 dias) | ⬜ |
+| 19 | **Trilha e efeitos** | Biblioteca grátis (YouTube, Pixabay) ou paga (Epidemic) | ⬜ |
+
+## Fase 5: Preparação para publicar
+| Passo | O que fazer | Observações | Status |
+|---|---|---|---|
+| 20 | **Criar as contas** | Mesmo nome e foto nas 4 plataformas; bio; marcar "não é para crianças"; rótulo de IA | ⬜ |
+| 21 | **Calendário** | Quantos episódios por semana e em que horários | ⬜ |
+| 22 | **Padrão de título, capa e hashtags** | Por plataforma | ⬜ |
+| 23 | **Metas dos primeiros 90 dias** | Quem passa dos 3 primeiros segundos, quem assiste até o fim, comentários por mil views | ⬜ |
+| 24 | **Compilações longas no YouTube** | Juntar cada arco num vídeo longo | ⬜ |
+
+## Fase 6: Produção de verdade (aqui começa o gasto)
+| Passo | O que fazer | Status |
+|---|---|---|
+| 25 | Produzir o **Arco 1** (3 partes) | ⬜ |
+| 26 | Revisar juntos e ajustar (vozes, ritmo, visual) | ⬜ |
+| 27 | Publicar, medir e ajustar; depois repetir com o próximo arco | ⬜ |
+
+---
+
+### 👉 Próximo passo: **Passo 4, confirmar o nicho/formato**

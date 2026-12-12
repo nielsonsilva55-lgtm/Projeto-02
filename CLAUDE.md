@@ -5,8 +5,16 @@
 - O usuário fala português (Brasil) e costuma mandar mensagens por áudio: "HomePod" quase sempre quer dizer **Runpod**.
 - Nunca peça chaves no chat: use o formulário seguro de credenciais.
 
+## Como trabalhamos
+- **Devagar, um passo por vez**, seguindo `docs/00-mapa-do-projeto.md`. Atualize o status do mapa a cada decisão.
+- Conversa **só pelo chat**: explique, sugira opções e deixe o dono decidir. Nada de formulários de múltipla escolha.
+- Nada é decidido até o dono confirmar; o que for só "gostei" fica como 🟡 provisório.
+- O dono traz ideias próprias: guarde-as (ex.: `docs/03-ideias-identidade.md`) e incorpore.
+
 ## Estrutura
-- `docs/` – análise do vídeo de referência e controle de custos.
+- `docs/00-mapa-do-projeto.md` – mapa de todos os passos até a produção (status de cada um).
+- `docs/02-estrategia.md` – decisões tomadas; `docs/03-ideias-identidade.md` – banco de ideias.
+- `docs/` – também a análise do vídeo de referência e o controle de custos.
 - `episodios/<ep>/roteiro.json` – roteiro, personagens, vozes e prompts de cada cena.
 - `episodios/<ep>/estado.json` – o que já foi gerado (URL + custo); evita pagar duas vezes.
 - `pipeline/runpod_gerar.py` – gera fichas, cenas, vozes e vídeos na Runpod.
