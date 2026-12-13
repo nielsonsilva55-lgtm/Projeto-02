@@ -69,3 +69,4 @@ Novelinhas/
 - Conferir sempre: a IA pode criar **dois pares de orelhas** (orelha humana + orelha comprida).
 - **Editar × criar do zero:** com a ficha antiga anexada e "mantenha o resto", o Muse **edita** a imagem (muda 1 a 5% dos pixels). Ótimo para detalhe (nariz, cor de roupa). Para orelha, idade ou rosto, pedir **do zero**, sem anexar a ficha antiga, usando os personagens aprovados como modelo.
 - **Brinco puxa orelha humana:** pedir brinco pode fazer a IA criar uma orelhinha humana para pendurá-lo. Na Vitória: sem brincos.
+- **"Do zero" na mesma conversa não basta:** o Muse ainda tem as imagens antigas e edita em cima delas (Vitória v4 = 1,8% diferente da v3). Para recomeçar de verdade, **abrir uma conversa nova** e proibir a pasta do personagem.
