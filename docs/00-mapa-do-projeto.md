@@ -69,6 +69,8 @@
 
 ---
 
+> 🔀 **13/12/2026 (noite): o trabalho passou para a pasta do notebook** (`Área de Trabalho\claude novelas\Novelinhas\Novelinhas`), com uma sessão local do Claude Code e o Muse vigiando a 01-briefs a cada 2 min. **A fonte da verdade agora é o CONTEXTO.md / REGRAS.md de lá.** Este repositório fica como histórico até 13/12 (último estado conhecido: C09 = vila ao entardecer aprovada; brief 021 corrige Fechamento e karma).
+
 ### 👉 Plano até a construção (combinado em 13/12/2026)
 O Muse está aprovado (imagem, animação e voz). Agora a estrutura é terminada **antes** de mandar o Muse produzir:
 1. ~~Passo 5: universo~~ ✅ Orelhudos na Vila do Fuzuê (padaria descartada)
