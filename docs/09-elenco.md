@@ -147,7 +147,7 @@ Fichas v3 em `elenco/<nome>/ficha_mestre_v3.png` (a Graça v3 não chegou).
 | Bento | `elenco/bento/ficha_mestre_v3.png` |
 | Vitória | `elenco/vitoria/ficha_mestre_v4.png` (✅ por enquanto; o dono pode rever no fim) |
 | Romeu | `elenco/romeu/ficha_mestre_v4.png` |
-| Graça | ⏳ falta o nariz humanizado |
+| Graça | `graca/ficha_mestre_v3.png` (no notebook; cópia no projeto pendente) |
 
 ## Vitória v4 (pedido 08): resultado (13/12/2026)
 `elenco/vitoria/ficha_mestre_v4.png`. ✅ Um par só de orelhas, sem brincos, nariz humanizado. ❌ Continua com corpo e rosto de criança. O Muse **editou a v3** (só 1,8% mudou) mesmo com o pedido "do zero", e fez 1 versão em vez de 2.
@@ -158,3 +158,5 @@ Dono decide: fica assim, ou refaz numa **conversa nova** do Muse (`docs/pedidos-
 ## Romeu v4 (pedido 09): resultado (13/12/2026)
 `elenco/romeu/ficha_mestre_v4.png` (1 versão). ✅ Orelhas grandes saindo das laterais, brilhando de gel; mais jovem, sem rugas; azul-petróleo; olhar de conquistador e sorriso de canto; chinelo sem meia. 🟡 Nariz coberto de pelo e com narinas (humanizado), mas mais batatudo do que "reto de galã". Leitura do Claude: dá para aprovar.
 ✅ **Aprovado pelo dono (13/12/2026), com o nariz assim.**
+
+✅ **Graça v3 aprovada pelo dono (13/12/2026). Elenco fechado: 9 de 9 fichas mestre.**

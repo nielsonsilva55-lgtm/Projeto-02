@@ -31,8 +31,8 @@
 |---|---|---|---|
 | 7 | **Nome do canal e da série** | Nome curto, fácil de buscar, livre como @ nas 4 plataformas. **A marca é o nome da espécie/mundo** (como Smurfs) | 🟡 **espécie ✅ ORELHUDOS** (13/12) · **mundo ✅ Vila do Fuzuê** (13/12) · conferir @ nas plataformas |
 | 8 | **Identidade visual** | Estilo de arte, cores, logo, vinheta de abertura, capa, fonte e cor da legenda | ⬜ (o dono está desenvolvendo a parte gráfica) |
-| 9 | **Elenco fixo** ("bíblia" dos personagens) | Nome, personalidade, visual, figurino fixo, voz, bordão de cada um. Cada um com ficha mestre, turnaround, expressões e poses em fundo neutro | 🟡 **nomes ✅** (Vitória, Bárbara, Dona Cida, Seu Justino, Dona Zuzu, Romeu, Bento + reservas Dona Fortunata e Graça) · **fichas mestre ✅ 8 de 9** (Vitória, Dona Cida, Seu Justino, Dona Zuzu, Bárbara, Romeu, Dona Fortunata, Bento) · falta a Graça (só o nariz, pedido 10) · um personagem por pedido · lista em `docs/09-elenco.md` · `docs/09-elenco.md` · método 🟡 em `docs/08-biblia-visual.md` (ideia do dono) |
-| 10 | **Cenários fixos** (o "mapa do bairro") | Ex.: casa da família, padaria, salão, feira, escola, igreja/praça, mansão do rico. Cada um com folha de cenário (vários ângulos) | ⬜ |
+| 9 | **Elenco fixo** ("bíblia" dos personagens) | Nome, personalidade, visual, figurino fixo, voz, bordão de cada um. Cada um com ficha mestre, turnaround, expressões e poses em fundo neutro | 🟡 **nomes ✅** (Vitória, Bárbara, Dona Cida, Seu Justino, Dona Zuzu, Romeu, Bento + reservas Dona Fortunata e Graça) · ✅ **fichas mestre 9 de 9** (Vitória, Dona Cida, Seu Justino, Dona Zuzu, Bárbara, Romeu, Dona Fortunata, Bento, Graça), 13/12 · turnaround, expressões e poses ficam para a bíblia visual · um personagem por pedido · lista em `docs/09-elenco.md` · `docs/09-elenco.md` · método 🟡 em `docs/08-biblia-visual.md` (ideia do dono) |
+| 10 | **Cenários fixos** (o "mapa do bairro") | Ex.: casa da família, padaria, salão, feira, escola, igreja/praça, mansão do rico. Cada um com folha de cenário (vários ângulos) | 🟡 **em andamento** (13/12) · proposta de lugares em `docs/11-cenarios.md` · aguardando a visão do dono para o visual da vila |
 | 11 | **Vozes e narração** | Só diálogo · narrador + diálogo. Provedor: Minimax (Runpod) · Gemini · outro. Teste de vozes antes | ⬜ (o dono não gostou da narração do piloto) |
 
 ## Fase 3: Fórmula do roteiro (o "como contar")
@@ -72,8 +72,8 @@
 ### 👉 Plano até a construção (combinado em 13/12/2026)
 O Muse está aprovado (imagem, animação e voz). Agora a estrutura é terminada **antes** de mandar o Muse produzir:
 1. ~~Passo 5: universo~~ ✅ Orelhudos na Vila do Fuzuê (padaria descartada)
-2. **Passo 9: elenco fixo** ← agora (quem é cada um, visual, figurino, personalidade)
-3. **Passo 10: cenários fixos**
+2. ~~Passo 9: elenco fixo~~ ✅ 9 fichas mestre aprovadas (13/12)
+3. **Passo 10: cenários fixos** ← agora
 4. **Passo 11: vozes** (uma voz oficial do Muse por personagem)
 5. **Passos 7 e 8: nome e identidade visual** (com a parte gráfica do dono)
 6. **Bíblia visual** (fichas em fundo branco, turnaround, expressões, cenários) + **pasta compartilhada** no notebook (Claude escreve os pedidos, o Muse executa e devolve, Claude confere)
