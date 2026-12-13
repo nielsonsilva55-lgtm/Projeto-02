@@ -51,4 +51,5 @@ Objeto ou bicho falante pode parecer **conteúdo infantil**, que foi a polêmica
 ## Anotações do dono do projeto
 - Está desenvolvendo a parte gráfica (identidade visual) e vai trazer depois.
 - Quer modelar o que funciona, mas com identidade e ideias próprias; vai trazer cenários e histórias.
+- **13/12/2026: quer o visual no padrão dos filmes da Illumination, como _O Lorax_** (cores saturadas, formas arredondadas, caricatura elástica, pelúcia), "tudo igual, mas sem copiar os personagens". Quer testar **humano** e **criatura não humana original** (um bichinho como o Lorax, mas próprio).
 - _(espaço para novas ideias)_

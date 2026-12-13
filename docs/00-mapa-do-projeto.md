@@ -23,7 +23,7 @@
 | 2 | **Plataformas** | YouTube, TikTok, Instagram/Facebook, Kwai | ✅ Todas |
 | 3 | **Público** | Mulheres 25–55 · jovens · religioso · amplo | ✅ Amplo |
 | 4 | **Nicho / formato** | A) Novela de bairro · B) O Disfarce (karma) · C) Novelão diário · D) Bichos | ✅ **Elenco fixo + histórias soltas em arcos de 3 partes.** Base inicial no bairro (🟡 provisória), expansível para outros lugares |
-| 5 | **Universo / "pele"** | Humanos estilizados · objetos/bichos personificados (Padaria, Quintal da Vó, Festa, Casa, Caramelos) · estilo próprio (crochê, massinha) | 🟡 aguardando a parte gráfica do dono · **teste das 3 peles feito (humana forte; coxinha e rosa saíram como "fantasia")** (`docs/testes/teste-3-peles.md`) · ideias em `docs/03-ideias-identidade.md` |
+| 5 | **Universo / "pele"** | Humanos estilizados · objetos/bichos personificados (Padaria, Quintal da Vó, Festa, Casa, Caramelos) · estilo próprio (crochê, massinha) | 🟡 **dono quer estilo "tipo Lorax" (Illumination), sem copiar personagens; testar humano e criatura original** (`docs/testes/teste-estilo-lorax.md`) · **teste das 3 peles feito (humana forte; coxinha e rosa saíram como "fantasia")** (`docs/testes/teste-3-peles.md`) · ideias em `docs/03-ideias-identidade.md` |
 | 6 | **Tom das histórias** | Drama puro · drama com humor · suspense ("quem foi?") · mistura | ✅ **Drama com humor como base + arcos de suspense de vez em quando** |
 
 ## Fase 2: Identidade (a "cara" do canal)
