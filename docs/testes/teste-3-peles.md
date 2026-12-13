@@ -1,6 +1,7 @@
 # 🧪 Teste das 3 peles (Muse): 13/12/2026
 
 > Apoia o **Passo 5 (pele)** do mapa. É só um teste: nada é decidido aqui.
+> ⚠️ **As 3 peles e o estilo deste teste foram escolhidos pelo Claude, sem a visão gráfica do dono.** O resultado serve só como referência; a identidade visual do dono tem prioridade.
 > A mesma mocinha (manicure, 25 anos) em 3 peles, com a **mesma roupa** e a **mesma cena**. Só a pele muda, para comparar no olho.
 
 | Pele | Por que entrou no teste |
