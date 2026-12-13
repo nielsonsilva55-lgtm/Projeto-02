@@ -141,4 +141,4 @@ Referência mais próxima: **Dona Cida**.
 | Dona Fortunata | Enroladas num coque alto com prendedor de pérolas |
 | Graça | Amarradas para trás com lenço, para trabalhar |
 
-💡 🟡 **Ideia do Claude (Dona Fortunata):** a patroa vive com as orelhas presas no coque **para ninguém ler o que ela sente** (a orelha não mente). No karma do arco "O anel da patroa", o coque se desmancha em público e as orelhas mostram a mentira.
+💡 ✅ **Aprovado pelo dono em 13/12/2026 (ideia do Claude, Dona Fortunata):** a patroa vive com as orelhas presas no coque **para ninguém ler o que ela sente** (a orelha não mente). No karma do arco "O anel da patroa", o coque se desmancha em público e as orelhas mostram a mentira.
