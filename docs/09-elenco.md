@@ -146,5 +146,5 @@ Fichas v3 em `elenco/<nome>/ficha_mestre_v3.png` (a Graça v3 não chegou).
 | Dona Fortunata | `elenco/dona-fortunata/ficha_mestre_v3.png` |
 | Bento | `elenco/bento/ficha_mestre_v3.png` |
 | Vitória | ⏳ pedido 08 enviado |
-| Romeu | ⏳ aguardando a visão do dono |
+| Romeu | ⏳ pedido 09 pronto ("mais jovem e bonito"), mandar depois da Vitória |
 | Graça | ⏳ falta o nariz humanizado |
