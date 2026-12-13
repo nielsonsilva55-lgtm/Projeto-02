@@ -121,7 +121,7 @@ A Vitória é a protagonista e pode, no futuro, **descobrir o segredo da Redoma*
 | Parte | Orelhudo | Coelho (evitar) |
 |---|---|---|
 | Orelhas | Saem dos **lados da cabeça** (onde ficam as orelhas humanas), largas, macias, com franja de pelo na ponta | Saem do topo da cabeça, finas e retas |
-| Nariz | **Nariz de bolinha**, redondo e macio | Narizinho triangular com lábio em "Y" |
+| Nariz | ✅ **Nariz humanizado** (decisão do dono, 13/12): formato de nariz de gente, com ponte, ponta e abas das narinas, coberto de pelo da cor do rosto. Referências: Dona Cida e a Bárbara antiga (`elenco/kibelly/ficha_criatura_v1.png`). ❌ Nada de nariz de bolinha | Narizinho triangular com lábio em "Y" |
 | Boca | Larga e expressiva, com lábios | Boquinha de coelho, dentes da frente grandes |
 | Bigodes | **Nenhum** | Bigodes finos |
 | Rosto | Redondo e mais achatado, tipo fantoche de cinema | Focinho comprido |

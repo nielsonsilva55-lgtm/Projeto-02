@@ -108,3 +108,9 @@ Fichas v2 em `elenco/<nome>/ficha_mestre_v2.png`. A correção (pedido 04) acabo
 **Observação:** os 2 que continuaram coelho são os de **pelo branco/creme**: pelo claro + orelha comprida é o "coelho" da IA. Plano B se o Bento falhar de novo: mudar a cor dele.
 **Estilo:** a v2 puxou para **fantoche de cinema** (tipo Muppets), mais adulto e mais único. Decisão do dono pendente.
 Pedido seguinte: `docs/pedidos-muse/05-correcao-v3.md`.
+
+## Decisões do dono sobre a v2 (13/12/2026)
+- 🟡 **Estilo fantoche:** "até legal, entre aspas". Segue por enquanto.
+- ✅ **Nariz humanizado** (formato de nariz de gente, coberto de pelo), como o da Dona Cida e o da Bárbara antiga. ❌ Nada de nariz de bolinha.
+- ✅ **Dona Cida está perfeita:** ficha mestre aprovada, não muda nada (`elenco/dona-cida/ficha_mestre_v1.png`).
+- Pedido seguinte: `docs/pedidos-muse/06-nariz-humanizado.md` (os 8 ganham nariz humanizado; Vitória, Bento, Fortunata e Romeu ganham também os ajustes da v3).

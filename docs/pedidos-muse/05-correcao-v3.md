@@ -1,5 +1,7 @@
 # 📦 Pedido ao Muse 05: correção v3 (Vitória, Bento, Dona Fortunata + Romeu)
 
+> ⚠️ Não mandado: substituído pelo pedido 06 (nariz humanizado), em 13/12/2026.
+
 > 13/12/2026. Resultado da v2: Seu Justino, Graça e Dona Zuzu ficaram ótimos; Bárbara boa. Refazer: Vitória, Bento e Dona Fortunata. O Romeu vai na 4ª vaga para virar galã (se não gostar, fica a v2).
 > **Como mandar:** cola o texto e anexa as 4 fichas v2 (a lilás, a creme, a branca e o azul). As referências boas o Muse abre na pasta.
 
