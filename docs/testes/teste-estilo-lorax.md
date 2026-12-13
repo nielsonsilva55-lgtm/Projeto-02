@@ -43,5 +43,17 @@ Não compre, não assine e não ative nenhum plano pago.
 - O choque aparece no close?
 - Qual das duas você imagina vivendo um drama de novela?
 
-## Resultado
-_(preencher quando as imagens chegarem)_
+## Resultado (13/12/2026), leitura do Claude; a decisão é do dono
+Imagens em `docs/testes/teste-estilo/`.
+
+| | Humana | Criatura |
+|---|---|---|
+| Estilo de cinema / padrão Illumination | ✅ bem mais perto (pescoço fino, membros longos, cabeça grande) | ✅ pelúcia de cinema, muito caprichada |
+| Original (não lembra o Lorax) | ✅ | ✅ (lembra uma coelhinha, nada do Lorax) |
+| Ficha → close (mesma personagem) | ✅ | ✅ excelente |
+| Choque no close | ✅ muito forte | ✅ muito forte e engraçado |
+| Parece adulta | ❌ voltou a parecer adolescente | ⚠️ fofa demais; risco de "conteúdo infantil" |
+| Cozinha brasileira | ⚠️ ficou genérica (só o ímã do Brasil) | ⚠️ idem |
+
+**Observações:** os humanos do Lorax que mais aparecem nas referências são jovens (Ted tem 12 anos, Audrey é adolescente), e o gerador puxa essa idade. Para adultos, a referência deve ser de personagens adultos do filme (mãe do Ted, o Sr. O'Hare, o Once-ler adulto). Na criatura, sinais de adulta ajudam: brincos, unhas pintadas, maquiagem leve, postura cansada de trabalhadora.
+
