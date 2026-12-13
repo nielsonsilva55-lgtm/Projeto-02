@@ -26,7 +26,8 @@ barbara/ficha_mestre_v1.png, dona-cida/ficha_mestre_v1.png, seu-justino/ficha_me
 Não compre, não assine e não ative nenhum plano pago.
 ```
 
-## Mensagem B (2 imagens)
+## Mensagem B (4 imagens: aproveitando o limite, com 2 personagens de reserva)
+> Dono pediu para usar as 4 vagas. Reservas sugeridas para o arco favorito "O anel da patroa": **Dona Fortunata** (patroa rica) e **Graça** (diarista injustiçada). Nomes no estilo "nome é destino" 🟡.
 ```
 Continuando o elenco dos ORELHUDOS, com as MESMAS regras da mensagem anterior (estilo da Vitória, orelhas grandes bem visíveis, 4 dedos, adulto, corpo inteiro de frente, fundo branco liso, 9:16, sem texto).
 
@@ -34,8 +35,12 @@ Continuando o elenco dos ORELHUDOS, com as MESMAS regras da mensagem anterior (e
 
 6) BENTO — o mocinho bonzinho, 30 anos, mecânico da oficina do bairro, calmo, tímido e de bom coração. Pelo CREME macio. ORELHAS grandes e caídas, uma delas um pouco dobrada. Olhar gentil, sorriso tímido. Corpo médio, forte de trabalho. Roupa: macacão jeans com uma manchinha de graxa, camiseta branca por baixo, pano de oficina no bolso, botina.
 
+7) DONA FORTUNATA — a patroa rica e arrogante, 55 anos, dona da única mansão da vila. Pelo BRANCO-NEVE, impecável e escovado. ORELHAS longas presas para cima num coque alto e elegante, com um prendedor de pérolas. Nariz empinado, olhar de desprezo, óculos de armação dourada na ponta do focinho. Roupa: vestido elegante de grife, colar de pérolas, sapato de salto, e um ANEL enorme de pedra vermelha bem visível na mão.
+
+8) GRAÇA — a diarista, 45 anos, humilde, trabalhadora e honesta, cansada mas sempre gentil. Pelo cor TERRACOTA. ORELHAS amarradas para trás com um lenço estampado, para trabalhar. Olhar honesto e um sorriso cansado. Roupa: camiseta simples, avental xadrez, luvas amarelas de limpeza penduradas no bolso, chinelo.
+
 Salve em Documentos/Novelinhas/02-personagens:
-romeu/ficha_mestre_v1.png, bento/ficha_mestre_v1.png
+romeu/ficha_mestre_v1.png, bento/ficha_mestre_v1.png, dona-fortunata/ficha_mestre_v1.png, graca/ficha_mestre_v1.png
 
 Não compre, não assine e não ative nenhum plano pago.
 ```

@@ -71,3 +71,5 @@ Arquivos em `elenco/vitoria/`.
 **Sugestão:** juntar o melhor: corpo e rosto da V2 + orelhas longas bem visíveis (separadas dos cachos) + escolher a cor.
 
 ✅ **Vitória escolhida: versão LAVANDA** (V3), pelo dono em 13/12/2026 → `elenco/vitoria/ficha_mestre.png`. Próximo: pedido ao Muse 03 (`docs/pedidos-muse/03-elenco-orelhudos.md`).
+
+🟡 **Reservas (sugestão do Claude):** Dona Fortunata (patroa rica: "fortuna") e Graça (diarista: humilde, trabalha quase "de graça"), para o arco "O anel da patroa".
