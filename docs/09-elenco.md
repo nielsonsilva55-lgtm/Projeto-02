@@ -154,3 +154,6 @@ Fichas v3 em `elenco/<nome>/ficha_mestre_v3.png` (a Graça v3 não chegou).
 Dono decide: fica assim, ou refaz numa **conversa nova** do Muse (`docs/pedidos-muse/08b-vitoria-conversa-nova.md`).
 
 ✅ **Vitória v4 aprovada por enquanto** (dono, 13/12/2026): "já tá há muito tempo alterando", pode rever quando acabar tudo. Pedido 08b não será mandado.
+
+## Romeu v4 (pedido 09): resultado (13/12/2026)
+`elenco/romeu/ficha_mestre_v4.png` (1 versão). ✅ Orelhas grandes saindo das laterais, brilhando de gel; mais jovem, sem rugas; azul-petróleo; olhar de conquistador e sorriso de canto; chinelo sem meia. 🟡 Nariz coberto de pelo e com narinas (humanizado), mas mais batatudo do que "reto de galã". Leitura do Claude: dá para aprovar. Aguardando o dono.
