@@ -20,3 +20,6 @@
 
 ## Andamento
 - Pedido 11: vista geral da vila de dia (`docs/pedidos-muse/11-vila-geral.md`). Depois, editando a escolhida: entardecer, Fechamento e karma.
+- Vista geral de dia: 2 versões em `cenarios/vila-geral/` (13/12). **A:** rua comprida subindo até a mansão no alto (a patroa "acima de todos"), mistura de tijolo, telhado colonial e cores; salão rosa e oficina na frente. **B:** praça com palco e telão em primeiro plano, mais "laje de periferia". Nas duas, a Redoma veio como uma bolha bem visível flutuando na névoa (o próprio Muse avisou).
+- 🟡 Leitura do Claude: a bolha visível **é boa na vista de abertura** (vira a marca do canal); nas cenas dentro da vila, a Redoma continua quase invisível, só céu. O segredo é o que tem lá fora e por que ela existe, não a existência dela. Recomendação: **A**.
+- Pedido 12 (edição da escolhida): entardecer, Fechamento e karma (`docs/pedidos-muse/12-vila-luzes.md`).
