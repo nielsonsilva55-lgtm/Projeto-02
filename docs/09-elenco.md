@@ -37,3 +37,12 @@ Nível 1: soa como nome de gente · Nível 2: pista do salgado · Nível 3: pist
 
 ## 🟡 Visual de cada um
 Sugestão do Claude, detalhada no pedido ao Muse: `docs/pedidos-muse/01-fichas-elenco.md`.
+
+## Fichas mestre v1 (13/12/2026), leitura do Claude
+| Personagem | Leitura | Status |
+|---|---|---|
+| Kátia Piry | Coxinha reconhecível, rosto esculpido, bandana, sardas de farelo, brincos, relógio, unhas. Ótima | 🟡 aguardando o dono |
+| Kibelly | Hortelã, oncinha, strass ✅; mas a cabeça parece croquete/bolinho (falta ponta e textura de kibe) e o rosto ficou realista demais | 🟡 ajuste sugerido |
+| Dona Fubá | As rachaduras da broa viram rugas: excelente. Corpo baixinho de "boneco" | 🟡 aguardando o dono |
+| Seu Pururuca | Cara de rabugento perfeita, chaves e caderninho ✅; mas as bolhas cobrem braços e pernas e parecem doença de pele (pode dar nojo) | 🟡 ajuste sugerido |
+| Geral | Estilo misturado: Kátia e Fubá mais "desenho de cinema"; Kibelly e Pururuca mais realistas. Unificar no nível da Kátia/Fubá | — |
