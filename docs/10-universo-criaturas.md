@@ -99,6 +99,17 @@ O dono gostou muito de "Fuzuês", mas escolheu **Orelhudos** por ter relação d
 1. **Bairro: Vila do Fuzuê.** Série: "Os Orelhudos da Vila do Fuzuê" (forma final do título a confirmar no passo 7).
 2. **Ficha da espécie + língua das orelhas** (orelhas mostram emoção; ponta vermelha = mentira, sutil).
 3. **Água:** molhou, fica "pelado"; banho de talco. Usar para situações embaraçosas e engraçadas. **O Fechamento** (22h) e **o Muro** entram junto.
-4. **Som do karma:** ⏳ indefinido (o dono está em dúvida).
+4. **Som do karma:** ✅ a Redoma pisca e brilha com um "BUUM" (ideia do dono; ver abaixo).
 5. **Trama B do Pix: Romeu** diz "você é a única" para consolar a Vitória, e a orelha avermelha. **Não é revelado neste arco**: vira a semente do arco dele (trai com outras).
 6. **Nomes "nome é destino":** Vitória, Bárbara, Dona Cida, Seu Justino, Dona Zuzu, Romeu, Bento.
+
+## ✅ O karma é a Redoma brilhando (ideia do dono, 13/12/2026)
+Quando o karma bate e a justiça é feita, **a barreira que cobre a cidade pisca e brilha, com um som de "BUUM"**.
+**Mitologia de fundo (ideia do dono):** a Vila do Fuzuê vive isolada numa bolha **porque é a vila da fofoca, da mentira e da traição**. No dia em que todos alcançarem paz e equilíbrio, a barreira cai e aparece **um outro mundo lá fora**, totalmente diferente. Revelar **muito devagar**, ao longo das temporadas (ou nunca).
+
+## 🟡 Proposta do Claude: juntar tudo numa coisa só, "a Redoma"
+- Antes eram duas ideias separadas: **o Fechamento** (às 22h o céu fecha) e **o Muro** (no fim do bairro).
+- Agora: **o céu da vila É a Redoma.** Ela é **permanente**. De dia é transparente e parece céu normal; às 22h ela **escurece e fecha** (o Fechamento: apagão, todo mundo para casa, prazo dramático); no fim da rua é onde ela encosta no chão (o antigo Muro).
+- **Nome:** "a Redoma", do ditado "viver numa redoma" (isolado do mundo): qualquer brasileiro entende.
+- **Camada lenta (opcional):** cada justiça deixa a Redoma um pouquinho mais clara; mentiras grandes a deixam mais escura. Mudança quase invisível de um arco para outro; só quem acompanha percebe.
+- **Produção:** um plano fixo da vila com a Redoma brilhando, gerado uma vez e **reaproveitado em todo karma** (vira vinheta do canal, sem custo extra por episódio).
