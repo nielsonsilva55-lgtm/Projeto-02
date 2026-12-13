@@ -154,7 +154,7 @@ Referência mais próxima: **Dona Cida**.
 - O começo continua simples e "bobo" para chamar o público; isso é camada de longo prazo.
 - 🟡 Para discutir: isso conversa com "a Redoma é castigo". Possível virada: todo mundo acha que é castigo, e no fim descobre que é proteção.
 
-## 🟡 O mundo lá fora: proposta do Claude para as pistas (13/12/2026)
+## ✅ O mundo lá fora: as 7 pistas (propostas pelo Claude, aprovadas pelo dono em 13/12/2026)
 > Pedido do dono: só coisas que façam sentido, **mini dicas bem sutis**, para o espectador lembrar delas na revelação. Nada disso entra nas gerações atuais.
 
 **A chave (proposta):** lá fora, as criaturas **não têm orelhas que mostram a verdade**, então ninguém sabe quem mente e a mentira tomou conta de tudo. A Vila do Fuzuê é o **último lugar onde o corpo não deixa mentir**. A Redoma não é prisão, é **proteção**: por dentro parece gaiola e castigo, mas ela segura o que está do lado de fora.
@@ -170,3 +170,22 @@ Referência mais próxima: **Dona Cida**.
 | 7 | **Redoma mais clara a cada justiça** | A camada lenta que já existe | Quanto mais pura a vila, mais forte a proteção, até poder abrir |
 
 **Como revelar:** no fim da temporada, uma montagem rápida com todas as pistas ("lembra disso?"). Pistas sutis também geram **teorias nos comentários**, o que ajuda o algoritmo.
+
+## ✅ Os mais velhos sabem (ideia do dono, 13/12/2026)
+Cada um dos mais velhos sabe **um pedaço** do segredo:
+| Quem | O que sabe | Papel no mistério |
+|---|---|---|
+| **Dona Cida** | Que lá fora é pior: ela lembra de antes | **A memória** |
+| **Seu Justino** | Como é lá fora: chegou perto da borda e voltou com a orelha cortada | **A testemunha** |
+| **Dona Fortunata** | O **segredo das orelhas**: a ponta fica vermelha na mentira. Por isso ela vive com as orelhas presas | **A cúmplice** (ligação com lá fora) |
+
+🟡 **Regra proposta (Claude):** os moradores **não sabem** que a ponta vermelha entrega a mentira. Só quem assiste (os atentos) e a Fortunata sabem. Isso dá poder à vilã e vira ironia dramática para o público.
+
+🟡 **Pistas da Fortunata (Claude):**
+| # | Pista | Como aparece |
+|---|---|---|
+| 8 | **Olha para as orelhas dos outros** | Quando alguém fala com ela, ela dá uma olhadinha rápida para a orelha da pessoa |
+| 9 | **Uma janela acesa depois do Fechamento** | Na vila apagada das 22h, só uma janela da mansão continua acesa (entra na imagem do Fechamento) |
+| 10 | **O anel vermelho** | Ninguém sabe de onde veio (no arco "O anel da patroa", a origem fica sem resposta) |
+
+💡 Ideia ousada, para muito depois (dono decide): debaixo do coque **não há orelhas**. A Fortunata seria alguém de fora, disfarçada na vila.
