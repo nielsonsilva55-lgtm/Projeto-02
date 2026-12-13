@@ -74,3 +74,23 @@ Dono: o nome da espécie e do mundo **não precisa de easter egg**; pode ser um 
 | Xodós | Xodó = queridinho; carinhoso e fácil de virar marca |
 | Tufos | Todos têm um tufo de pelo no alto da cabeça; curto e visual |
 | Bulhufas | Gíria ("não entendi bulhufas"); som engraçado, soa como espécie inventada |
+
+## ✅ Espécie: **ORELHUDOS** (dono, 13/12/2026)
+O dono gostou muito de "Fuzuês", mas escolheu **Orelhudos** por ter relação direta com a criatura. Sugestão em aberto: usar "Fuzuê" no nome do bairro ("Vila do Fuzuê").
+
+## 🟡 Ficha da espécie (o que todo Orelhudo tem) — sugestão
+- **Orelhas grandes e compridas**: a marca da espécie; sempre visíveis em cena (é nelas que aparece a mentira).
+- Corpo coberto de pelo, do tamanho de um adulto humano, com proporções levemente compridas (padrão Illumination).
+- Rosto expressivo, mãos de 4 dedos (deixa claro que não é gente e ajuda a IA a não errar dedos).
+- **O que muda de um para outro:** cor e tipo de pelo (liso, cacheado, crespo, arrepiado), formato da orelha, roupa e acessórios.
+- **Formato da orelha conta a personalidade:** vó = orelhas compridíssimas até o ombro; vilã = orelhas finas e empinadas; galã = orelhas "penteadas" para trás; mocinha = caídas e macias.
+
+## 🟡 A língua das orelhas (ditados que viram verdade)
+| Orelha | Significa | Ditado brasileiro |
+|---|---|---|
+| Em pé | Desconfiado, alerta | "Ficar de orelha em pé" |
+| Caídas | Triste, derrotado | — |
+| Tremendo | Medo | — |
+| Ponta vermelha (sutil, meio segundo) | **Mentira** ✅ | — |
+| Puxão | Bronca de vó | "Levar um puxão de orelha" |
+| Uma levantada, virada para o lado | Bisbilhotando a conversa dos outros | "Escutar atrás da porta" |
