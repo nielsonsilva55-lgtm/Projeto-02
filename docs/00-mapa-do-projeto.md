@@ -23,7 +23,7 @@
 | 2 | **Plataformas** | YouTube, TikTok, Instagram/Facebook, Kwai | ✅ Todas |
 | 3 | **Público** | Mulheres 25–55 · jovens · religioso · amplo | ✅ Amplo |
 | 4 | **Nicho / formato** | A) Novela de bairro · B) O Disfarce (karma) · C) Novelão diário · D) Bichos | ✅ **Elenco fixo + histórias soltas em arcos de 3 partes.** Base inicial no bairro (🟡 provisória), expansível para outros lugares |
-| 5 | **Universo / "pele"** | Humanos · criaturas · objetos/comida personificados | ✅ **Padaria (13/12/2026)**: personagens **híbridos**, com cabeça de salgado/quitute e **rosto esculpido no próprio material** + **corpo humano adulto** (comprido, roupa comum), acabamento de cinema padrão Illumination/"O Lorax". Referências: novelinhas de frutas (`docs/referencias/`). Histórico dos testes em `docs/testes/` · onde vivem (bairro normal ou padaria) ⬜ · 🟡 **13/12: o dono preferiu criaturas de pelúcia (tipo Lorax) às cabeças de salgado; em estudo "mundo de criaturas" com a Padaria como camada escondida** (`docs/10-universo-criaturas.md`) |
+| 5 | **Universo / "pele"** | Humanos · criaturas · objetos/comida personificados | ✅ **Mundo de criaturas de pelúcia inventadas** (qualidade de cinema, referência Lorax/Illumination, sem copiar), num bairro normal brasileiro · padaria descartada para fora (só inspiração interna) · sacadas v2 em estudo · `docs/10-universo-criaturas.md` · histórico dos testes em `docs/testes/` |
 | 6 | **Tom das histórias** | Drama puro · drama com humor · suspense ("quem foi?") · mistura | ✅ **Drama com humor como base + arcos de suspense de vez em quando** |
 
 ## Fase 2: Identidade (a "cara" do canal)

@@ -7,22 +7,28 @@
 ## O que são essas criaturas
 Não são bicho nem monstro: são **criaturas de pelúcia inventadas**, da família do Lorax, dos Trolls e dos Muppets. Como não são de nenhuma espécie que existe, **a gente inventa a espécie**, e isso vira marca do canal.
 
-## A ponte com a Padaria: a camada escondida
-As criaturas que o Muse fez **já carregam o salgado** sem mostrar: Kátia é dourada com um tufo amarrado em ponta (coxinha), Kibelly é marrom com hortelã (kibe), Dona Fubá é amarela-milho de cabelo grisalho (broa de fubá), Seu Pururuca é careca dourado (torresmo).
-**Proposta:** a pele visível é de **criaturas**; a camada escondida é a **Padaria**. Quem assiste uma vez vê bichinhos de pelúcia; quem acompanha começa a ligar os pontos.
+## ❌ Padaria como camada escondida: descartada (dono, 13/12/2026)
+Motivo: só faz sentido para quem criou (dono, Claude e Muse). Quem assiste pela primeira vez vê criaturas de pelúcia, não salgados. A padaria fica só como **inspiração interna** de cores e formas.
 
-## Ideias de "semi-referências" que se revelam com o tempo
-1. **O segredo do mundo (mistério de temporada):** onde fica esse bairro? Pistas espalhadas: a cor de cada um é a de um salgado; o "sol" acende às 6h e apaga às 22h (horário da padaria); ninguém consegue sair do bairro (tem um "vidro" no fim da rua); todo mundo tem pavor de chuva ("amolece"); cheiro de café toda manhã. Os fãs criam teorias nos comentários; a revelação (ou não) fica para o fim da temporada.
-2. **O pelo mostra o humor:** bravo, o pelo eriça e fica "crocante"; triste, fica "murcho"; apaixonado, "derrete". Falas que combinam: "tô murcha", "esquentou a cabeça".
-3. **O som do karma:** toda vez que alguém leva o troco, toca o **"plim" do timer do forno**. No começo é só efeito sonoro; depois o público percebe e comenta "TOCOU O FORNO!".
-4. **Easter eggs cruzados:** personagens de outras histórias aparecem no fundo antes de ganhar o próprio arco; objetos de uma história voltam em outra.
-5. **Lugares com pista:** o bairro "Vila Estufa", "Rua do Óleo Quente", "Salão Massa Fina", o ônibus "Fornada".
-6. **Temporadas = "fornadas":** "1ª Fornada", "2ª Fornada".
+## ✅ Regra: o "teste do espectador novo"
+Toda sacada precisa:
+1. **funcionar sem ser percebida** (a história se sustenta sozinha);
+2. **estar dentro do próprio vídeo** (visível ou audível) ou na **cultura que todo brasileiro conhece** (ditados, novela, vida de bairro);
+3. **recompensar quem percebe** ou assiste de novo ("estava ali o tempo todo!").
 
-## Nome da espécie (sugestões)
-- **Farelos:** soa como nome fofo de criatura; é o farelo do pão (pista leve). *Sugestão do Claude.*
-- **Miolos:** miolo do pão; e "miolo mole" rende piada.
-- Um nome sem pista nenhuma, se o dono preferir esconder mais.
+## 🟡 Sacadas v2 (sugestão do Claude)
+| # | Sacada | Como funciona | Exemplo no arco do Pix |
+|---|---|---|---|
+| A | **O pelo não mente** | Regra da espécie: quando alguém mente, a **ponta das orelhas fica vermelha**. Nunca é explicada no começo | Parte 1: a vilã diz "não recebi Pix nenhum" e a orelha avermelha. Parte 3: a vó revela "eu soube na hora, olha a orelha dela". Quem volta na parte 1 vê |
+| B | **"Um passarinho me contou"** | Um passarinho fixo aparece escondido no fundo quando um segredo vai ser revelado, e **pia no momento do karma** | Pousado no fio em cima do portão da vilã na parte 1; pia quando ela é desmascarada |
+| C | **O ditado do karma** | Cada arco termina com um ditado popular acontecendo **ao pé da letra** | "A mentira tem perna curta": o salto plataforma da vilã quebra no palco do karaokê |
+| D | **Nome é destino** | Nomes comuns que revelam o papel depois de alguns episódios | A mocinha se chama **Vitória**: ela sempre vence no fim |
+| E | **A prova estava na tela** | A pista que resolve o mistério aparece já na parte 1 | Na 1ª cena, o nome da vilã aparece logo acima do Seu Arlindo na lista de contatos |
+| F | **Personagens cruzados** | Quem vai ganhar o próximo arco aparece no fundo antes | O galã paquerando lá atrás na festa |
+| G | **Tema musical de cada um** | Cada personagem tem um trechinho de música; o da vilã toca baixinho até quando ela finge ser boazinha | Trilha |
+
+## Nome da espécie
+"Farelos" e "Miolos" saem junto com a padaria. O nome da espécie (se tiver) será escolhido junto com o nome do canal (passo 7).
 
 ## Alertas
 - ⚠️ **Seu Pururuca ficou parecido demais com o Lorax** (pelo laranja, bigodão grisalho, sobrancelha grossa, cara emburrada). Risco de direitos autorais e de comentários "é o Lorax". Mudar: cor do pelo, formato do bigode; manter a careca com "pururuca" no topo.

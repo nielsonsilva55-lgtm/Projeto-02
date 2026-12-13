@@ -48,7 +48,5 @@ O dono decidiu usar estes pontos **como tempero, nunca como tema principal**:
 
 ## ✅ Regra das camadas de sacadas (ideia do dono, 13/12/2026)
 Cada vídeo esconde **referências para quem assiste de novo**. A 1ª vez prende pela história; na 2ª e na 3ª a pessoa descobre as sacadas e se sente esperta.
-- **Nomes:** trocadilho em camadas (ver `docs/09-elenco.md`), nunca o óbvio.
-- **Cenários:** placas e detalhes com piada de padaria (ex.: "Salão Massa Fina", "Rua do Óleo Quente", "Edifício Estufa").
-- **Falas:** expressões de cozinha no meio do drama ("tá frita", "esquentou a cabeça", "não tem recheio nenhum", "azedou").
-- **Karma:** o castigo combina com o salgado (o kibe "frito" na frente de todo mundo).
+- **Teste do espectador novo (13/12/2026):** a sacada tem que estar **dentro do vídeo** ou na **cultura que todo brasileiro conhece**; nada que dependa de saber como o personagem foi criado. As referências de padaria foram descartadas por isso.
+- Sacadas atuais (🟡): pelo que denuncia a mentira, passarinho que "contou", ditado do karma ao pé da letra, nome é destino, prova na tela desde a parte 1, personagens cruzados, tema musical. Detalhes em `docs/10-universo-criaturas.md`.

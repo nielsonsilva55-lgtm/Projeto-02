@@ -18,7 +18,8 @@
 - **Onde vivem:** num **bairro normal**. Conforme o tema, a história vai para a periferia, um condomínio, o centro: sempre um lugar coerente com o tema.
 - **Nomes: só trocadilho**, nada de "Seu Torresmo" (óbvio e clichê). A ideia é ter **camadas**: no 1º vídeo a pessoa só curte a história; na parte 2 ela começa a pegar as sacadas ("Kibelly… porque é um kibe!"), e parece que está descobrindo um segredo. Quanto mais estímulo e descoberta, melhor.
 
-## ✅ Nomes em camadas (aprovados pelo dono em 13/12/2026)
+## ⚠️ Nomes em camadas (aprovados em 13/12/2026, mas baseados na padaria: em revisão)
+> Com o universo de criaturas, trocadilhos de padaria não fazem sentido para quem assiste. Ver proposta "nome é destino" na conversa e em `docs/10-universo-criaturas.md`.
 Nível 1: soa como nome de gente · Nível 2: pista do salgado · Nível 3: pista escondida (ingrediente, jeito de preparar, personalidade)
 
 | Papel | Salgado | Nome | As camadas |
