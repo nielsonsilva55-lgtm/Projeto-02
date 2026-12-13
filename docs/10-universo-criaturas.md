@@ -142,3 +142,8 @@ Referência mais próxima: **Dona Cida**.
 | Graça | Amarradas para trás com lenço, para trabalhar |
 
 💡 ✅ **Aprovado pelo dono em 13/12/2026 (ideia do Claude, Dona Fortunata):** a patroa vive com as orelhas presas no coque **para ninguém ler o que ela sente** (a orelha não mente). No karma do arco "O anel da patroa", o coque se desmancha em público e as orelhas mostram a mentira.
+
+## ✅ A Redoma é um castigo (ideia do dono, 13/12/2026)
+- A Redoma **não é bonita**: é uma parte **sombria** da vila. Uma força **controla** a vila e a prendeu ali **como castigo, por achar a cidade impura** (fofoca, mentira, traição).
+- Visual: **contraste** com a vila. A vila é quente, colorida e alegre; a Redoma é fria, sem brilho bonito, com ar de prisão. **Mas não escura nem preta**: a vila tem que continuar visível.
+- Combina com a camada lenta: a Redoma é o "juiz" da vila (justiça a deixa mais clara, mentira mais escura) e o karma é o momento em que ela registra uma justiça. Cor e jeito do brilho do karma: rever nesse novo tom.

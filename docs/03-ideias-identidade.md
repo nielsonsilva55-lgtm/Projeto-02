@@ -59,3 +59,6 @@ Objeto ou bicho falante pode parecer **conteúdo infantil**, que foi a polêmica
   - o dono não vê isso como infantil, e concorda que a história adulta afasta as crianças.
   - **Visão do dono:** a qualidade gráfica do Lorax (efeitos, textura, criaturas, humanos compridos) + a base de personagens das novelinhas.
 - _(espaço para novas ideias)_
+
+## 💡 Ideia do dono (13/12/2026): a Redoma é castigo
+A Redoma é uma força que controla a vila e a prendeu por achar a cidade impura. Não pode ser linda como a vila: tem que ter ar de castigo e ser diferente da cidade, sem ficar escura a ponto de não se ver nada. (Registrado em `docs/10-universo-criaturas.md`.)
