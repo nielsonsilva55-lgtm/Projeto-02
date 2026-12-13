@@ -4,10 +4,13 @@
 > Decisões que valem aqui: elenco fixo e histórias soltas · arcos de 3 partes (injustiça → descoberta → karma) · drama com humor como base, suspense de vez em quando.
 
 ## Regras gerais (valem para todo arco)
-1. **Cada parte tem de 65 a 90 s.** O TikTok só paga vídeos com mais de 1 minuto. São 10 a 14 cenas de ~5–6 s e ~150–180 palavras de fala (~2,5 palavras por segundo, com espaço para as pausas de humor).
+1. **Duração em duas fases** (decisão do dono):
+   - **Fase de crescimento (conta nova): partes mais curtas, ~35–55 s.** Mais gente assiste até o fim e revê, o que ajuda o alcance. Ainda não há pagamento, então o limite de 1 minuto do TikTok não importa.
+   - **Fase de monetização (perto de 10 mil seguidores no TikTok / entrada nos programas): 65–90 s**, porque o TikTok só paga vídeos com mais de 1 minuto.
+   - Referência da fase longa: São 10 a 14 cenas de ~5–6 s e ~150–180 palavras de fala (~2,5 palavras por segundo, com espaço para as pausas de humor).
 2. **Cada parte se entende sozinha.** Muita gente cai direto na parte 2 ou 3, então as partes 2 e 3 começam com **uma frase de resumo**.
 3. **As partes 1 e 2 terminam num corte seco**, no pior momento, num rosto ou numa frase. A tela mostra "PARTE 2" / "PARTE 3". A parte 3 entrega a recompensa.
-4. **Nunca pedir comentário diretamente** ("comenta parte 2" é punido como isca). O comentário tem que nascer da história: raiva, palpite, "bem feito!".
+4. **Pedir comentário só no formato seguro:** pergunta de opinião ("E você, perdoaria?") ou convite natural ("Segue pra não perder a parte 2"). Nunca a troca explícita ("comenta PARTE 2 que eu posto"), que é punida como isca. Ver `docs/05-gatilhos-regras.md`.
 5. **Humor:** um momento engraçado a cada ~20 s, sempre num respiro e **nunca no auge do drama** (para não quebrar a tensão). Ele vem de reações, bordões e do **personagem cômico fixo**.
 6. **Karma proporcional e cômico:** a vilã passa vergonha e perde o que tirou, e a vítima recupera e ganha um pouco mais. Sem violência pesada.
 7. **Gancho de franquia no fim da parte 3:** uma frase que planta a próxima situação com o mesmo elenco ("Mal sabia ela que a sogra chegava amanhã…"). Isso puxa a próxima história sem pedir nada.

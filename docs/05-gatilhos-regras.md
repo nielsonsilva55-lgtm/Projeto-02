@@ -1,6 +1,6 @@
 # Passo 13: gatilhos e regras do canal
 
-> 🟡 **Rascunho, aguardando o dono escolher os gatilhos favoritos e revisar as linhas vermelhas.**
+> ✅ **Decidido pelo dono (13/12/2026).** Gatilhos principais: **injustiça + ironia dramática + karma**, misturados em cada arco. Linhas vermelhas revisadas abaixo.
 
 ## Gatilhos emocionais (os "temperos" de cada arco)
 Cada arco usa **2 ou 3 gatilhos**, e variar a combinação ajuda a não parecer molde.
@@ -16,19 +16,31 @@ Cada arco usa **2 ou 3 gatilhos**, e variar a combinação ajuda a não parecer 
 | 7 | **Mistério** | "Quem foi?" | O bolo sumiu, com 3 suspeitos | Palpites nos comentários |
 | 8 | **Afeto** | "Que amor" | A vó que defende o neto, o bicho que ajuda | Respiro + compartilhamento em família |
 
-## Linhas vermelhas (o que o canal NUNCA faz)
-Protegem a monetização, o público amplo e o canal de denúncias.
-1. **Política e partidos.** Nada de camiseta, político ou causa partidária, nem como piada.
-2. **Religião em tom polêmico.** Fé pode aparecer com respeito; nunca ridicularizada.
-3. **Marcas reais.** Lojas, bebidas e produtos sempre fictícios.
-4. **Estereótipos** de raça, classe, região, peso ou religião usados como piada ou para definir o vilão.
-5. **Violência física pesada, conteúdo sexual** ou erotização (nem insinuada).
-6. **Sofrimento extremo de criança** (abuso, fome mostrada de forma pesada). Uma criança pode ser vítima de injustiça, mas sempre com proteção e reparação.
-7. **Pedir comentário, curtida ou "parte 2" explicitamente** (isca de engajamento punida).
-8. **Rostos ou nomes de famosos** e paródia de pessoas reais.
-9. **Temas perigosos tratados como verdade:** saúde, remédio, golpe financeiro ensinado.
-10. **Visual infantil com tema adulto pesado.** É o que derrubou a reputação das frutas.
+## Linhas vermelhas: versão do dono
 
-## Escolhas do dono
-- [ ] Quais gatilhos têm mais a ver com o seu estilo? (favoritos para os primeiros arcos)
-- [ ] Quer tirar, mudar ou acrescentar alguma linha vermelha?
+### 🚫 Nunca (fixas)
+1. **Religião em tom de deboche.**
+2. **Violência física pesada e conteúdo sexual** ou erotização.
+3. **Sofrimento extremo de criança.**
+4. **Estereótipos** de raça, classe, região, peso ou religião usados como piada ou para definir o vilão.
+5. **Rostos ou nomes de famosos e de políticos reais** (deepfake, proibido pelas plataformas).
+6. **Temas perigosos tratados como verdade:** saúde, remédio, golpe ensinado.
+7. **Visual infantil com tema adulto pesado.**
+
+### ⚠️ Liberado no início, para ganhar alcance, e retirado aos poucos quando o canal crescer
+O dono decidiu usar estes pontos **como tempero, nunca como tema principal**:
+
+**A) Marcas reais.** Para reduzir o risco:
+- citar na **fala** ("quero um iPhone", "vou no Boticário") é o uso de menor risco;
+- logo grande e nítido na tela: evitar ou trocar por **paródia reconhecível** ("O Boticálio", "Heinekão"), que dá o mesmo reconhecimento;
+- nunca associar a marca a algo ruim (produto que faz mal, golpe).
+
+**B) Política.** Para reduzir o risco:
+- preferir **temas do dia a dia** que geram debate (benefício que caiu, preço do gás, imposto, Pix) em vez de **partido, símbolo ou político real**;
+- nunca juntar política com estereótipo (o erro do vídeo de referência);
+- saber que **vídeo político tem monetização limitada** e atrai denúncia em massa, e que o público que chega pela política pode ir embora quando ela sair. **Medir:** se os vídeos com política trazem seguidores que não assistem aos outros arcos, cortar cedo.
+
+**C) Pedir comentário e curtida.** Liberado, no **formato seguro**:
+- ✅ pergunta de opinião: "E você, perdoaria ela?" · "Quem tá certo: a nora ou a sogra?"
+- ✅ convite natural: "Segue pra não perder a parte 2."
+- ❌ evitar a troca explícita, que é punida como isca: "Comenta PARTE 2 que eu posto" · "Curte se você odiou ela" · "Digite 1 se…"
