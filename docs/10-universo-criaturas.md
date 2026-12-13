@@ -147,3 +147,9 @@ Referência mais próxima: **Dona Cida**.
 - A Redoma **não é bonita**: é uma parte **sombria** da vila. Uma força **controla** a vila e a prendeu ali **como castigo, por achar a cidade impura** (fofoca, mentira, traição).
 - Visual: **contraste** com a vila. A vila é quente, colorida e alegre; a Redoma é fria, sem brilho bonito, com ar de prisão. **Mas não escura nem preta**: a vila tem que continuar visível.
 - Combina com a camada lenta: a Redoma é o "juiz" da vila (justiça a deixa mais clara, mentira mais escura) e o karma é o momento em que ela registra uma justiça. Cor e jeito do brilho do karma: rever nesse novo tom.
+
+## 💡 Ideia do dono para o futuro (13/12/2026): o mundo lá fora
+- O **mundo lá fora está corrompido** pela mentira. A vila está sendo **protegida** porque é **a última esperança**, por causa da **Vitória**: a mecha prateada já insinua que ela traz algo capaz de mudar a vila.
+- Depois de muitos episódios dentro da vila, quando eles conseguirem **purificar a vila e sair**, começam as **aventuras do lado de fora**, tentando devolver a esperança à sociedade de lá, com personagens **mais estranhos, mais feios e mais maus**.
+- O começo continua simples e "bobo" para chamar o público; isso é camada de longo prazo.
+- 🟡 Para discutir: isso conversa com "a Redoma é castigo". Possível virada: todo mundo acha que é castigo, e no fim descobre que é proteção.

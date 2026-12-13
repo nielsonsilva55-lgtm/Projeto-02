@@ -24,3 +24,7 @@
 - 🟡 Leitura do Claude: a bolha visível **é boa na vista de abertura** (vira a marca do canal); nas cenas dentro da vila, a Redoma continua quase invisível, só céu. O segredo é o que tem lá fora e por que ela existe, não a existência dela. Recomendação: **A**.
 - Pedido 12 (edição da escolhida): entardecer, Fechamento e karma (`docs/pedidos-muse/12-vila-luzes.md`).
 - ✅ Dono escolheu a **versão A** (13/12). Mas a Redoma tem que ter **ar de castigo** (não bonita, não escura): pedido 13 (`docs/pedidos-muse/13-redoma-castigo.md`). Os 3 horários (pedido 12) ficam para depois.
+- Resultado do pedido 13 (13/12): `cenarios/vila-geral/vila_dia_v2_vidro.png` (vidro frio rachado, sem grade) e `vila_dia_v2_grade.png` (com grade de gaiola). Funcionou: vila colorida, Redoma fria, grama seca na borda, névoa cinza.
+  - ⚠️ O Muse editou a **outra versão** (a da praça na frente, que aqui chamamos de B): no Muse os nomes estavam trocados (no print dele, "Versão B" é a da rua comprida com a mansão). Dono decide se segue com esta ou refaz na da mansão.
+  - 🟡 Leitura do Claude: de dia, **sem grade** (castigo sutil, vila bem visível); a grade aparece **só no Fechamento das 22h**, quando a Redoma "fecha" e mostra que é uma gaiola.
+- Pedido 14: casa da Vitória, cozinha e sala (`docs/pedidos-muse/14-casa-vitoria.md`). Os 3 horários da vista geral ficam para depois da conversa sobre a mitologia.
