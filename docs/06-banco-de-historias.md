@@ -1,6 +1,6 @@
 # Passo 14: banco de histórias
 
-> 🟡 **Ideias sugeridas, aguardando o dono marcar as favoritas e trazer as dele.**
+> ✅ **Favoritas escolhidas pelo dono: 1, 4, 5 e 9** (lista aberta a novas ideias).
 > Formato: arco de 3 partes (injustiça → descoberta → karma), gancho "começar pelo fim", gatilhos **injustiça + ironia dramática + karma**, drama com humor.
 > Papéis provisórios (o elenco real vem no Passo 9): **Mocinha** (protagonista), **Vó** (a cômica que descobre tudo; **é só um papel provisório**, sugerido pelo Claude, para a função "quem descobre a verdade + alívio cômico". Pode virar outro personagem), **Vilã da vez**.
 > 🔎 = arco de suspense "quem foi?" · 🏠 = no bairro · ✈️ = elenco fora do bairro
@@ -76,5 +76,12 @@
 ## Ideias do dono
 - _(espaço para as histórias que o dono trouxer)_
 
-## Favoritas para os primeiros arcos
-- _(a marcar)_
+## Favoritas para os primeiros arcos (escolha do dono, 13/12/2026)
+| Ideia | Tom | Onde | O que testa |
+|---|---|---|---|
+| **1. 💸 O Pix errado** | Drama com humor | 🏠 Bairro | Identificação + karma em público |
+| **4. 💍 O anel da patroa** | Drama com humor | ✈️ Mansão | Elenco fora do bairro; ironia dramática forte |
+| **5. 🎂 Quem estragou o bolo da noiva?** | 🔎 Suspense | ✈️ Casamento | Arco de suspense fora do bairro |
+| **9. 📱 Quem postou a foto da Vó?** | 🔎 Suspense | 🏠 Bairro | Suspense com muito humor e identificação |
+
+A seleção mistura **2 arcos de drama com humor e 2 de suspense**, **2 no bairro e 2 fora**, e já permite testar o tom e a expansão do elenco.
