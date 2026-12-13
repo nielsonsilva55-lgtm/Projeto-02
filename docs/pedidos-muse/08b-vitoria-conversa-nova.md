@@ -1,5 +1,7 @@
 # 📦 Pedido ao Muse 08b: Vitória numa CONVERSA NOVA (só se o dono quiser mais adulta)
 
+> ⚠️ Não mandado: dono aprovou a Vitória v4 por enquanto.
+
 > 13/12/2026. O pedido 08 pediu "do zero", mas o Muse **editou de novo** a v3 (só 1,8% da imagem mudou): sumiram as orelhinhas extras ✅, mas o rosto e o corpo de criança continuaram, e veio 1 versão em vez de 2.
 > Por quê: na mesma conversa o Muse continua com as Vitórias antigas e parte delas. **Solução: abrir uma conversa nova** e proibir a pasta da Vitória.
 

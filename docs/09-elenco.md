@@ -145,10 +145,12 @@ Fichas v3 em `elenco/<nome>/ficha_mestre_v3.png` (a Graça v3 não chegou).
 | Bárbara | `elenco/barbara/ficha_mestre_v3.png` |
 | Dona Fortunata | `elenco/dona-fortunata/ficha_mestre_v3.png` |
 | Bento | `elenco/bento/ficha_mestre_v3.png` |
-| Vitória | ⏳ pedido 08 enviado |
+| Vitória | `elenco/vitoria/ficha_mestre_v4.png` (✅ por enquanto; o dono pode rever no fim) |
 | Romeu | ⏳ pedido 09 pronto ("mais jovem e bonito"), mandar depois da Vitória |
 | Graça | ⏳ falta o nariz humanizado |
 
 ## Vitória v4 (pedido 08): resultado (13/12/2026)
 `elenco/vitoria/ficha_mestre_v4.png`. ✅ Um par só de orelhas, sem brincos, nariz humanizado. ❌ Continua com corpo e rosto de criança. O Muse **editou a v3** (só 1,8% mudou) mesmo com o pedido "do zero", e fez 1 versão em vez de 2.
 Dono decide: fica assim, ou refaz numa **conversa nova** do Muse (`docs/pedidos-muse/08b-vitoria-conversa-nova.md`).
+
+✅ **Vitória v4 aprovada por enquanto** (dono, 13/12/2026): "já tá há muito tempo alterando", pode rever quando acabar tudo. Pedido 08b não será mandado.

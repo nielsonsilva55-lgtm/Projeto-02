@@ -2,7 +2,7 @@
 
 > 13/12/2026. Visão do dono: **"mais jovem e bonito"**. Mandar depois que a Vitória (pedido 08) voltar.
 > Orelhas grandes são obrigatórias: a trama B dele depende da ponta da orelha ficar vermelha quando mente.
-> Nada para anexar.
+> Nada para anexar. **Mandar numa conversa nova do Muse** (na mesma conversa ele edita o Romeu antigo).
 
 ```
 NOVA FICHA DO ROMEU, FEITA DO ZERO
