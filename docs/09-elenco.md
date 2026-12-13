@@ -148,6 +148,8 @@ Fichas v3 em `elenco/<nome>/ficha_mestre_v3.png` (a Graça v3 não chegou).
 | Vitória | `elenco/vitoria/ficha_mestre_v4.png` (✅ por enquanto; o dono pode rever no fim) |
 | Romeu | `elenco/romeu/ficha_mestre_v4.png` |
 | Graça | `graca/ficha_mestre_v3.png` (no notebook; cópia no projeto pendente) |
+| Candinho | ⏳ a fazer (depois dos cenários) |
+| Dona Severina · Dalila · Seu Lucrécio | ⏳ a fazer (depois dos cenários) |
 
 ## Vitória v4 (pedido 08): resultado (13/12/2026)
 `elenco/vitoria/ficha_mestre_v4.png`. ✅ Um par só de orelhas, sem brincos, nariz humanizado. ❌ Continua com corpo e rosto de criança. O Muse **editou a v3** (só 1,8% mudou) mesmo com o pedido "do zero", e fez 1 versão em vez de 2.
@@ -181,5 +183,5 @@ Dono decide: fica assim, ou refaz numa **conversa nova** do Muse (`docs/pedidos-
 - **Bento:** o **bobão**, leigo e fácil de enganar. Sofre injustiças (bom alvo para arcos de injustiça).
 - **Romeu:** a maldade dele é **explícita**: o público sabe e fica torcendo para a Vitória descobrir.
 - **O infiltrado:** **personagem novo** (não é nenhum dos atuais). Tem **aparência de criança**, fofinho: esse é o disfarce. Por dentro é uma criatura horrorosa e má, de fora da Redoma. Sem pistas: o público gosta dele, e no fim, BUUM.
-  - 🟡 Sugestões do Claude: nome **Cândido**, chamado de **"Candinho"** pela vila; as orelhas falsas nunca ficam vermelhas, então ele parece o mais sincero de todos; ele vive grudado na casa da Vitória (perto da esperança), ajudando a Dona Cida.
+  - ✅ **Nome: Cândido, o "Candinho"** (aprovado pelo dono, 13/12/2026). ✅ **Vive perto da Vitória**, ajudando a Dona Cida (perto da esperança). As orelhas falsas nunca ficam vermelhas: parece o mais sincero de todos.
   - ⚠️ Cuidado de plataforma: um só personagem com cara de criança não muda a classificação, mas ele não deve virar o centro dos vídeos.
