@@ -107,9 +107,12 @@ O dono gostou muito de "Fuzuês", mas escolheu **Orelhudos** por ter relação d
 Quando o karma bate e a justiça é feita, **a barreira que cobre a cidade pisca e brilha, com um som de "BUUM"**.
 **Mitologia de fundo (ideia do dono):** a Vila do Fuzuê vive isolada numa bolha **porque é a vila da fofoca, da mentira e da traição**. No dia em que todos alcançarem paz e equilíbrio, a barreira cai e aparece **um outro mundo lá fora**, totalmente diferente. Revelar **muito devagar**, ao longo das temporadas (ou nunca).
 
-## 🟡 Proposta do Claude: juntar tudo numa coisa só, "a Redoma"
+## ✅ A Redoma (aprovada pelo dono em 13/12/2026)
 - Antes eram duas ideias separadas: **o Fechamento** (às 22h o céu fecha) e **o Muro** (no fim do bairro).
 - Agora: **o céu da vila É a Redoma.** Ela é **permanente**. De dia é transparente e parece céu normal; às 22h ela **escurece e fecha** (o Fechamento: apagão, todo mundo para casa, prazo dramático); no fim da rua é onde ela encosta no chão (o antigo Muro).
 - **Nome:** "a Redoma", do ditado "viver numa redoma" (isolado do mundo): qualquer brasileiro entende.
 - **Camada lenta (opcional):** cada justiça deixa a Redoma um pouquinho mais clara; mentiras grandes a deixam mais escura. Mudança quase invisível de um arco para outro; só quem acompanha percebe.
 - **Produção:** um plano fixo da vila com a Redoma brilhando, gerado uma vez e **reaproveitado em todo karma** (vira vinheta do canal, sem custo extra por episódio).
+
+## Vitória e a Redoma (dono, 13/12/2026)
+A Vitória é a protagonista e pode, no futuro, **descobrir o segredo da Redoma**, no fim da temporada. Isso abre a chance de mudar o foco e sair da vila. Muito drama antes disso.
