@@ -134,3 +134,17 @@ Fichas v3 em `elenco/<nome>/ficha_mestre_v3.png` (a Graça v3 não chegou).
 - ❌ **Romeu:** o dono não gostou e quer mudar. Antes do pedido, perguntar como ele imagina.
 - ✅ **Um personagem por pedido** daqui para frente. Fila: Vitória (pedido 08) → Romeu → Graça (nariz).
 - Os "2 pares de orelhas" da Vitória são **erro da IA** (orelhinhas com brinco), não história: só a patroa esconde as orelhas.
+- ✅ **Aprovados pelo dono (13/12/2026):** Seu Justino v3, Dona Zuzu v3 e Bárbara v3.
+
+### 📋 Fichas mestre oficiais (até agora)
+| Personagem | Arquivo |
+|---|---|
+| Dona Cida | `elenco/dona-cida/ficha_mestre_v1.png` |
+| Seu Justino | `elenco/seu-justino/ficha_mestre_v3.png` |
+| Dona Zuzu | `elenco/dona-zuzu/ficha_mestre_v3.png` |
+| Bárbara | `elenco/barbara/ficha_mestre_v3.png` |
+| Dona Fortunata | `elenco/dona-fortunata/ficha_mestre_v3.png` |
+| Bento | `elenco/bento/ficha_mestre_v3.png` |
+| Vitória | ⏳ pedido 08 enviado |
+| Romeu | ⏳ aguardando a visão do dono |
+| Graça | ⏳ falta o nariz humanizado |
