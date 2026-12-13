@@ -94,3 +94,11 @@ O dono gostou muito de "Fuzuês", mas escolheu **Orelhudos** por ter relação d
 | Ponta vermelha (sutil, meio segundo) | **Mentira** ✅ | — |
 | Puxão | Bronca de vó | "Levar um puxão de orelha" |
 | Uma levantada, virada para o lado | Bisbilhotando a conversa dos outros | "Escutar atrás da porta" |
+
+## ✅ Aprovado pelo dono (13/12/2026)
+1. **Bairro: Vila do Fuzuê.** Série: "Os Orelhudos da Vila do Fuzuê" (forma final do título a confirmar no passo 7).
+2. **Ficha da espécie + língua das orelhas** (orelhas mostram emoção; ponta vermelha = mentira, sutil).
+3. **Água:** molhou, fica "pelado"; banho de talco. Usar para situações embaraçosas e engraçadas. **O Fechamento** (22h) e **o Muro** entram junto.
+4. **Som do karma:** ⏳ indefinido (o dono está em dúvida).
+5. **Trama B do Pix: Romeu** diz "você é a única" para consolar a Vitória, e a orelha avermelha. **Não é revelado neste arco**: vira a semente do arco dele (trai com outras).
+6. **Nomes "nome é destino":** Vitória, Bárbara, Dona Cida, Seu Justino, Dona Zuzu, Romeu, Bento.

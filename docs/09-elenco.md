@@ -47,3 +47,15 @@ Sugestão do Claude, detalhada no pedido ao Muse: `docs/pedidos-muse/01-fichas-e
 | Dona Fubá | As rachaduras da broa viram rugas: excelente. Corpo baixinho de "boneco" | 🟡 aguardando o dono |
 | Seu Pururuca | Cara de rabugento perfeita, chaves e caderninho ✅; mas as bolhas cobrem braços e pernas e parecem doença de pele (pode dar nojo) | 🟡 ajuste sugerido |
 | Geral | Estilo misturado: Kátia e Fubá mais "desenho de cinema"; Kibelly e Pururuca mais realistas. Unificar no nível da Kátia/Fubá | — |
+
+## ✅ Nomes definitivos (nome é destino, aprovados em 13/12/2026)
+| Personagem | Papel | Base visual atual |
+|---|---|---|
+| **Vitória** | Mocinha | criatura amarela com tufo e bandana (`elenco/katia-piry/ficha_criatura_v1.png`) |
+| **Bárbara** | Vilã invejosa | criatura marrom de oncinha (`elenco/kibelly/ficha_criatura_v1.png`) |
+| **Dona Cida** | Vó que descobre tudo | criatura amarela de óculos (`elenco/dona-fuba/ficha_criatura_v1.png`) |
+| **Seu Justino** | Senhorio rabugento e justo | criatura laranja ⚠️ parecida com o Lorax: refazer |
+| **Dona Zuzu** | Cabeleireira fofoqueira | a criar |
+| **Romeu** | Galã malandro | a criar |
+| **Bento** | Mocinho bonzinho | a criar |
+Os nomes da fase padaria (Kátia Piry, Kibelly, Dona Fubá, Seu Pururuca, Esfirlei, Pasquale, Polvílio) foram substituídos.

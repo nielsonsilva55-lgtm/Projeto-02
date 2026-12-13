@@ -93,3 +93,6 @@ Mudar **uma coisa por vez** e comparar estes números de cada plataforma:
 1. **Trama A, óbvia:** o público sabe a verdade desde o início → indignação e vontade de ver o desfecho.
 2. **Trama B, discreta:** uma mentirinha de outro personagem, com o mesmo sinal da orelha, revelada só no fim → "eu não percebi!".
 3. **Karma com ação**, com o som do karma e, se possível, um ditado ao pé da letra.
+
+## ✅ Arco fechado + micropista (dono, 13/12/2026)
+Cada arco **fecha a própria história por completo**: se o canal acabasse ali, nada ficaria confuso ou incompleto. Mas deixa **uma micropista** (ex.: a orelha vermelha do Romeu) que abre espaço para um arco futuro, sem forçar. Quem pega, comemora; quem não pega, não sente falta.
