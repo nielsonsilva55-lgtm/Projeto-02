@@ -153,3 +153,20 @@ Referência mais próxima: **Dona Cida**.
 - Depois de muitos episódios dentro da vila, quando eles conseguirem **purificar a vila e sair**, começam as **aventuras do lado de fora**, tentando devolver a esperança à sociedade de lá, com personagens **mais estranhos, mais feios e mais maus**.
 - O começo continua simples e "bobo" para chamar o público; isso é camada de longo prazo.
 - 🟡 Para discutir: isso conversa com "a Redoma é castigo". Possível virada: todo mundo acha que é castigo, e no fim descobre que é proteção.
+
+## 🟡 O mundo lá fora: proposta do Claude para as pistas (13/12/2026)
+> Pedido do dono: só coisas que façam sentido, **mini dicas bem sutis**, para o espectador lembrar delas na revelação. Nada disso entra nas gerações atuais.
+
+**A chave (proposta):** lá fora, as criaturas **não têm orelhas que mostram a verdade**, então ninguém sabe quem mente e a mentira tomou conta de tudo. A Vila do Fuzuê é o **último lugar onde o corpo não deixa mentir**. A Redoma não é prisão, é **proteção**: por dentro parece gaiola e castigo, mas ela segura o que está do lado de fora.
+
+| # | Pista | Como aparece | Na revelação, o público lembra que… |
+|---|---|---|---|
+| 1 | **Rachaduras de fora para dentro** | O vidro da Redoma é rachado e sujo **do lado de fora** | Ela nunca prendeu ninguém: algo tenta entrar |
+| 2 | **Cochichos na névoa** | No Fechamento, um cochicho baixinho e sem palavras no fundo do áudio | A névoa lá fora é feita de mentiras |
+| 3 | **Vulto sem orelhas** | Raramente, 1 segundo de um vulto na névoa: cabeça lisa, sem orelhas | Os de fora não têm como mostrar a verdade |
+| 4 | **Orelha cortada do Seu Justino** | Já está na ficha dele e nunca é explicada | Ele chegou perto da borda um dia: por isso é rabugento e "justo" |
+| 5 | **Frases da Dona Cida em tom de piada** | "Lá fora é pior, minha filha." / "No meu tempo, a Redoma era clarinha." Todo mundo ri | A vó sabia de tudo |
+| 6 | **Mecha da Vitória** | No karma, quando a Redoma brilha, a mecha prateada dá um brilho junto, quase imperceptível | A Redoma reage a ela: ela é a esperança |
+| 7 | **Redoma mais clara a cada justiça** | A camada lenta que já existe | Quanto mais pura a vila, mais forte a proteção, até poder abrir |
+
+**Como revelar:** no fim da temporada, uma montagem rápida com todas as pistas ("lembra disso?"). Pistas sutis também geram **teorias nos comentários**, o que ajuda o algoritmo.
