@@ -35,5 +35,19 @@ Não compre, não assine e não ative nenhum plano pago.
 - Mãos, celular e orelhas **sem deformar**?
 - O vídeo prende nos primeiros 2 segundos?
 
-## Resultado
-_(preencher quando os arquivos chegarem)_
+## Resultado (13/12/2026): análise técnica do Claude
+Arquivo: `docs/testes/teste-video/tati_video_com_voz.mp4` (só veio o vídeo com voz).
+
+| Item | Resultado |
+|---|---|
+| Formato | 704×1248, 24 fps, 10 s, sem marca d'água · áudio mono 24 kHz |
+| Personagem | ✅ cachos, bandana, orelhas, avental, cozinha mantidos · ⚠️ **olhos mudaram de castanho para lilás** · brincos somem e voltam |
+| Movimento | ✅ mão no peito, orelhas, celular sem deformar · ⚠️ o vídeo tem **cortes de câmera** sozinho; no último 1 s ela aparece de frente, **sem o celular**, com cara de tédio (descartar) |
+| Boca × fala | ✅ boca abre nas falas e fecha nas pausas (sincronia aproximada boa) |
+| Fala (transcrição automática) | "Não! Não, não! … Eu mandei o **Pixie praquele**!" → "Pix" e "Kelly" não ficaram claros (conferir de ouvido) · faltou um "não" |
+| Ritmo | ⚠️ lento: pausas de ~1,1 a 1,2 s; a frase ocupa 10 s (no corte final, ~5 s) |
+| Volume | −15 LUFS, pico 0,0 dBFS (encosta no máximo; a montagem corrige) |
+| Limite semanal | 3% → 13% na madrugada inteira (~14 imagens + 1 vídeo); custo de 1 vídeo ainda não isolado |
+
+**Leitura:** o Muse serve para animar com voz, mas como **matéria-prima**: a gente corta o trecho bom, acelera as pausas e trava os detalhes (cor dos olhos) no prompt. O dono precisa ouvir e dizer se a voz agrada.
+
