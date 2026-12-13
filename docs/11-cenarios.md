@@ -28,3 +28,5 @@
   - ⚠️ O Muse editou a **outra versão** (a da praça na frente, que aqui chamamos de B): no Muse os nomes estavam trocados (no print dele, "Versão B" é a da rua comprida com a mansão). Dono decide se segue com esta ou refaz na da mansão.
   - 🟡 Leitura do Claude: de dia, **sem grade** (castigo sutil, vila bem visível); a grade aparece **só no Fechamento das 22h**, quando a Redoma "fecha" e mostra que é uma gaiola.
 - Pedido 14: casa da Vitória, cozinha e sala (`docs/pedidos-muse/14-casa-vitoria.md`). Os 3 horários da vista geral ficam para depois da conversa sobre a mitologia.
+- Casa da Vitória (13/12): `cenarios/casa-vitoria/cozinha_v1.png` e `sala_v1.png`. Tudo que foi pedido veio (azulejo, geladeira com ímãs, filtro de barro, panela de pressão; sofá de crochê, TV, espada-de-são-jorge, mesinha de manicure, guarda-chuva e pote de talco). Leitura do Claude: aprovar. Detalhe pequeno: o piso muda de um cômodo para o outro (normal em casa brasileira).
+- Pedido 15: a rua e o portão da Bárbara (`docs/pedidos-muse/15-rua-barbara.md`).
