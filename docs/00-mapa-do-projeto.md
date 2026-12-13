@@ -76,5 +76,5 @@ O Muse está aprovado (imagem, animação e voz). Agora a estrutura é terminada
 3. **Passo 10: cenários fixos** ← agora
 4. **Passo 11: vozes** (uma voz oficial do Muse por personagem)
 5. **Passos 7 e 8: nome e identidade visual** (com a parte gráfica do dono)
-6. **Bíblia visual** (fichas em fundo branco, turnaround, expressões, cenários) + **pasta compartilhada** no notebook (Claude escreve os pedidos, o Muse executa e devolve, Claude confere)
+6. **Bíblia visual** (fichas em fundo branco, turnaround, expressões, cenários) + ✅ **pastas compartilhadas** no notebook (fluxo fechado pelo dono em 13/12: `docs/12-fluxo-muse.md`; biblioteca numerada em `docs/13-biblioteca-aprovada.md`, aguardando o sim)
 7. Produção do Arco 1
