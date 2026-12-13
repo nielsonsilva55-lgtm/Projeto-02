@@ -44,3 +44,11 @@ O dono decidiu usar estes pontos **como tempero, nunca como tema principal**:
 - ✅ pergunta de opinião: "E você, perdoaria ela?" · "Quem tá certo: a nora ou a sogra?"
 - ✅ convite natural: "Segue pra não perder a parte 2."
 - ❌ evitar a troca explícita, que é punida como isca: "Comenta PARTE 2 que eu posto" · "Curte se você odiou ela" · "Digite 1 se…"
+
+
+## ✅ Regra das camadas de sacadas (ideia do dono, 13/12/2026)
+Cada vídeo esconde **referências para quem assiste de novo**. A 1ª vez prende pela história; na 2ª e na 3ª a pessoa descobre as sacadas e se sente esperta.
+- **Nomes:** trocadilho em camadas (ver `docs/09-elenco.md`), nunca o óbvio.
+- **Cenários:** placas e detalhes com piada de padaria (ex.: "Salão Massa Fina", "Rua do Óleo Quente", "Edifício Estufa").
+- **Falas:** expressões de cozinha no meio do drama ("tá frita", "esquentou a cabeça", "não tem recheio nenhum", "azedou").
+- **Karma:** o castigo combina com o salgado (o kibe "frito" na frente de todo mundo).

@@ -14,6 +14,23 @@
 | Galã malandro (próximos arcos) | Pastel | **Pastelzão** | Cheio de vento por dentro |
 | Bonzinho, mocinho (próximos arcos) | Pão de queijo | **Pãozinho** | Mineiro, calmo, de bom coração |
 
-## Perguntas abertas
+## ✅ Decisões do dono (13/12/2026)
+- **Onde vivem:** num **bairro normal**. Conforme o tema, a história vai para a periferia, um condomínio, o centro: sempre um lugar coerente com o tema.
+- **Nomes: só trocadilho**, nada de "Seu Torresmo" (óbvio e clichê). A ideia é ter **camadas**: no 1º vídeo a pessoa só curte a história; na parte 2 ela começa a pegar as sacadas ("Kibelly… porque é um kibe!"), e parece que está descobrindo um segredo. Quanto mais estímulo e descoberta, melhor.
+
+## 🟡 Nomes em camadas (sugestão do Claude, v2)
+Nível 1: soa como nome de gente · Nível 2: pista do salgado · Nível 3: pista escondida (ingrediente, jeito de preparar, personalidade)
+
+| Papel | Salgado | Nome | As camadas |
+|---|---|---|---|
+| Mocinha manicure | Coxinha | **Kátia Piry** | Parece nome comum → é **Catupiry**, o recheio da coxinha. Pouca gente pega de primeira |
+| Vizinha vilã | Kibe | **Kibelly** ✅ (o dono gostou) | Kibe + Kelly |
+| Vó que descobre tudo | Broa de milho | **Dona Fubá** | A broa é feita de fubá; e "fubá" tem cara de vó |
+| Senhorio rabugento | Torresmo | **Seu Pururuca** | O torresmo "pururuca": estala de bravo |
+| Cabeleireira fofoqueira | Esfirra | **Esfirlei** | Soa "Shirley" → esfirra |
+| Galã malandro | Pastel | **Pasquale Ventura** | Pas-tel + "cheio de **vento**" por dentro, como pastel de feira |
+| Mocinho bonzinho | Pão de queijo | **Polvílio** | Soa "Virgílio" → polvilho, a base do pão de queijo |
+
+## Perguntas abertas (antigas)
 - Onde eles vivem: num **bairro normal** (casas, salão, rua), como as frutas, ou **dentro da padaria**?
 - Nomes: **nome de gente + salgado** ("Tati Coxinha") ou **só o trocadilho** ("Kibelly")?
