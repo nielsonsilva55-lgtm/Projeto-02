@@ -1,14 +1,14 @@
 # 📦 Pedido ao Muse 17: salão da Dona Zuzu
 
-> 13/12/2026. Quarto cenário: a central da fofoca. 🟡 A Vitória trabalha lá como manicure. Nada para anexar.
+> 13/12/2026. Quarto cenário: a central da fofoca. 🟡 A Lene trabalha lá como manicure. Nada para anexar.
 > 🟡 Detalhes do Claude: rosa-chiclete com preto (as cores da Zuzu); **cadeira de talco no lugar do lavatório** (regra do mundo: Orelhudo não pode se molhar, banho é de talco); vitrine para a rua (a Zuzu vê tudo); banquinhos de espera colados (a fila da fofoca); cantinho da manicure mais simples que o resto.
 
 ```
 CENÁRIO: SALÃO DE BELEZA DA DONA ZUZU
 
-Hoje é só UM cenário: o salão de beleza da DONA ZUZU, a cabeleireira mais fofoqueira da vila. É a central da fofoca: tudo que acontece na rua passa por aqui. A VITÓRIA trabalha aqui como manicure. SEM NENHUM PERSONAGEM: o salão vazio, para os personagens entrarem depois.
+Hoje é só UM cenário: o salão de beleza da DONA ZUZU, a cabeleireira mais fofoqueira da vila. É a central da fofoca: tudo que acontece na rua passa por aqui. A LENE trabalha aqui como manicure. SEM NENHUM PERSONAGEM: o salão vazio, para os personagens entrarem depois.
 
-ESTILO: o mesmo da rua e da casa da Vitória (para ver, abra Documentos/Novelinhas/03-cenarios/rua-barbara/rua_v2.png e a pasta 03-cenarios/casa-vitoria/): animação de cinema, cores quentes, toque de cenário de fantoche feito à mão, móveis e paredes levemente tortos e arredondados. Salão de bairro brasileiro, simples mas caprichado e exagerado.
+ESTILO: o mesmo da rua e da casa da Lene (para ver, abra Documentos/Novelinhas/03-cenarios/rua-barbara/rua_v2.png e a pasta 03-cenarios/casa-lene/): animação de cinema, cores quentes, toque de cenário de fantoche feito à mão, móveis e paredes levemente tortos e arredondados. Salão de bairro brasileiro, simples mas caprichado e exagerado.
 
 CORES DO SALÃO: rosa-chiclete com detalhes em preto, e bobes coloridos rosa e amarelo espalhados.
 

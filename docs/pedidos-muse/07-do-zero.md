@@ -1,14 +1,14 @@
-# 📦 Pedido ao Muse 07: Vitória, Bento e Romeu do zero
+# 📦 Pedido ao Muse 07: Lene, Bento e Romeu do zero
 
-> ⚠️ Não mandado: o dono decidiu fazer um personagem por vez. Bento fica na v3. Vitória → pedido 08.
+> ⚠️ Não mandado: o dono decidiu fazer um personagem por vez. Bento fica na v3. Lene → pedido 08.
 
-> 13/12/2026. Descoberta: quando anexamos a ficha antiga e pedimos "mantenha", o Muse **edita** a imagem (Vitória v3 mudou só 1,2% dos pixels, Bento 0,7%). Serve para ajuste pequeno (nariz), não para mudar orelha, idade ou rosto.
+> 13/12/2026. Descoberta: quando anexamos a ficha antiga e pedimos "mantenha", o Muse **edita** a imagem (Lene v3 mudou só 1,2% dos pixels, Bento 0,7%). Serve para ajuste pequeno (nariz), não para mudar orelha, idade ou rosto.
 > Solução: estes 3 são feitos **do zero**, sem anexar a ficha antiga deles. O Muse usa os aprovados da pasta como modelo da espécie.
-> Vitória em **2 opções** (protagonista; aproveita a 4ª vaga). Bento muda de cor: creme virou coelho 3 vezes (🟡 caramelo é sugestão do Claude).
+> Lene em **2 opções** (protagonista; aproveita a 4ª vaga). Bento muda de cor: creme virou coelho 3 vezes (🟡 caramelo é sugestão do Claude).
 > **Como mandar:** só colar o texto. Nada para anexar.
 
 ```
-NOVAS FICHAS DO ZERO: VITÓRIA (2 OPÇÕES), BENTO E ROMEU
+NOVAS FICHAS DO ZERO: LENE (2 OPÇÕES), BENTO E ROMEU
 
 Desta vez NÃO edite imagens antigas: crie as fichas DO ZERO. As versões antigas desses 3 vieram com erros que se repetem quando a imagem é editada.
 
@@ -19,7 +19,7 @@ Ao escrever o prompt da imagem, NÃO use as palavras "rabbit", "bunny", "hare", 
 
 FICHA: corpo inteiro, de frente, em pé, FUNDO BRANCO LISO, vertical 9:16, sem texto, sem logotipo, sem marca d'água.
 
-1 e 2) VITÓRIA, em DUAS OPÇÕES diferentes de rosto para eu escolher. A protagonista, mulher de 25 anos, a MAIS BONITA da vila: bonita de verdade, de mocinha de novela, e NUNCA com cara de criança. Corpo de mulher adulta, alto e esguio, pescoço longo, cabeça proporcional ao corpo, rosto oval e delicado, olhos amendoados, sobrancelhas bem feitas, cílios, brilho labial, sorriso doce e confiante. Nariz humanizado pequeno, fino e delicado.
+1 e 2) LENE, em DUAS OPÇÕES diferentes de rosto para eu escolher. A protagonista, mulher de 25 anos, a MAIS BONITA da vila: bonita de verdade, de mocinha de novela, e NUNCA com cara de criança. Corpo de mulher adulta, alto e esguio, pescoço longo, cabeça proporcional ao corpo, rosto oval e delicado, olhos amendoados, sobrancelhas bem feitas, cílios, brilho labial, sorriso doce e confiante. Nariz humanizado pequeno, fino e delicado.
 - Pelo LILÁS-LAVANDA, com uma MECHA PRATEADA brilhante caindo na testa.
 - UM ÚNICO PAR DE ORELHAS: compridas, nascendo nas laterais da cabeça e caindo soltas para trás dos ombros, como um cabelo comprido, com as pontas prateadas. Nenhuma outra orelha. SEM brincos.
 - Roupa: bandana amarela na cabeça, camiseta branca, avental rosa de manicure com esmalte e lixa no bolso, calça jeans, chinelo e relógio de pulseira marrom.
@@ -39,6 +39,6 @@ FICHA: corpo inteiro, de frente, em pé, FUNDO BRANCO LISO, vertical 9:16, sem t
 - Roupa: camisa de folhagens aberta no colarinho, corrente dourada fina, relógio dourado, óculos escuros na mão, bermuda azul-marinho, chinelo slide sem meia.
 
 Salve sem apagar as versões anteriores:
-vitoria/ficha_mestre_v4a.png, vitoria/ficha_mestre_v4b.png, bento/ficha_mestre_v4.png, romeu/ficha_mestre_v4.png
+lene/ficha_mestre_v4a.png, lene/ficha_mestre_v4b.png, bento/ficha_mestre_v4.png, romeu/ficha_mestre_v4.png
 (dentro de Documentos/Novelinhas/02-personagens)
 ```

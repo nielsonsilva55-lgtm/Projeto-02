@@ -64,4 +64,4 @@ Objeto ou bicho falante pode parecer **conteúdo infantil**, que foi a polêmica
 A Redoma é uma força que controla a vila e a prendeu por achar a cidade impura. Não pode ser linda como a vila: tem que ter ar de castigo e ser diferente da cidade, sem ficar escura a ponto de não se ver nada. (Registrado em `docs/10-universo-criaturas.md`.)
 
 ## 💡 Ideia do dono (13/12/2026): o mundo lá fora e a última esperança
-Lá fora o mundo está corrompido pela mentira; a vila é protegida por ser a última esperança, por causa da Vitória (a mecha prateada insinua). Depois de purificar a vila, a série sai para aventuras do lado de fora, com personagens mais estranhos e maus. Detalhar depois (registrado em `docs/10-universo-criaturas.md`).
+Lá fora o mundo está corrompido pela mentira; a vila é protegida por ser a última esperança, por causa da Lene (a mecha prateada insinua). Depois de purificar a vila, a série sai para aventuras do lado de fora, com personagens mais estranhos e maus. Detalhar depois (registrado em `docs/10-universo-criaturas.md`).

@@ -22,7 +22,7 @@ FICHA: corpo inteiro, de frente, em pé, FUNDO BRANCO LISO, vertical 9:16, sem t
 
 QUEM É QUEM NOS ANEXOS (pela cor) E O QUE FAZER:
 
-1) VITÓRIA = a LILÁS de bandana amarela. É a PROTAGONISTA, mulher de 25 anos.
+1) LENE = a LILÁS de bandana amarela. É a PROTAGONISTA, mulher de 25 anos.
 - Nariz: pequeno, fino e delicado, com a pontinha levemente arrebitada.
 - Ela ficou com DOIS PARES DE ORELHAS (orelhinhas redondas com brinco do lado do rosto + as compridas atrás). Ela tem UM PAR SÓ: as compridas, que nascem nas laterais da cabeça e caem soltas para trás dos ombros como um cabelo comprido. Os brincos de argolinha vão na base dessas orelhas.
 - Ela ficou com cara de criança. Deixe-a ADULTA e a MAIS BONITA da vila: cabeça menor em relação ao corpo, pescoço mais longo, corpo de mulher adulta mais alto e esguio, rosto mais oval e delicado, olhos amendoados (não gigantes), sobrancelhas bem feitas, cílios, brilho labial, sorriso de mocinha de novela.
@@ -68,5 +68,5 @@ ORDEM: gere as 4 primeiras (1 a 4) e, depois, as outras 4 (5 a 8).
 
 Salve como VERSÃO 3, sem apagar as anteriores:
 Documentos/Novelinhas/02-personagens/<pasta>/ficha_mestre_v3.png
-(pastas: vitoria, barbara, romeu, seu-justino, dona-zuzu, bento, dona-fortunata, graca)
+(pastas: lene, barbara, romeu, seu-justino, dona-zuzu, bento, dona-fortunata, graca)
 ```

@@ -22,7 +22,7 @@ Toda sacada precisa:
 | A | **O pelo não mente** | Regra da espécie: quando alguém mente, a **ponta das orelhas fica vermelha**. Nunca é explicada no começo | Parte 1: a vilã diz "não recebi Pix nenhum" e a orelha avermelha. Parte 3: a vó revela "eu soube na hora, olha a orelha dela". Quem volta na parte 1 vê |
 | B | **"Um passarinho me contou"** | Um passarinho fixo aparece escondido no fundo quando um segredo vai ser revelado, e **pia no momento do karma** | Pousado no fio em cima do portão da vilã na parte 1; pia quando ela é desmascarada |
 | C | **O ditado do karma** | Cada arco termina com um ditado popular acontecendo **ao pé da letra** | "A mentira tem perna curta": o salto plataforma da vilã quebra no palco do karaokê |
-| D | **Nome é destino** | Nomes comuns que revelam o papel depois de alguns episódios | A mocinha se chama **Vitória**: ela sempre vence no fim |
+| D | **Nome é destino** | Nomes comuns que revelam o papel depois de alguns episódios | A mocinha se chama **Lene** (🟡 de Helena, "a que brilha": combina com a mecha prateada e com ser a esperança da vila). Até 13/12 se chamava Vitória ("ela sempre vence no fim"); o dono trocou o nome |
 | E | **A prova estava na tela** | A pista que resolve o mistério aparece já na parte 1 | Na 1ª cena, o nome da vilã aparece logo acima do Seu Arlindo na lista de contatos |
 | F | **Personagens cruzados** | Quem vai ganhar o próximo arco aparece no fundo antes | O galã paquerando lá atrás na festa |
 | G | **Tema musical de cada um** | Cada personagem tem um trechinho de música; o da vilã toca baixinho até quando ela finge ser boazinha | Trilha |
@@ -100,8 +100,8 @@ O dono gostou muito de "Fuzuês", mas escolheu **Orelhudos** por ter relação d
 2. **Ficha da espécie + língua das orelhas** (orelhas mostram emoção; ponta vermelha = mentira, sutil).
 3. **Água:** molhou, fica "pelado"; banho de talco. Usar para situações embaraçosas e engraçadas. **O Fechamento** (22h) e **o Muro** entram junto.
 4. **Som do karma:** ✅ a Redoma pisca e brilha com um "BUUM" (ideia do dono; ver abaixo).
-5. **Trama B do Pix: Romeu** diz "você é a única" para consolar a Vitória, e a orelha avermelha. **Não é revelado neste arco**: vira a semente do arco dele (trai com outras).
-6. **Nomes "nome é destino":** Vitória, Bárbara, Dona Cida, Seu Justino, Dona Zuzu, Romeu, Bento.
+5. **Trama B do Pix: Romeu** diz "você é a única" para consolar a Lene, e a orelha avermelha. **Não é revelado neste arco**: vira a semente do arco dele (trai com outras).
+6. **Nomes "nome é destino":** Lene, Bárbara, Dona Cida, Seu Justino, Dona Zuzu, Romeu, Bento.
 
 ## ✅ O karma é a Redoma brilhando (ideia do dono, 13/12/2026)
 Quando o karma bate e a justiça é feita, **a barreira que cobre a cidade pisca e brilha, com um som de "BUUM"**.
@@ -114,8 +114,8 @@ Quando o karma bate e a justiça é feita, **a barreira que cobre a cidade pisca
 - **Camada lenta (opcional):** cada justiça deixa a Redoma um pouquinho mais clara; mentiras grandes a deixam mais escura. Mudança quase invisível de um arco para outro; só quem acompanha percebe.
 - **Produção:** um plano fixo da vila com a Redoma brilhando, gerado uma vez e **reaproveitado em todo karma** (vira vinheta do canal, sem custo extra por episódio).
 
-## Vitória e a Redoma (dono, 13/12/2026)
-A Vitória é a protagonista e pode, no futuro, **descobrir o segredo da Redoma**, no fim da temporada. Isso abre a chance de mudar o foco e sair da vila. Muito drama antes disso.
+## Lene e a Redoma (dono, 13/12/2026)
+A Lene é a protagonista e pode, no futuro, **descobrir o segredo da Redoma**, no fim da temporada. Isso abre a chance de mudar o foco e sair da vila. Muito drama antes disso.
 
 ## 🟡 Anatomia do Orelhudo: o que o diferencia de um coelho (proposta do Claude)
 | Parte | Orelhudo | Coelho (evitar) |
@@ -131,7 +131,7 @@ Referência mais próxima: **Dona Cida**.
 ### 🟡 Assinatura de orelha de cada personagem (raiz sempre na lateral da cabeça)
 | Personagem | Como usa as orelhas |
 |---|---|
-| Vitória | Longas, soltas para trás dos ombros, como cabelo comprido |
+| Lene | Longas, soltas para trás dos ombros, como cabelo comprido |
 | Bárbara | Finas, empinadas para cima e para fora em "V" (nariz em pé) |
 | Dona Cida | Compridíssimas, caindo até o peito (de tanto que já escutou) |
 | Seu Justino | Médias, abertas para os lados como alças de xícara, uma com a ponta faltando, lápis atrás |
@@ -149,7 +149,7 @@ Referência mais próxima: **Dona Cida**.
 - Combina com a camada lenta: a Redoma é o "juiz" da vila (justiça a deixa mais clara, mentira mais escura) e o karma é o momento em que ela registra uma justiça. Cor e jeito do brilho do karma: rever nesse novo tom.
 
 ## 💡 Ideia do dono para o futuro (13/12/2026): o mundo lá fora
-- O **mundo lá fora está corrompido** pela mentira. A vila está sendo **protegida** porque é **a última esperança**, por causa da **Vitória**: a mecha prateada já insinua que ela traz algo capaz de mudar a vila.
+- O **mundo lá fora está corrompido** pela mentira. A vila está sendo **protegida** porque é **a última esperança**, por causa da **Lene**: a mecha prateada já insinua que ela traz algo capaz de mudar a vila.
 - Depois de muitos episódios dentro da vila, quando eles conseguirem **purificar a vila e sair**, começam as **aventuras do lado de fora**, tentando devolver a esperança à sociedade de lá, com personagens **mais estranhos, mais feios e mais maus**.
 - O começo continua simples e "bobo" para chamar o público; isso é camada de longo prazo.
 - 🟡 Para discutir: isso conversa com "a Redoma é castigo". Possível virada: todo mundo acha que é castigo, e no fim descobre que é proteção.
@@ -166,7 +166,7 @@ Referência mais próxima: **Dona Cida**.
 | 3 | **Vulto sem orelhas** | Raramente, 1 segundo de um vulto na névoa: cabeça lisa, sem orelhas | Os de fora não têm como mostrar a verdade |
 | 4 | **Orelha cortada do Seu Justino** | Já está na ficha dele e nunca é explicada | Ele chegou perto da borda um dia: por isso é rabugento e "justo" |
 | 5 | **Frases da Dona Cida em tom de piada** | "Lá fora é pior, minha filha." / "No meu tempo, a Redoma era clarinha." Todo mundo ri | A vó sabia de tudo |
-| 6 | **Mecha da Vitória** | No karma, quando a Redoma brilha, a mecha prateada dá um brilho junto, quase imperceptível | A Redoma reage a ela: ela é a esperança |
+| 6 | **Mecha da Lene** | No karma, quando a Redoma brilha, a mecha prateada dá um brilho junto, quase imperceptível | A Redoma reage a ela: ela é a esperança |
 | 7 | **Redoma mais clara a cada justiça** | A camada lenta que já existe | Quanto mais pura a vila, mais forte a proteção, até poder abrir |
 
 **Como revelar:** no fim da temporada, uma montagem rápida com todas as pistas ("lembra disso?"). Pistas sutis também geram **teorias nos comentários**, o que ajuda o algoritmo.

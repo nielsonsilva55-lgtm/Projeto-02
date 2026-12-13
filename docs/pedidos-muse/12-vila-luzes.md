@@ -1,5 +1,7 @@
 # 📦 Pedido ao Muse 12: a vila em 3 horários (edição da vista escolhida)
 
+> ❌ **Substituído pelo pedido 20** (`20-vila-horarios.md`), já no tom de castigo e na base com a praça na frente.
+
 > ⏸️ Em espera: o dono quer a Redoma com ar de castigo primeiro (pedido 13). Refazer este pedido a partir da nova versão.
 
 > 13/12/2026. Aqui **editar é o que queremos**: mesma vila, só muda a luz. Pode ser na mesma conversa.

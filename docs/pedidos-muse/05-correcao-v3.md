@@ -1,8 +1,8 @@
-# 📦 Pedido ao Muse 05: correção v3 (Vitória, Bento, Dona Fortunata + Romeu)
+# 📦 Pedido ao Muse 05: correção v3 (Lene, Bento, Dona Fortunata + Romeu)
 
 > ⚠️ Não mandado: substituído pelo pedido 06 (nariz humanizado), em 13/12/2026.
 
-> 13/12/2026. Resultado da v2: Seu Justino, Graça e Dona Zuzu ficaram ótimos; Bárbara boa. Refazer: Vitória, Bento e Dona Fortunata. O Romeu vai na 4ª vaga para virar galã (se não gostar, fica a v2).
+> 13/12/2026. Resultado da v2: Seu Justino, Graça e Dona Zuzu ficaram ótimos; Bárbara boa. Refazer: Lene, Bento e Dona Fortunata. O Romeu vai na 4ª vaga para virar galã (se não gostar, fica a v2).
 > **Como mandar:** cola o texto e anexa as 4 fichas v2 (a lilás, a creme, a branca e o azul). As referências boas o Muse abre na pasta.
 
 ```
@@ -16,7 +16,7 @@ Anexei 4 fichas que ainda precisam de ajuste. Mesmas regras de antes: NÃO use a
 
 QUEM É QUEM NOS ANEXOS (pela cor) E O QUE FAZER:
 
-1) VITÓRIA = a LILÁS de bandana amarela. É a PROTAGONISTA, mulher de 25 anos. Dois problemas:
+1) LENE = a LILÁS de bandana amarela. É a PROTAGONISTA, mulher de 25 anos. Dois problemas:
 - Ela ficou com DOIS PARES DE ORELHAS (orelhinhas redondas com brinco do lado do rosto + as orelhas compridas atrás). Ela tem UM PAR SÓ: as orelhas compridas, que nascem nas laterais da cabeça e caem soltas para trás dos ombros como um cabelo comprido. Os brincos de argolinha vão na base dessas orelhas compridas.
 - Ela ficou com cara de criança (cabeça grande e redonda, olhos enormes). Deixe-a ADULTA e a MAIS BONITA da vila: cabeça menor em relação ao corpo, pescoço mais longo, corpo de mulher adulta mais alto e esguio, rosto mais oval e delicado, olhos amendoados (não gigantes), sobrancelhas bem feitas, cílios, brilho labial, sorriso bonito de mocinha de novela. Proporções de adulta como a GRAÇA (referência).
 - Mantenha: pelo lilás, mecha prateada, bandana amarela, nariz de bolinha pequeno e delicado, sem bigodes, avental rosa de manicure com esmalte e lixa no bolso, camiseta branca, jeans, chinelo e relógio.
@@ -42,5 +42,5 @@ ORDEM: as 4 de uma vez.
 
 Salve como VERSÃO 3, sem apagar as anteriores:
 Documentos/Novelinhas/02-personagens/<pasta>/ficha_mestre_v3.png
-(pastas: vitoria, bento, dona-fortunata, romeu)
+(pastas: lene, bento, dona-fortunata, romeu)
 ```

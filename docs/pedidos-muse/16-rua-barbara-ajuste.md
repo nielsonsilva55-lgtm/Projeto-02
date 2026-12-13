@@ -8,7 +8,7 @@ AJUSTE DO CENÁRIO: RUA E PORTÃO DA BÁRBARA
 
 Continua o mesmo cenário da rua. A imagem rua_v1.png ficou ótima e vira a OFICIAL. Faça 2 coisas, nesta ordem:
 
-1) EDITE Documentos/Novelinhas/03-cenarios/rua-barbara/rua_v1.png e mude SÓ a casa da Bárbara (a da direita). Todo o resto fica exatamente igual: a casa verde-água da Vitória, a rua, os postes, os fios, as caixas d'água e o céu.
+1) EDITE Documentos/Novelinhas/03-cenarios/rua-barbara/rua_v1.png e mude SÓ a casa da Bárbara (a da direita). Todo o resto fica exatamente igual: a casa verde-água da Lene, a rua, os postes, os fios, as caixas d'água e o céu.
 - A fachada rosa e o toldo rosa listrado ficaram iguais ao salão de beleza da vila e vão confundir. Pinte a fachada de AMARELO-OURO brilhante, troque o toldo listrado por um toldo com ESTAMPA DE ONCINHA e troque os losangos coloridos do muro por uma faixa de azulejos com estampa de oncinha.
 - Mantenha os dois leões de louça, o portãozinho dourado, as molduras douradas das janelas, a luminária e os vasos de flores.
 Salve como rua_v2.png
