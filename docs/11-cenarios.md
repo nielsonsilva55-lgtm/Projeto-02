@@ -1,6 +1,7 @@
 # 🏘️ Cenários da Vila do Fuzuê (Passo 10)
 
-> 🟡 Proposta do Claude (13/12/2026). Nada decidido: falta a visão do dono para o visual da vila.
+> ✅ **Visual da vila: MISTURA** (dono, 13/12/2026): bairro brasileiro reconhecível (laje, tijolo, portão de ferro, fio de poste, varal) com casas levemente tortas e arredondadas, no jeito fantoche dos Orelhudos.
+> 🟡 Lista de lugares = proposta do Claude.
 > Regra de produção: **um cenário por pedido** ao Muse; cada cenário **vazio** (sem personagens), para servir de fundo fixo em várias cenas.
 
 ## Lugares sugeridos
@@ -16,3 +17,6 @@
 ## Perguntas para o dono (o visual da vila)
 - Bairro de periferia brasileira (laje, tijolo, portão de ferro, fio de poste, varal), vilinha de interior (casinhas coloridas, praça com coreto) ou uma mistura?
 - O quanto "mágico": tudo realista, ou casas um pouco tortas e arredondadas, no jeito fantoche dos personagens?
+
+## Andamento
+- Pedido 11: vista geral da vila de dia (`docs/pedidos-muse/11-vila-geral.md`). Depois, editando a escolhida: entardecer, Fechamento e karma.
