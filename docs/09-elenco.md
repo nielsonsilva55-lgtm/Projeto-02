@@ -73,3 +73,9 @@ Arquivos em `elenco/vitoria/`.
 ✅ **Vitória escolhida: versão LAVANDA** (V3), pelo dono em 13/12/2026 → `elenco/vitoria/ficha_mestre.png`. Próximo: pedido ao Muse 03 (`docs/pedidos-muse/03-elenco-orelhudos.md`).
 
 🟡 **Reservas (sugestão do Claude):** Dona Fortunata (patroa rica: "fortuna") e Graça (diarista: humilde, trabalha quase "de graça"), para o arco "O anel da patroa".
+
+## Pedido 03, mensagem A: resultado (13/12/2026)
+Fichas v1 em `elenco/dona-zuzu`, `elenco/seu-justino`, `elenco/dona-cida`, `elenco/barbara`.
+⚠️ **Problema apontado pelo dono:** vários estão com **anatomia de coelho** (nariz de coelho com o "Y" no lábio, bigodes, orelhas saindo do topo da cabeça). Seu Justino e Dona Zuzu são os mais evidentes; a Bárbara também (orelhas altas no topo). O dono quer uma **criatura própria**. Correção depois que chegarem as 4 da mensagem B.
+**Causa provável:** "orelhas grandes e compridas" + a Vitória lavanda como referência (ela também tem focinho de coelho) levam a IA para "coelho".
+**Mais próxima do que queremos:** Dona Cida (orelhas saindo dos lados, nariz de bolinha, boca de fantoche, sem bigodes).

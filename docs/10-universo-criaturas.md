@@ -116,3 +116,14 @@ Quando o karma bate e a justiça é feita, **a barreira que cobre a cidade pisca
 
 ## Vitória e a Redoma (dono, 13/12/2026)
 A Vitória é a protagonista e pode, no futuro, **descobrir o segredo da Redoma**, no fim da temporada. Isso abre a chance de mudar o foco e sair da vila. Muito drama antes disso.
+
+## 🟡 Anatomia do Orelhudo: o que o diferencia de um coelho (proposta do Claude)
+| Parte | Orelhudo | Coelho (evitar) |
+|---|---|---|
+| Orelhas | Saem dos **lados da cabeça** (onde ficam as orelhas humanas), largas, macias, com franja de pelo na ponta | Saem do topo da cabeça, finas e retas |
+| Nariz | **Nariz de bolinha**, redondo e macio | Narizinho triangular com lábio em "Y" |
+| Boca | Larga e expressiva, com lábios | Boquinha de coelho, dentes da frente grandes |
+| Bigodes | **Nenhum** | Bigodes finos |
+| Rosto | Redondo e mais achatado, tipo fantoche de cinema | Focinho comprido |
+| Cauda | **Nenhuma** | Pompom |
+Referência mais próxima: **Dona Cida**.
