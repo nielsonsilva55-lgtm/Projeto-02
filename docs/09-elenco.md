@@ -59,3 +59,13 @@ Sugestão do Claude, detalhada no pedido ao Muse: `docs/pedidos-muse/01-fichas-e
 | **Romeu** | Galã malandro | a criar |
 | **Bento** | Mocinho bonzinho | a criar |
 Os nomes da fase padaria (Kátia Piry, Kibelly, Dona Fubá, Seu Pururuca, Esfirlei, Pasquale, Polvílio) foram substituídos.
+
+## Vitória: 4 versões (13/12/2026), leitura do Claude
+Arquivos em `elenco/vitoria/`.
+| Versão | Leitura |
+|---|---|
+| V1 Dourada | Simpática, mas é a mesma de antes: rosto redondo, corpo baixinho, pouco destaque |
+| V2 Caramelo cacheada | A mais bonita e adulta (corpo mais alto, rosto mais fino), identificação brasileira forte. ⚠️ As orelhas sumiram nos cachos e o rosto ficou quase humano: perde a marca da espécie (e a orelha é onde aparece a mentira) |
+| V3 Lavanda | Orelhas lindas e visíveis, mecha prateada bem destacada. Corpo baixinho, rosto um pouco infantil |
+| V4 Pérola azulada | A cor mais única da vila; orelhas longas. A mecha prateada some no pelo prateado. Corpo baixinho |
+**Sugestão:** juntar o melhor: corpo e rosto da V2 + orelhas longas bem visíveis (separadas dos cachos) + escolher a cor.
