@@ -69,3 +69,5 @@ Arquivos em `elenco/vitoria/`.
 | V3 Lavanda | Orelhas lindas e visíveis, mecha prateada bem destacada. Corpo baixinho, rosto um pouco infantil |
 | V4 Pérola azulada | A cor mais única da vila; orelhas longas. A mecha prateada some no pelo prateado. Corpo baixinho |
 **Sugestão:** juntar o melhor: corpo e rosto da V2 + orelhas longas bem visíveis (separadas dos cachos) + escolher a cor.
+
+✅ **Vitória escolhida: versão LAVANDA** (V3), pelo dono em 13/12/2026 → `elenco/vitoria/ficha_mestre.png`. Próximo: pedido ao Muse 03 (`docs/pedidos-muse/03-elenco-orelhudos.md`).
