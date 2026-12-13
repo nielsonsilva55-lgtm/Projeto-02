@@ -31,8 +31,8 @@
 |---|---|---|---|
 | 7 | **Nome do canal e da série** | Nome curto, fácil de buscar, livre como @ nas 4 plataformas | ⬜ |
 | 8 | **Identidade visual** | Estilo de arte, cores, logo, vinheta de abertura, capa, fonte e cor da legenda | ⬜ (o dono está desenvolvendo a parte gráfica) |
-| 9 | **Elenco fixo** ("bíblia" dos personagens) | Nome, personalidade, visual, figurino fixo, voz, bordão de cada um | ⬜ |
-| 10 | **Cenários fixos** (o "mapa do bairro") | Ex.: casa da família, padaria, salão, feira, escola, igreja/praça, mansão do rico | ⬜ |
+| 9 | **Elenco fixo** ("bíblia" dos personagens) | Nome, personalidade, visual, figurino fixo, voz, bordão de cada um. Cada um com ficha mestre, turnaround, expressões e poses em fundo neutro | ⬜ · método 🟡 em `docs/08-biblia-visual.md` (ideia do dono) |
+| 10 | **Cenários fixos** (o "mapa do bairro") | Ex.: casa da família, padaria, salão, feira, escola, igreja/praça, mansão do rico. Cada um com folha de cenário (vários ângulos) | ⬜ |
 | 11 | **Vozes e narração** | Só diálogo · narrador + diálogo. Provedor: Minimax (Runpod) · Gemini · outro. Teste de vozes antes | ⬜ (o dono não gostou da narração do piloto) |
 
 ## Fase 3: Fórmula do roteiro (o "como contar")
@@ -46,7 +46,7 @@
 ## Fase 4: Planejamento da produção (ainda sem gastar)
 | Passo | O que decidir | Opções / observações | Status |
 |---|---|---|---|
-| 16 | **Ferramentas de cada etapa** | Imagem (Nano Banana) · animação (InfiniteTalk / Veo / outra) · voz · trilha | 🟡 assinaturas em vez de pagar por uso · **teste grátis Gemini + Kling em andamento** · **Muse gera imagens: 1º teste aprovado com ajustes (Tati pareceu criança)** (`episodios/arco01-pix-errado/teste-gratis-prompts.md`) · opções em `docs/07-ferramentas.md` |
+| 16 | **Ferramentas de cada etapa** | Imagem (Nano Banana) · animação (InfiniteTalk / Veo / outra) · voz · trilha | 🟡 assinaturas em vez de pagar por uso · **teste grátis Gemini + Kling em andamento** · **Muse gera imagens: qualidade ✅ aprovada pelo dono (teste 1)** (`episodios/arco01-pix-errado/teste-gratis-prompts.md`) · opções em `docs/07-ferramentas.md` |
 | 17 | **Qualidade x custo** | 480p barato · 720p/1080p mais caro; quantas cenas animadas por episódio | ⬜ |
 | 18 | **Orçamento** | Teto mensal, custo-alvo por episódio, quanto aguentar sem receita (~90 dias) | ⬜ |
 | 19 | **Trilha e efeitos** | Biblioteca grátis (YouTube, Pixabay) ou paga (Epidemic) | ⬜ |
@@ -69,4 +69,4 @@
 
 ---
 
-### 👉 Próximo passo: **Passo 15, modelo de roteiro** (+ primeiro roteiro completo de exemplo)
+### 👉 Próximo passo sugerido: **Passo 5, a "pele"** (humano estilizado ou não humano), junto com a parte gráfica do dono. Tudo da bíblia visual depende disso.

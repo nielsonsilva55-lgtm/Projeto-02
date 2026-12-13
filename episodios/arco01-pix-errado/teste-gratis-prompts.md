@@ -94,7 +94,7 @@ Prompt enviado ao Muse para testar se ele mesmo gera imagens na qualidade deseja
 - saiu sem texto nem marca d'água?
 - o cenário parece brasileiro?
 
-**Resultado (13/12/2026): 🟡 aprovado com ajustes.** Imagens salvas em `teste-muse/tati_ficha_v1.png` e `teste-muse/cena_A_v1.png`.
+**Resultado (13/12/2026): ✅ aprovado pelo dono como teste de qualidade de imagem.** (A idade da Tati fica para quando o personagem for definido.) Imagens salvas em `teste-muse/tati_ficha_v1.png` e `teste-muse/cena_A_v1.png`.
 
 | Critério | Avaliação |
 |---|---|
@@ -111,5 +111,5 @@ Prompt enviado ao Muse para testar se ele mesmo gera imagens na qualidade deseja
 
 **Respostas do Muse:** gerador próprio do Muse (não informou o modelo por trás); 1152×2048 PNG; sem cobrança por imagem, entra no plano do Muse (limite de quantidade não informado); mantém o personagem usando a ficha como referência, com variações ocasionais que se refazem; uso comercial permitido segundo o Muse (conferir nos termos do Muse).
 
-**Próximo teste sugerido (aguardando o dono):** ficha v2 com Tati claramente adulta + close chocada em 3/4 + sentada chorando de lado.
+**Próximo passo:** o dono preferiu não fazer o teste 2 agora. Os personagens serão feitos do jeito certo, com a bíblia visual (`docs/08-biblia-visual.md`), depois de decidir a pele.
 
