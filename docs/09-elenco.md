@@ -114,3 +114,16 @@ Pedido seguinte: `docs/pedidos-muse/05-correcao-v3.md`.
 - ✅ **Nariz humanizado** (formato de nariz de gente, coberto de pelo), como o da Dona Cida e o da Bárbara antiga. ❌ Nada de nariz de bolinha.
 - ✅ **Dona Cida está perfeita:** ficha mestre aprovada, não muda nada (`elenco/dona-cida/ficha_mestre_v1.png`).
 - Pedido seguinte: `docs/pedidos-muse/06-nariz-humanizado.md` (os 8 ganham nariz humanizado; Vitória, Bento, Fortunata e Romeu ganham também os ajustes da v3).
+
+## Nariz humanizado (v3): resultado (13/12/2026)
+Fichas v3 em `elenco/<nome>/ficha_mestre_v3.png` (a Graça v3 não chegou).
+| Personagem | v3 | Leitura do Claude |
+|---|---|---|
+| **Seu Justino** | ✅ aprovar | Narigão caído de velho rabugento, o resto igual |
+| **Dona Zuzu** | ✅ aprovar | Nariz pequeno e arrebitado |
+| **Bárbara** | ✅ aprovar | Nariz largo e achatado, igual ao da antiga |
+| **Dona Fortunata** | 🟡 dono decide | Saiu do coelho: sem orelhas soltas (ficaram no coque), cara de madame com desprezo. Rosto mais humano/realista que os outros |
+| **Vitória** | ❌ | Só o nariz mudou (1,2% da imagem): continua com 2 pares de orelhas e cara de criança |
+| **Bento** | ❌ | Só o nariz mudou (0,7%): continua coelho e menino |
+| **Romeu** | ❌ | Refeito (36%), mas perdeu as orelhas grandes (ficaram pequenas e pontudas), rosto humano realista e mais velho. Sem orelha grande, a trama B dele (a ponta vermelha na mentira) não funciona |
+**Descoberta:** com a ficha antiga anexada, o Muse **edita** a imagem (muda só detalhes). Para mudanças grandes, fazer **do zero**. Pedido: `docs/pedidos-muse/07-do-zero.md`.

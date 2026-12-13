@@ -67,3 +67,5 @@ Novelinhas/
 - A palavra "fantoche" puxa o estilo para **Muppets**: mais adulto e expressivo.
 - Melhor referência é **um personagem já aprovado** ("mesma anatomia do Seu Justino v2").
 - Conferir sempre: a IA pode criar **dois pares de orelhas** (orelha humana + orelha comprida).
+- **Editar × criar do zero:** com a ficha antiga anexada e "mantenha o resto", o Muse **edita** a imagem (muda 1 a 5% dos pixels). Ótimo para detalhe (nariz, cor de roupa). Para orelha, idade ou rosto, pedir **do zero**, sem anexar a ficha antiga, usando os personagens aprovados como modelo.
+- **Brinco puxa orelha humana:** pedir brinco pode fazer a IA criar uma orelhinha humana para pendurá-lo. Na Vitória: sem brincos.
