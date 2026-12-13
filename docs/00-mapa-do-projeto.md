@@ -23,7 +23,7 @@
 | 2 | **Plataformas** | YouTube, TikTok, Instagram/Facebook, Kwai | ✅ Todas |
 | 3 | **Público** | Mulheres 25–55 · jovens · religioso · amplo | ✅ Amplo |
 | 4 | **Nicho / formato** | A) Novela de bairro · B) O Disfarce (karma) · C) Novelão diário · D) Bichos | ✅ **Elenco fixo + histórias soltas em arcos de 3 partes.** Base inicial no bairro (🟡 provisória), expansível para outros lugares |
-| 5 | **Universo / "pele"** | Humanos estilizados · objetos/bichos personificados (Padaria, Quintal da Vó, Festa, Casa, Caramelos) · estilo próprio (crochê, massinha) | 🟡 **dono quer estilo "tipo Lorax" (Illumination), sem copiar personagens; testar humano e criatura original** (`docs/testes/teste-estilo-lorax.md`) · **dono gostou da criatura lilás; ajuste para parecer adulta em teste** (`docs/testes/teste-criatura-adulta.md`) · **teste das 3 peles feito (humana forte; coxinha e rosa saíram como "fantasia")** (`docs/testes/teste-3-peles.md`) · ideias em `docs/03-ideias-identidade.md` |
+| 5 | **Universo / "pele"** | Humanos estilizados · objetos/bichos personificados (Padaria, Quintal da Vó, Festa, Casa, Caramelos) · estilo próprio (crochê, massinha) | 🟡 **dono quer estilo "tipo Lorax" (Illumination), sem copiar personagens; testar humano e criatura original** (`docs/testes/teste-estilo-lorax.md`) · **dono gostou da criatura lilás; versão adulta V2 como base provisória** (`docs/testes/teste-criatura-adulta.md`) · **teste das 3 peles feito (humana forte; coxinha e rosa saíram como "fantasia")** (`docs/testes/teste-3-peles.md`) · ideias em `docs/03-ideias-identidade.md` |
 | 6 | **Tom das histórias** | Drama puro · drama com humor · suspense ("quem foi?") · mistura | ✅ **Drama com humor como base + arcos de suspense de vez em quando** |
 
 ## Fase 2: Identidade (a "cara" do canal)
@@ -46,7 +46,7 @@
 ## Fase 4: Planejamento da produção (ainda sem gastar)
 | Passo | O que decidir | Opções / observações | Status |
 |---|---|---|---|
-| 16 | **Ferramentas de cada etapa** | Imagem (Nano Banana) · animação (InfiniteTalk / Veo / outra) · voz · trilha | 🟡 assinaturas em vez de pagar por uso · **teste grátis Gemini + Kling em andamento** · **Muse gera imagens: qualidade ✅ aprovada pelo dono (teste 1)** (`episodios/arco01-pix-errado/teste-gratis-prompts.md`) · opções em `docs/07-ferramentas.md` |
+| 16 | **Ferramentas de cada etapa** | Imagem (Nano Banana) · animação (InfiniteTalk / Veo / outra) · voz · trilha | 🟡 assinaturas em vez de pagar por uso · **teste grátis Gemini + Kling em andamento** · **Muse gera imagens: qualidade ✅ aprovada pelo dono (teste 1)** · **teste de animação + voz no Muse em andamento** (`docs/testes/teste-animacao-voz.md`) (`episodios/arco01-pix-errado/teste-gratis-prompts.md`) · opções em `docs/07-ferramentas.md` |
 | 17 | **Qualidade x custo** | 480p barato · 720p/1080p mais caro; quantas cenas animadas por episódio | ⬜ |
 | 18 | **Orçamento** | Teto mensal, custo-alvo por episódio, quanto aguentar sem receita (~90 dias) | ⬜ |
 | 19 | **Trilha e efeitos** | Biblioteca grátis (YouTube, Pixabay) ou paga (Epidemic) | ⬜ |
