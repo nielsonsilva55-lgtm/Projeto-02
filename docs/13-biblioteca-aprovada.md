@@ -1,7 +1,7 @@
 # 📗 Biblioteca oficial (`04-aprovadas`): índice
 
-> 🟡 **PROPOSTA, aguardando o "sim" do dono.** Nada disto está na pasta `04-aprovadas` ainda.
-> Todos os itens abaixo já foram aprovados um a um no chat (13/12/2026); falta o sim para **esta lista e esta numeração**.
+> ✅ **Lista e numeração aprovadas pelo dono (13/12/2026).** Números travados.
+> Cópia para a pasta `04-aprovadas` do notebook: pedida ao Muse (brief 021), a conferir.
 
 ## Personagens (P)
 | Nº | Personagem | Arquivo no projeto | Observação |

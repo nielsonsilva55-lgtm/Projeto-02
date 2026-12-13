@@ -13,6 +13,9 @@
 | `05-cenas` | Cenas geradas a partir das imagens aprovadas | Muse |
 | `06-resultados` | O que foi gerado, esperando a aprovação do dono | Muse |
 
+## Onde o Muse salva (✅ confirmado pelo dono)
+Fichas e cenários novos → `02` / `03`; cenas → `05`; tudo o que espera o ok do dono aparece em `06`.
+
 ## O fluxo
 1. Claude escreve o **brief** em `01-briefs`.
 2. O Muse gera **usando as imagens aprovadas como referência** e salva o resultado.
@@ -26,7 +29,7 @@
 - A protagonista é **LENE** (antes Vitória). Só ela mudou de nome.
 - Enquanto Claude não estiver conectado ao notebook, os briefs continuam indo pelo chat (e ficam guardados em `docs/pedidos-muse/`).
 
-## 🟡 Numeração proposta pelo Claude (aguardando o dono)
+## ✅ Numeração (aprovada pelo dono, 13/12/2026)
 - **P** = personagem (P01, P02…), **C** = cenário (C01, C02…). A letra evita confusão quando a cena cita os dois: "P01 no C03".
 - Nome do arquivo: número + nome, ex.: `P01-lene.png`, `C03-rua.png`.
 - Um índice (`04-aprovadas/indice.md`) lista número → o que é → de qual arquivo veio → data do sim. Cópia no projeto: `docs/13-biblioteca-aprovada.md`.
