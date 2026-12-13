@@ -1,0 +1,23 @@
+BIBLIOTECA OFICIAL - NOVELINHAS (aprovada pelo dono em 13/12/2026)
+Números TRAVADOS: nunca substitua uma imagem desta pasta. Se algo mudar, ganha número novo e o antigo fica "aposentado" aqui.
+
+PERSONAGENS
+P01  Lene (protagonista, manicure; antes se chamava Vitória) - aprovada "por enquanto"
+P02  Dona Cida (avó da Lene)
+P03  Bárbara (vizinha vilã)
+P04  Dona Zuzu (cabeleireira fofoqueira)
+P05  Seu Justino (senhorio rabugento, mas justo)
+P06  Romeu (galã malandro)
+P07  Bento (bobão bonzinho)
+P08  Dona Fortunata (patroa rica, orelhas presas no coque)
+P09  Graça (diarista) - PENDENTE: aprovada, mas o arquivo ainda não chegou
+
+CENÁRIOS
+C01  Casa da Lene: cozinha
+C02  Casa da Lene: sala (sofá da Dona Cida)
+C03  Rua: casa da Lene (verde-água) em frente à casa da Bárbara (amarelo-ouro, oncinha, leões)
+C04  Portão da Bárbara
+C05  Salão da Dona Zuzu (com a cadeira de talco)
+C06  Salão: cantinho da manicure da Lene
+C07  Praça de dia (palco de karaokê e telão)
+C08  Praça: festa de aniversário da Bárbara (noite)
