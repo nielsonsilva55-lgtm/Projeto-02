@@ -94,4 +94,22 @@ Prompt enviado ao Muse para testar se ele mesmo gera imagens na qualidade deseja
 - saiu sem texto nem marca d'água?
 - o cenário parece brasileiro?
 
-**Resultado:** _(preencher)_
+**Resultado (13/12/2026): 🟡 aprovado com ajustes.** Imagens salvas em `teste-muse/tati_ficha_v1.png` e `teste-muse/cena_A_v1.png`.
+
+| Critério | Avaliação |
+|---|---|
+| Mesmo rosto, cabelo e roupa | ✅ Excelente: rosto, sardas, sobrancelhas, bandana (até o nó), avental com as ferramentas, jeans e chinelo iguais |
+| Qualidade 3D | ✅ No nível do piloto ou acima; cozinha muito rica em detalhe e luz |
+| Vertical / resolução | ✅ 1152×2048 (o piloto saiu em 768×1376) |
+| Mãos e dedos | ✅ Normais |
+| Texto / marca d'água | ✅ Sem marca d'água. Só bilhetes da geladeira com "letras" ilegíveis (aceitável, evitar close neles) |
+| Cenário brasileiro | ✅ Geladeira velha com ímãs, azulejo, pia com louça, bananas, pano de prato |
+| **Idade aparente** | ❌ **Parece uma menina de 12 a 14 anos, não uma mulher de 25.** Problema sério: história adulta (dinheiro, briga) com visual infantil é linha vermelha e aumenta o risco de o vídeo ser tratado como "conteúdo infantil" |
+| Enquadramento | ⚠️ Pedi plano médio e veio corpo inteiro; o rosto fica pequeno no vertical |
+| Teste de consistência | ⚠️ Fácil demais: a cena repete a pose da ficha (de frente, em pé). Falta testar outro ângulo, close e outra emoção |
+| Olhar | ⚠️ Ela olha para o lado, não para o celular (detalhe) |
+
+**Respostas do Muse:** gerador próprio do Muse (não informou o modelo por trás); 1152×2048 PNG; sem cobrança por imagem, entra no plano do Muse (limite de quantidade não informado); mantém o personagem usando a ficha como referência, com variações ocasionais que se refazem; uso comercial permitido segundo o Muse (conferir nos termos do Muse).
+
+**Próximo teste sugerido (aguardando o dono):** ficha v2 com Tati claramente adulta + close chocada em 3/4 + sentada chorando de lado.
+

@@ -78,7 +78,7 @@ O dono já tem **ChatGPT Plus** (com Codex), **Claude** e o **Muse** (agente que
 | Papel | Quem / o quê |
 |---|---|
 | Roteiro, prompts, montagem, legenda, som, controle de custos | **Claude** |
-| Gerar **imagens** (principal) | **ChatGPT Plus** (já pago; bom para manter personagens com imagem de referência) |
+| Gerar **imagens** (principal) | **Muse** (gerador próprio, sem custo por imagem; 1º teste 🟡 aprovado com ajustes em 13/12) ou **ChatGPT Plus** (já pago; bom para manter personagens com imagem de referência) |
 | Gerar imagens (comparação / reserva) | **Gemini grátis** (Nano Banana, limite diário) |
 | **Animar** as imagens | **Kling grátis** (créditos grátis); reserva: Hailuo/Vidu grátis; verificar se o **Sora** aparece no ChatGPT Plus |
 | **Operar o navegador** (colar prompts, baixar, organizar a pasta) | **Muse**, no notebook |

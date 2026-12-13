@@ -46,7 +46,7 @@
 ## Fase 4: Planejamento da produção (ainda sem gastar)
 | Passo | O que decidir | Opções / observações | Status |
 |---|---|---|---|
-| 16 | **Ferramentas de cada etapa** | Imagem (Nano Banana) · animação (InfiniteTalk / Veo / outra) · voz · trilha | 🟡 assinaturas em vez de pagar por uso · **teste grátis Gemini + Kling em andamento** (`episodios/arco01-pix-errado/teste-gratis-prompts.md`) · opções em `docs/07-ferramentas.md` |
+| 16 | **Ferramentas de cada etapa** | Imagem (Nano Banana) · animação (InfiniteTalk / Veo / outra) · voz · trilha | 🟡 assinaturas em vez de pagar por uso · **teste grátis Gemini + Kling em andamento** · **Muse gera imagens: 1º teste aprovado com ajustes (Tati pareceu criança)** (`episodios/arco01-pix-errado/teste-gratis-prompts.md`) · opções em `docs/07-ferramentas.md` |
 | 17 | **Qualidade x custo** | 480p barato · 720p/1080p mais caro; quantas cenas animadas por episódio | ⬜ |
 | 18 | **Orçamento** | Teto mensal, custo-alvo por episódio, quanto aguentar sem receita (~90 dias) | ⬜ |
 | 19 | **Trilha e efeitos** | Biblioteca grátis (YouTube, Pixabay) ou paga (Epidemic) | ⬜ |
