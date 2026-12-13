@@ -127,3 +127,18 @@ A Vitória é a protagonista e pode, no futuro, **descobrir o segredo da Redoma*
 | Rosto | Redondo e mais achatado, tipo fantoche de cinema | Focinho comprido |
 | Cauda | **Nenhuma** | Pompom |
 Referência mais próxima: **Dona Cida**.
+
+### 🟡 Assinatura de orelha de cada personagem (raiz sempre na lateral da cabeça)
+| Personagem | Como usa as orelhas |
+|---|---|
+| Vitória | Longas, soltas para trás dos ombros, como cabelo comprido |
+| Bárbara | Finas, empinadas para cima e para fora em "V" (nariz em pé) |
+| Dona Cida | Compridíssimas, caindo até o peito (de tanto que já escutou) |
+| Seu Justino | Médias, abertas para os lados como alças de xícara, uma com a ponta faltando, lápis atrás |
+| Dona Zuzu | Grandes, uma virada para a frente como antena |
+| Romeu | Penteadas para trás com gel, brilhantes |
+| Bento | Grandes e caídas, uma com a ponta dobrada |
+| Dona Fortunata | Enroladas num coque alto com prendedor de pérolas |
+| Graça | Amarradas para trás com lenço, para trabalhar |
+
+💡 🟡 **Ideia do Claude (Dona Fortunata):** a patroa vive com as orelhas presas no coque **para ninguém ler o que ela sente** (a orelha não mente). No karma do arco "O anel da patroa", o coque se desmancha em público e as orelhas mostram a mentira.

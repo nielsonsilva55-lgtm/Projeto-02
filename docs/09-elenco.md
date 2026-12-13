@@ -79,3 +79,16 @@ Fichas v1 em `elenco/dona-zuzu`, `elenco/seu-justino`, `elenco/dona-cida`, `elen
 ⚠️ **Problema apontado pelo dono:** vários estão com **anatomia de coelho** (nariz de coelho com o "Y" no lábio, bigodes, orelhas saindo do topo da cabeça). Seu Justino e Dona Zuzu são os mais evidentes; a Bárbara também (orelhas altas no topo). O dono quer uma **criatura própria**. Correção depois que chegarem as 4 da mensagem B.
 **Causa provável:** "orelhas grandes e compridas" + a Vitória lavanda como referência (ela também tem focinho de coelho) levam a IA para "coelho".
 **Mais próxima do que queremos:** Dona Cida (orelhas saindo dos lados, nariz de bolinha, boca de fantoche, sem bigodes).
+
+## Pedido 03, mensagem B: resultado (13/12/2026)
+Fichas v1 em `elenco/romeu`, `elenco/bento`, `elenco/dona-fortunata`, `elenco/graca`. Prancha do elenco inteiro mostrada ao dono.
+| Personagem | O que veio bem | O que corrigir |
+|---|---|---|
+| **Romeu** | Pose e roupa de malandro (camisa de folhagens, óculos na mão, relógio dourado) | Focinho branco de coelho com "Y", orelhas do topo; orelhas deviam vir penteadas com gel |
+| **Bento** | Macacão com graxa, olhar gentil, orelha dobrada | Coelho (orelhas, nariz em "Y") e **parece criança** (rosto de bebê, sardas): precisa de cara de homem de 30 anos |
+| **Dona Fortunata** | Roupa perfeita de patroa (veludo preto, pérolas, anel vermelho) | É a mais coelha de todas: orelha em pé no topo, bigodes; veio cabelo em coque em vez das orelhas presas no coque |
+| **Graça** | Personagem muito boa (cansada e gentil, chinelo, luvas amarelas) | Coelho (bigodes, "Y", orelhas caídas de coelho) e **roupa quase igual à da Vitória** (bandana amarela, avental rosa, camiseta branca, jeans): trocar cores |
+
+✅ **Dono aprovou corrigir a Vitória também** (13/12/2026), mantendo lilás, mecha prateada, bandana e rosto bonito.
+**Corrigir 8 de 9:** Vitória, Bárbara, Romeu, Seu Justino, Dona Zuzu, Bento, Dona Fortunata, Graça. Fica só a **Dona Cida**, que vira a referência de anatomia.
+Pedido: `docs/pedidos-muse/04-correcao-anatomia.md` (leva 1 = elenco do Arco 1; leva 2 = restante).

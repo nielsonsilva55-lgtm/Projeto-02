@@ -13,4 +13,6 @@
 
 
 ## ✅ Pele / universo (13/12/2026)
+> ⚠️ Substituído no mesmo dia: o universo final são os **Orelhudos** (criaturas de pelúcia) na **Vila do Fuzuê**. Ver `docs/10-universo-criaturas.md`.
+
 **Padaria:** personagens híbridos (cabeça de salgado com rosto esculpido no material + corpo humano adulto), qualidade de cinema padrão Illumination. Decidido pelo dono.
