@@ -71,3 +71,24 @@
   - alguns sites limitam uso automatizado, então usar com moderação para não arriscar a conta.
 - **Bônus:** os arquivos baixados ficam na pasta do notebook, e o Claude monta o vídeo direto, sem anexar nada.
 - **Status:** ainda não configurado (nenhuma pasta conectada em 13/12/2026).
+
+## 🟡 Plano atual (13/12/2026): zero investimento novo
+O dono já tem **ChatGPT Plus** (com Codex), **Claude** e o **Muse** (agente que controla o navegador no Windows; testado e funcionando). Não quer assinar Flow nem Kling agora.
+
+| Papel | Quem / o quê |
+|---|---|
+| Roteiro, prompts, montagem, legenda, som, controle de custos | **Claude** |
+| Gerar **imagens** (principal) | **ChatGPT Plus** (já pago; bom para manter personagens com imagem de referência) |
+| Gerar imagens (comparação / reserva) | **Gemini grátis** (Nano Banana, limite diário) |
+| **Animar** as imagens | **Kling grátis** (créditos grátis); reserva: Hailuo/Vidu grátis; verificar se o **Sora** aparece no ChatGPT Plus |
+| **Operar o navegador** (colar prompts, baixar, organizar a pasta) | **Muse**, no notebook |
+| Login nos sites, aprovações, **escolher as melhores imagens** | **O dono** |
+| Vozes | Pendente (Passo 11). Opção barata: os ~US$ 7,84 que sobraram na Runpod (voz custa centavos) |
+
+**Como os arquivos chegam ao Claude:** o Muse salva tudo em `Documentos/Novelinhas`, e depois o dono (ou o Muse) **anexa os arquivos nesta conversa** pelo navegador do notebook (claude.ai). No futuro, a pasta pode ser conectada direto, pelo app do Claude com Remote Control.
+
+**Cuidados com o Muse:**
+- ele usa os sites já logados pelo dono e nunca recebe senha;
+- não compra nem assina nada;
+- não muda configurações;
+- trabalha com o dono olhando, pelo menos no começo.
