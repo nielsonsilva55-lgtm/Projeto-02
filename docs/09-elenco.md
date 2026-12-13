@@ -160,3 +160,19 @@ Dono decide: fica assim, ou refaz numa **conversa nova** do Muse (`docs/pedidos-
 ✅ **Aprovado pelo dono (13/12/2026), com o nariz assim.**
 
 ✅ **Graça v3 aprovada pelo dono (13/12/2026). Elenco fechado: 9 de 9 fichas mestre.**
+
+## Vilões (13/12/2026)
+| Quem | Tipo | Onde |
+|---|---|---|
+| **Bárbara** | Vilã: a vizinha que recebe o Pix e nega | Arco 1 (Pix errado) |
+| **Dona Fortunata** | Vilã: a patroa rica e arrogante; sabe o segredo das orelhas | "O anel da patroa" + mistério da Redoma |
+| **Romeu** | Meio vilão: o malandro que trai (orelha vermelha no "você é a única") | Trama B do Pix e arco próprio |
+| **Dona Zuzu** | Meio vilã: a fofoqueira que espalha tudo | Em quase todos os arcos |
+| Seu Justino | **Não é vilão** (dono): rabugento, mas justo | — |
+
+🟡 **Vilões novos sugeridos pelo Claude** (para as histórias favoritas, nome é destino):
+| Nome | Quem é | Arco |
+|---|---|---|
+| **Dona Severina** | A sogra que não aceita o casamento ("severa") | "O bolo da noiva" |
+| **Dalila** | A parente falsa e interesseira ("a traidora" de Sansão e Dalila) | "Quem postou a foto da Vó?" e "O testamento da Vó" |
+| **Seu Lucrécio** | O presidente da associação de moradores que cobra "taxa" de tudo ("lucro") | "A taxa do benefício" |

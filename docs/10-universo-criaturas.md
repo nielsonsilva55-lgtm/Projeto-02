@@ -181,11 +181,18 @@ Cada um dos mais velhos sabe **um pedaço** do segredo:
 
 🟡 **Regra proposta (Claude):** os moradores **não sabem** que a ponta vermelha entrega a mentira. Só quem assiste (os atentos) e a Fortunata sabem. Isso dá poder à vilã e vira ironia dramática para o público.
 
-🟡 **Pistas da Fortunata (Claude):**
+✅ **Pistas da Fortunata** (propostas pelo Claude, aprovadas pelo dono em 13/12/2026):
 | # | Pista | Como aparece |
 |---|---|---|
 | 8 | **Olha para as orelhas dos outros** | Quando alguém fala com ela, ela dá uma olhadinha rápida para a orelha da pessoa |
 | 9 | **Uma janela acesa depois do Fechamento** | Na vila apagada das 22h, só uma janela da mansão continua acesa (entra na imagem do Fechamento) |
 | 10 | **O anel vermelho** | Ninguém sabe de onde veio (no arco "O anel da patroa", a origem fica sem resposta) |
 
-💡 Ideia ousada, para muito depois (dono decide): debaixo do coque **não há orelhas**. A Fortunata seria alguém de fora, disfarçada na vila.
+~~Ideia ousada: debaixo do coque da Fortunata não há orelhas~~ → ❌ o dono mostrou que não faz sentido: se ela fosse de fora com orelhas falsas, as falsas não ficariam vermelhas e ela **não precisaria amarrar**.
+
+## ✅ O infiltrado de orelhas falsas (ideia do dono, 13/12/2026)
+- O "sem orelhas de verdade" vai para **outro personagem de dentro da vila**: alguém que **parece o mocinho**, muito bom, mas no fundo quer enganar.
+- **Sem pistas:** o público aprende a gostar dele, e no fim, BUUM, surpresa.
+- 🟡 Leitura do Claude: as orelhas falsas dele **nunca ficam vermelhas**, então ele parece **o mais honesto da vila**. Quem conhece a regra da ponta vermelha confia ainda mais nele. Na revelação: "nunca ficou vermelha... porque era falsa".
+- 🟡 Quem: (a) **Bento**, o mocinho bonzinho, rival do Romeu no coração da Vitória (o público torce por ele, e o golpe dói mais); ou (b) um personagem novo, chegando no meio da temporada (sugestão de nome: **Cândido**). Dono decide.
+- Coincidência boa: as orelhas do Bento são as únicas que a IA insistiu em fazer diferentes (saindo do alto da cabeça). Se for ele, o "erro" vira detalhe da história.
