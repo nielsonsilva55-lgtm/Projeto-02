@@ -146,7 +146,7 @@ Fichas v3 em `elenco/<nome>/ficha_mestre_v3.png` (a Graça v3 não chegou).
 | Dona Fortunata | `elenco/dona-fortunata/ficha_mestre_v3.png` |
 | Bento | `elenco/bento/ficha_mestre_v3.png` |
 | Vitória | `elenco/vitoria/ficha_mestre_v4.png` (✅ por enquanto; o dono pode rever no fim) |
-| Romeu | ⏳ pedido 09 pronto ("mais jovem e bonito"), mandar depois da Vitória |
+| Romeu | `elenco/romeu/ficha_mestre_v4.png` |
 | Graça | ⏳ falta o nariz humanizado |
 
 ## Vitória v4 (pedido 08): resultado (13/12/2026)
@@ -156,4 +156,5 @@ Dono decide: fica assim, ou refaz numa **conversa nova** do Muse (`docs/pedidos-
 ✅ **Vitória v4 aprovada por enquanto** (dono, 13/12/2026): "já tá há muito tempo alterando", pode rever quando acabar tudo. Pedido 08b não será mandado.
 
 ## Romeu v4 (pedido 09): resultado (13/12/2026)
-`elenco/romeu/ficha_mestre_v4.png` (1 versão). ✅ Orelhas grandes saindo das laterais, brilhando de gel; mais jovem, sem rugas; azul-petróleo; olhar de conquistador e sorriso de canto; chinelo sem meia. 🟡 Nariz coberto de pelo e com narinas (humanizado), mas mais batatudo do que "reto de galã". Leitura do Claude: dá para aprovar. Aguardando o dono.
+`elenco/romeu/ficha_mestre_v4.png` (1 versão). ✅ Orelhas grandes saindo das laterais, brilhando de gel; mais jovem, sem rugas; azul-petróleo; olhar de conquistador e sorriso de canto; chinelo sem meia. 🟡 Nariz coberto de pelo e com narinas (humanizado), mas mais batatudo do que "reto de galã". Leitura do Claude: dá para aprovar.
+✅ **Aprovado pelo dono (13/12/2026), com o nariz assim.**
