@@ -55,5 +55,17 @@ Não compre, não assine e não ative nenhum plano pago.
 - **Fidelidade:** a ficha e a cena mostram a mesma personagem?
 - **Futuro:** qual você imagina num elenco de 10 personagens e 30 episódios?
 
-## Resultado
-_(preencher quando as imagens chegarem)_
+## Resultado (13/12/2026), leitura do Claude; a decisão é do dono
+Imagens em `docs/testes/teste-peles/`.
+
+| | Humana | Coxinha | Rosa |
+|---|---|---|---|
+| Ficha → cena (mesma personagem) | ✅ excelente | ✅ boa | ✅ boa |
+| Parece adulta | ✅ agora sim | ✅ | ✅ |
+| Choque no close | ✅ muito forte | ✅ forte | ✅ forte |
+| Problema | chinelo virou slide (detalhe) | rosto humano **emoldurado** pela massa: parece **fantasia/capuz**, não personagem | idem: rosto humano dentro da flor; bandana foi para o pescoço |
+
+**Achado principal:** nas duas peles não humanas, o Muse fez uma "pessoa fantasiada", e não um personagem feito do material. Antes de julgar a ideia não humana, vale testar o rosto **desenhado na própria massa/pétala** (o Muse se ofereceu).
+
+**Respostas do Muse:** gerador interno do Muse (Meta), sem nome público; plano grátis com limite semanal (3% usado, renova 18/12 às 23:33); anima imagem em clipe vertical de ~10 s e faz voz em português, dentro do plano (a consistência em vídeo ainda precisa de teste).
+
