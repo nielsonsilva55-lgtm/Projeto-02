@@ -92,3 +92,19 @@ Fichas v1 em `elenco/romeu`, `elenco/bento`, `elenco/dona-fortunata`, `elenco/gr
 ✅ **Dono aprovou corrigir a Vitória também** (13/12/2026), mantendo lilás, mecha prateada, bandana e rosto bonito.
 **Corrigir 8 de 9:** Vitória, Bárbara, Romeu, Seu Justino, Dona Zuzu, Bento, Dona Fortunata, Graça. Fica só a **Dona Cida**, que vira a referência de anatomia.
 Pedido: `docs/pedidos-muse/04-correcao-anatomia.md` (leva 1 = elenco do Arco 1; leva 2 = restante).
+
+## Correção de anatomia v2: resultado (13/12/2026)
+Fichas v2 em `elenco/<nome>/ficha_mestre_v2.png`. A correção (pedido 04) acabou com o coelho em 5 de 8.
+| Personagem | v2 | Leitura do Claude |
+|---|---|---|
+| **Seu Justino** | ✅ ótimo | Virou outro personagem: velho rabugento de fantoche, careca, orelhas abertas com o pedaço faltando, lápis, chaveiro e caderninho "ALUGUÉIS". Nada de coelho |
+| **Graça** | ✅ ótimo | Rosto certo, roupa nova (lenço verde, avental azul) já não se confunde com a Vitória |
+| **Dona Zuzu** | ✅ bom | Orelhas laterais, uma virada para a frente; bobes e chiclete mantidos |
+| **Bárbara** | 🟡 boa | Orelhas laterais em "V", rosto sem coelho, cara de vilã. Atenção: a silhueta de orelha lembra um pouco os Gremlins |
+| **Romeu** | 🟡 quase | Anatomia certa, mas ficou mais engraçado que galã; azul + orelhonas lembra um pouco o Stitch. Ajustar: orelhas com gel para trás, azul-petróleo |
+| **Vitória** | ❌ refazer | **Dois pares de orelhas** (orelhinhas com brinco + compridas) e **cara de criança** |
+| **Bento** | ❌ refazer | Ainda coelho e ainda com cara de menino |
+| **Dona Fortunata** | ❌ refazer | Ainda coelho; orelhas caídas além do coque |
+**Observação:** os 2 que continuaram coelho são os de **pelo branco/creme**: pelo claro + orelha comprida é o "coelho" da IA. Plano B se o Bento falhar de novo: mudar a cor dele.
+**Estilo:** a v2 puxou para **fantoche de cinema** (tipo Muppets), mais adulto e mais único. Decisão do dono pendente.
+Pedido seguinte: `docs/pedidos-muse/05-correcao-v3.md`.

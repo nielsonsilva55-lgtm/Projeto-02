@@ -60,3 +60,10 @@ Novelinhas/
 - Se passar de 4 imagens, o pedido manda o Muse fazer 4 e depois o restante (ele já fez assim antes).
 - Referências que já estão na pasta do notebook: o pedido manda o Muse **abrir pelo caminho**, sem o dono anexar.
 - **Sem a frase "não compre / não assine plano"**: o dono confirmou que o Muse não faz isso.
+
+## Lições das fichas do elenco (13/12/2026)
+- "Orelhas grandes e compridas" faz a IA desenhar **coelho**. Descrever a anatomia (orelhas nas laterais, nariz de bolinha, boca larga, sem bigodes) e **proibir a palavra** no prompt resolveu 5 de 8.
+- **Pelo branco ou creme + orelha comprida** é o caso mais difícil (ainda vira coelho).
+- A palavra "fantoche" puxa o estilo para **Muppets**: mais adulto e expressivo.
+- Melhor referência é **um personagem já aprovado** ("mesma anatomia do Seu Justino v2").
+- Conferir sempre: a IA pode criar **dois pares de orelhas** (orelha humana + orelha comprida).
