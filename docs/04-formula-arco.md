@@ -87,3 +87,9 @@ Mudar **uma coisa por vez** e comparar estes números de cada plataforma:
 | Duração da parte | ~65 s | ~85 s |
 | Tom do arco | drama com humor | suspense "quem foi?" |
 | Karma | cômico (vergonha) | mais dramático (perda) |
+
+
+## ✅ Camadas de cada arco (ideia do dono, 13/12/2026)
+1. **Trama A, óbvia:** o público sabe a verdade desde o início → indignação e vontade de ver o desfecho.
+2. **Trama B, discreta:** uma mentirinha de outro personagem, com o mesmo sinal da orelha, revelada só no fim → "eu não percebi!".
+3. **Karma com ação**, com o som do karma e, se possível, um ditado ao pé da letra.

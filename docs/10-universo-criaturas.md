@@ -34,3 +34,31 @@ Toda sacada precisa:
 - ⚠️ **Seu Pururuca ficou parecido demais com o Lorax** (pelo laranja, bigodão grisalho, sobrancelha grossa, cara emburrada). Risco de direitos autorais e de comentários "é o Lorax". Mudar: cor do pelo, formato do bigode; manter a careca com "pururuca" no topo.
 - ⚠️ A Kátia ficou com corpo baixinho e rosto de criança: reforçar os sinais de adulta (como na coelhinha V2).
 - ✅ As 4 criaturas combinam entre si (mesmo estilo de pelúcia): bom sinal para o elenco.
+
+## ✅ Decisões e ideias do dono (13/12/2026)
+- **Sacada A aprovada: "o pelo não mente"**, de forma **sutil**.
+- **As histórias não escondem a verdade principal:** o público sabe desde o início quem mentiu (ironia dramática → **indignação**: "eu sei que ela tá mentindo, quero ver como vão descobrir").
+- **Trama B escondida:** junto com a história óbvia, uma **mentirinha discreta** de outro personagem, com o mesmo sinal. Só é revelada no fim → "caramba, ele também deu o sinal e eu não percebi!". É assim que o público aprende o sinal sozinho.
+- **Karma com ação** no desfecho, com impacto.
+- **Regras do mundo aprovadas para desenvolver:** as criaturas **não podem se molhar**; **no fim do dia o mundo "fecha"**.
+- **Mundo fixo**, não só personagens fixos: cada personagem novo chega aos poucos e ganha um arco. A **mocinha** é a principal na 1ª temporada, mas pode **sair de cena** depois.
+- **A marca é o mundo** (como os Smurfs: o personagem não se chama Smurf, o mundo é que é Smurf). Falta o **nome da espécie**.
+- **Fases:** começo mais simples, para engajar e viralizar rápido; depois a estrutura cresce até virar uma série de verdade.
+
+## 🟡 Bíblia do mundo v1 (sugestões do Claude para aprovar)
+| Regra | Como funciona no mundo | Para que serve na história |
+|---|---|---|
+| **A orelha não mente** ✅ | Quando alguém mente, a ponta das orelhas fica levemente vermelha por um instante | Trama A (o público vê) e trama B (o público não percebe) |
+| **Água** | Molhou, o pelo murcha e fica ralo: a criatura fica "pelada", morrendo de vergonha. Ninguém sai sem guarda-chuva; banho é **de talco** | Humor do dia a dia e **karma público** (o vilão encharcado na frente de todos) |
+| **O Fechamento** | Todo dia, às 22h, o céu "fecha" e tudo apaga. Todo mundo precisa estar em casa. No fim do bairro existe **o Muro**, e ninguém sabe o que tem do outro lado | Prazo dramático ("ela tem até o Fechamento para…") e **mistério de temporada** |
+| **O som do karma** | Quando o vilão leva o troco, toca sempre o mesmo som (piado do passarinho, se a sacada B entrar, ou um sino) | Vira assinatura do canal |
+| **Ditado ao pé da letra** | O karma de cada arco é um ditado popular acontecendo de verdade | O público aposta no ditado |
+
+## 🟡 Nome da espécie (= nome do mundo e da marca)
+| Nome | A sacada | Atenção |
+|---|---|---|
+| **Orelhudos** | Parece só um apelido fofo; depois o público entende: **é na orelha que eles não conseguem mentir** | "Orelhudo" pode soar como brincadeira de escola |
+| **Zunzuns** | Zum-zum-zum = boato; o mundo vive de fofoca | Som fofo, fácil de lembrar |
+| **Pelúcios** | De pelúcia; simples e fácil de virar marca | Sem camada escondida |
+| **Fuxicos** | Fuxico = fofoca, e também o artesanato de tecido (combina com pelúcia) | Já existe o site de fofoca "O Fuxico" (atrapalha a busca) |
+Disponibilidade do @ e da busca: conferir no passo 7.
