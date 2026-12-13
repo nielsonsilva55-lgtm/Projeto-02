@@ -1,5 +1,7 @@
 # 📦 Pedido ao Muse 07: Vitória, Bento e Romeu do zero
 
+> ⚠️ Não mandado: o dono decidiu fazer um personagem por vez. Bento fica na v3. Vitória → pedido 08.
+
 > 13/12/2026. Descoberta: quando anexamos a ficha antiga e pedimos "mantenha", o Muse **edita** a imagem (Vitória v3 mudou só 1,2% dos pixels, Bento 0,7%). Serve para ajuste pequeno (nariz), não para mudar orelha, idade ou rosto.
 > Solução: estes 3 são feitos **do zero**, sem anexar a ficha antiga deles. O Muse usa os aprovados da pasta como modelo da espécie.
 > Vitória em **2 opções** (protagonista; aproveita a 4ª vaga). Bento muda de cor: creme virou coelho 3 vezes (🟡 caramelo é sugestão do Claude).

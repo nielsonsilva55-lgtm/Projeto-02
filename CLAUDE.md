@@ -3,7 +3,7 @@
 ## Regras do dono do projeto
 - **Gastos sempre visíveis:** toda vez que usar um serviço pago (Runpod, Gemini, OpenAI…), informe na resposta quanto custou aquela etapa, o total do episódio e o saldo estimado da conta. Registre cada gasto em `docs/custos.md`.
   - Quando nada pago for usado (ex.: Muse, trabalho só de texto), **não** escreva linha de custo na resposta: o dono já sabe que é zero.
-- Pedidos ao Muse: **sem** a frase "não compre / não assine plano" (o dono confirmou que o Muse não faz isso). Identifique cada personagem pela cor e mande tudo num pedido só (ver `docs/08-biblia-visual.md`).
+- Pedidos ao Muse: **sem** a frase "não compre / não assine plano" (o dono confirmou que o Muse não faz isso). **Um personagem por pedido** (dono, 13/12: pedidos com vários vieram com muitos erros); nada de anexo quando o Muse puder abrir da pasta (ver `docs/08-biblia-visual.md`).
 - O usuário fala português (Brasil) e costuma mandar mensagens por áudio: "HomePod" quase sempre quer dizer **Runpod**.
 - Nunca peça chaves no chat: use o formulário seguro de credenciais.
 

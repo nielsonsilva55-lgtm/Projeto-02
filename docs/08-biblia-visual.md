@@ -56,8 +56,8 @@ Novelinhas/
 - 13/12/2026: teste 1 do Muse (Tati ficha + cozinha) **aprovado pelo dono como teste de qualidade**. Os personagens ainda não estão definidos (a pele está em aberto).
 
 ## ✅ Como escrever os pedidos ao Muse (preferência do dono, 13/12/2026)
-- **Um pedido só, com todos os anexos de uma vez.** O dono não precisa saber quem é quem: o pedido identifica cada personagem **pela cor e por um detalhe** ("Bárbara = a marrom de oncinha").
-- Se passar de 4 imagens, o pedido manda o Muse fazer 4 e depois o restante (ele já fez assim antes).
+- ~~Um pedido só, com todos de uma vez~~ → ✅ **UM PERSONAGEM POR PEDIDO** (dono, 13/12/2026): com vários personagens juntos, vieram muitos erros e o dono teve de corrigir imagem por imagem. Um por vez, o Muse presta mais atenção.
+- Quando houver anexo, identificar pela cor e por um detalhe ("Bárbara = a marrom de oncinha").
 - Referências que já estão na pasta do notebook: o pedido manda o Muse **abrir pelo caminho**, sem o dono anexar.
 - **Sem a frase "não compre / não assine plano"**: o dono confirmou que o Muse não faz isso.
 

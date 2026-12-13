@@ -127,3 +127,10 @@ Fichas v3 em `elenco/<nome>/ficha_mestre_v3.png` (a Graça v3 não chegou).
 | **Bento** | ❌ | Só o nariz mudou (0,7%): continua coelho e menino |
 | **Romeu** | ❌ | Refeito (36%), mas perdeu as orelhas grandes (ficaram pequenas e pontudas), rosto humano realista e mais velho. Sem orelha grande, a trama B dele (a ponta vermelha na mentira) não funciona |
 **Descoberta:** com a ficha antiga anexada, o Muse **edita** a imagem (muda só detalhes). Para mudanças grandes, fazer **do zero**. Pedido: `docs/pedidos-muse/07-do-zero.md`.
+
+## Decisões do dono sobre a v3 (13/12/2026)
+- ✅ **Dona Fortunata: fica a v3** (`elenco/dona-fortunata/ficha_mestre_v3.png`).
+- ✅ **Bento: fica a v3** (`elenco/bento/ficha_mestre_v3.png`). Personagem de passagem, não vai ter muita história.
+- ❌ **Romeu:** o dono não gostou e quer mudar. Antes do pedido, perguntar como ele imagina.
+- ✅ **Um personagem por pedido** daqui para frente. Fila: Vitória (pedido 08) → Romeu → Graça (nariz).
+- Os "2 pares de orelhas" da Vitória são **erro da IA** (orelhinhas com brinco), não história: só a patroa esconde as orelhas.
