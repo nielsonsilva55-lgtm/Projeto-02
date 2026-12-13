@@ -62,3 +62,15 @@ Toda sacada precisa:
 | **Pelúcios** | De pelúcia; simples e fácil de virar marca | Sem camada escondida |
 | **Fuxicos** | Fuxico = fofoca, e também o artesanato de tecido (combina com pelúcia) | Já existe o site de fofoca "O Fuxico" (atrapalha a busca) |
 Disponibilidade do @ e da busca: conferir no passo 7.
+
+## 🟡 Nome da espécie v2 (13/12/2026)
+Dono: o nome da espécie e do mundo **não precisa de easter egg**; pode ser um pouco óbvio, mas criativo (nada de "peludinhos"). Gostou de **Orelhudos**; achou a explicação de Zunzuns fraca.
+| Nome | Por quê |
+|---|---|
+| Orelhudos | As orelhonas são a marca visual deles, e é nelas que aparece a mentira |
+| Zunzuns | Zum-zum-zum de fofoca (explicação fraca, segundo o dono) |
+| Cafunés | Palavra bem brasileira de carinho, combina com pelo; contraste fofo × treta |
+| Fuzuês | Fuzuê = confusão; o nome já promete o conteúdo. "Vila do Fuzuê" |
+| Xodós | Xodó = queridinho; carinhoso e fácil de virar marca |
+| Tufos | Todos têm um tufo de pelo no alto da cabeça; curto e visual |
+| Bulhufas | Gíria ("não entendi bulhufas"); som engraçado, soa como espécie inventada |
