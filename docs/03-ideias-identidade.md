@@ -52,4 +52,10 @@ Objeto ou bicho falante pode parecer **conteúdo infantil**, que foi a polêmica
 - Está desenvolvendo a parte gráfica (identidade visual) e vai trazer depois.
 - Quer modelar o que funciona, mas com identidade e ideias próprias; vai trazer cenários e histórias.
 - **13/12/2026: quer o visual no padrão dos filmes da Illumination, como _O Lorax_** (cores saturadas, formas arredondadas, caricatura elástica, pelúcia), "tudo igual, mas sem copiar os personagens". Quer testar **humano** e **criatura não humana original** (um bichinho como o Lorax, mas próprio).
+- **13/12/2026: referências que o dono assiste** (`docs/referencias/`): perfis **Novelando** (pai abacaxi bravo com o filho gamer bagunceiro) e **StoryFruta** (assalto com arma na chuva). O que eles têm em comum:
+  - **cabeça de fruta com o rosto esculpido na própria casca** (não é rosto humano emoldurado) + **corpo humano adulto**, comprido e magro ou forte, com roupa comum de adulto;
+  - **temas de adulto** (briga de família, bagunça, crime), cenários realistas, luz de cinema, chuva e noite;
+  - legenda branca grossa com a palavra-chave colorida; selo "Contém mídia gerada por IA";
+  - o dono não vê isso como infantil, e concorda que a história adulta afasta as crianças.
+  - **Visão do dono:** a qualidade gráfica do Lorax (efeitos, textura, criaturas, humanos compridos) + a base de personagens das novelinhas.
 - _(espaço para novas ideias)_
