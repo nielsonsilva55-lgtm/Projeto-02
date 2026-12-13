@@ -59,3 +59,15 @@
 1. **Testar de graça primeiro:** gerar 2 ou 3 cenas do "Pix errado" com o Nano Banana do app Gemini e animar com os créditos grátis do Kling ou do Hailuo.
 2. Se a qualidade agradar, **assinar o Google AI Pro (Flow)** como ferramenta principal, porque cobre imagem, animação e voz.
 3. A Runpod fica como reserva, para o que as assinaturas não fizerem bem (ex.: lip sync com a nossa voz fixa).
+
+## Automação pelo navegador (Claude operando o Gemini e o Kling)
+É possível o Claude operar o navegador do notebook do dono: colar prompts, anexar as fichas, gerar e baixar, sem o dono fazer um por um.
+- **Como:** com o **app Claude para desktop** (Windows/Mac) no notebook, que tem navegador próprio e controle do computador, e/ou com a extensão **Claude in Chrome**, que age no Chrome já logado no Gemini e no Kling. Para esta conversa usar o notebook: no app, **Settings → Claude Code → Remote Control**, adicionar uma pasta (ex.: "Novelinhas"). Outra opção é trabalhar direto numa sessão aberta no notebook.
+- **Requisitos:** notebook ligado e com o app aberto; o dono faz o login nos sites (o Claude não digita senha) e autoriza cada site na primeira vez.
+- **Limites:**
+  - não é mais rápido que uma pessoa, só tira o trabalho manual;
+  - os limites grátis continuam valendo;
+  - captcha ou verificação podem exigir o dono;
+  - alguns sites limitam uso automatizado, então usar com moderação para não arriscar a conta.
+- **Bônus:** os arquivos baixados ficam na pasta do notebook, e o Claude monta o vídeo direto, sem anexar nada.
+- **Status:** ainda não configurado (nenhuma pasta conectada em 13/12/2026).
