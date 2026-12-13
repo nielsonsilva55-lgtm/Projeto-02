@@ -30,3 +30,5 @@
 - Pedido 14: casa da Vitória, cozinha e sala (`docs/pedidos-muse/14-casa-vitoria.md`). Os 3 horários da vista geral ficam para depois da conversa sobre a mitologia.
 - Casa da Vitória (13/12): `cenarios/casa-vitoria/cozinha_v1.png` e `sala_v1.png`. Tudo que foi pedido veio (azulejo, geladeira com ímãs, filtro de barro, panela de pressão; sofá de crochê, TV, espada-de-são-jorge, mesinha de manicure, guarda-chuva e pote de talco). Leitura do Claude: aprovar. Detalhe pequeno: o piso muda de um cômodo para o outro (normal em casa brasileira).
 - Pedido 15: a rua e o portão da Bárbara (`docs/pedidos-muse/15-rua-barbara.md`).
+- Rua e portão (13/12): `cenarios/rua-barbara/rua_v1.png` ✅ (casa verde-água da Vitória com latas de tinta, casa exibida da Bárbara com leões, cortinas entreabertas) e `portao_barbara_v1.png` (lindo, mas é um portão de palácio de outra casa: não bate com a rua). A casa da Bárbara veio rosa com toldo listrado, igual ao salão da Zuzu.
+- Pedido 16: casa da Bárbara amarelo-ouro com toldo de oncinha + portão novo a partir da rua (`docs/pedidos-muse/16-rua-barbara-ajuste.md`).
