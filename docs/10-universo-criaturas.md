@@ -194,5 +194,4 @@ Cada um dos mais velhos sabe **um pedaço** do segredo:
 - O "sem orelhas de verdade" vai para **outro personagem de dentro da vila**: alguém que **parece o mocinho**, muito bom, mas no fundo quer enganar.
 - **Sem pistas:** o público aprende a gostar dele, e no fim, BUUM, surpresa.
 - 🟡 Leitura do Claude: as orelhas falsas dele **nunca ficam vermelhas**, então ele parece **o mais honesto da vila**. Quem conhece a regra da ponta vermelha confia ainda mais nele. Na revelação: "nunca ficou vermelha... porque era falsa".
-- 🟡 Quem: (a) **Bento**, o mocinho bonzinho, rival do Romeu no coração da Vitória (o público torce por ele, e o golpe dói mais); ou (b) um personagem novo, chegando no meio da temporada (sugestão de nome: **Cândido**). Dono decide.
-- Coincidência boa: as orelhas do Bento são as únicas que a IA insistiu em fazer diferentes (saindo do alto da cabeça). Se for ele, o "erro" vira detalhe da história.
+- ✅ Quem (dono, 13/12): **um personagem novo, com aparência de criança fofinha** (o disfarce); por dentro, uma criatura horrorosa e má de fora da Redoma. Não é o Bento (o bobão enganado) nem o Romeu (vilão explícito). Detalhes em `docs/09-elenco.md`.

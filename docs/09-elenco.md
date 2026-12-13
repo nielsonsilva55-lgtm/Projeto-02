@@ -170,9 +170,16 @@ Dono decide: fica assim, ou refaz numa **conversa nova** do Muse (`docs/pedidos-
 | **Dona Zuzu** | Meio vilã: a fofoqueira que espalha tudo | Em quase todos os arcos |
 | Seu Justino | **Não é vilão** (dono): rabugento, mas justo | — |
 
-🟡 **Vilões novos sugeridos pelo Claude** (para as histórias favoritas, nome é destino):
+✅ **Vilões novos** (sugeridos pelo Claude, **aprovados pelo dono em 13/12/2026**; fichas visuais a fazer):
 | Nome | Quem é | Arco |
 |---|---|---|
 | **Dona Severina** | A sogra que não aceita o casamento ("severa") | "O bolo da noiva" |
 | **Dalila** | A parente falsa e interesseira ("a traidora" de Sansão e Dalila) | "Quem postou a foto da Vó?" e "O testamento da Vó" |
 | **Seu Lucrécio** | O presidente da associação de moradores que cobra "taxa" de tudo ("lucro") | "A taxa do benefício" |
+
+## Papéis definidos pelo dono (13/12/2026)
+- **Bento:** o **bobão**, leigo e fácil de enganar. Sofre injustiças (bom alvo para arcos de injustiça).
+- **Romeu:** a maldade dele é **explícita**: o público sabe e fica torcendo para a Vitória descobrir.
+- **O infiltrado:** **personagem novo** (não é nenhum dos atuais). Tem **aparência de criança**, fofinho: esse é o disfarce. Por dentro é uma criatura horrorosa e má, de fora da Redoma. Sem pistas: o público gosta dele, e no fim, BUUM.
+  - 🟡 Sugestões do Claude: nome **Cândido**, chamado de **"Candinho"** pela vila; as orelhas falsas nunca ficam vermelhas, então ele parece o mais sincero de todos; ele vive grudado na casa da Vitória (perto da esperança), ajudando a Dona Cida.
+  - ⚠️ Cuidado de plataforma: um só personagem com cara de criança não muda a classificação, mas ele não deve virar o centro dos vídeos.
