@@ -76,3 +76,22 @@ Com isso eu monto um teste de ~15 s, com legenda, a notificação do Pix na tela
 
 ## Anotações do teste
 - _(o que deu certo e o que deu errado: preencher depois)_
+
+---
+
+## 🧪 Teste do Muse (gerador de imagens próprio): 13/12/2026
+Prompt enviado ao Muse para testar se ele mesmo gera imagens na qualidade desejada: **1 ficha (Tati) + 1 cena usando a ficha**. O que se testa: qualidade, estilo 3D e se o rosto se mantém. O texto exato está na conversa; resumo:
+1. Imagem 1: ficha da Tati (prompt 1 acima).
+2. Imagem 2: cena A (prompt 4 acima), usando a imagem 1 como referência do rosto.
+3. Salvar como `tati_ficha.png` e `cena_A.png` em `Documentos/Novelinhas/teste-muse`.
+4. Relatar: qual gerador usou, resolução, limites ou custo, se mantém o mesmo personagem em dezenas de imagens e se as imagens podem ser usadas comercialmente (canal monetizado).
+
+**Como avaliar:**
+- o rosto, o cabelo e a roupa são iguais nas duas imagens?
+- o estilo 3D está parecido com o do piloto?
+- a imagem está na vertical?
+- as mãos e os dedos estão normais?
+- saiu sem texto nem marca d'água?
+- o cenário parece brasileiro?
+
+**Resultado:** _(preencher)_
