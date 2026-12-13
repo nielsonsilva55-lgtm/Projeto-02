@@ -2,7 +2,7 @@
 
 > 🟡 **Ideias sugeridas, aguardando o dono marcar as favoritas e trazer as dele.**
 > Formato: arco de 3 partes (injustiça → descoberta → karma), gancho "começar pelo fim", gatilhos **injustiça + ironia dramática + karma**, drama com humor.
-> Papéis provisórios (o elenco real vem no Passo 9): **Mocinha** (protagonista), **Vó** (a cômica que descobre tudo), **Vilã da vez**.
+> Papéis provisórios (o elenco real vem no Passo 9): **Mocinha** (protagonista), **Vó** (a cômica que descobre tudo; **é só um papel provisório**, sugerido pelo Claude, para a função "quem descobre a verdade + alívio cômico". Pode virar outro personagem), **Vilã da vez**.
 > 🔎 = arco de suspense "quem foi?" · 🏠 = no bairro · ✈️ = elenco fora do bairro
 
 ---
