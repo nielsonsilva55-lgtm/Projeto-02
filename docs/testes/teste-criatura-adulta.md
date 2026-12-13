@@ -30,5 +30,15 @@ criatura_v1_ficha.png, criatura_v1_cena.png, criatura_v2_ficha.png, criatura_v2_
 Não compre, não assine e não ative nenhum plano pago.
 ```
 
-## Resultado
-_(preencher quando as imagens chegarem)_
+## Resultado (13/12/2026), leitura do Claude; a decisão é do dono
+Imagens em `docs/testes/teste-estilo/criatura_v1_*` e `criatura_v2_*`.
+
+| | Original | V1 (leve) | V2 (forte) |
+|---|---|---|---|
+| Parece adulta | ❌ bebê | 🟡 jovem adulta, ainda bem fofa | ✅ claramente adulta |
+| Mesma personagem | — | ✅ | ✅ (cachos, bandana, orelhas, cauda) |
+| Sinais de adulta | — | brincos, relógio, unhas | brincos, relógio, unhas, olhos menores com pálpebra, batom, pescoço longo |
+| Cozinha brasileira | ⚠️ | ✅ azulejo, crochê, filtro de barro, garrafa térmica, panela de pressão | ✅ crochê, garrafa térmica, panela de pressão, azulejo gasto |
+
+**Leitura:** V2 resolve o risco de "conteúdo infantil" sem perder o charme; V1 é o meio-termo. Sugestão: V2 como base (ou um meio-termo V1/V2, se o dono achar a V2 séria demais).
+
