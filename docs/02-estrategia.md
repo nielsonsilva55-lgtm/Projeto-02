@@ -10,3 +10,7 @@
 | 6 | Tom | ✅ **Drama com humor como base** (estilo A Grande Família / novelas das frutas) **+ arcos de suspense "quem foi?" de vez em quando** | **A trama é séria, o humor fica nos personagens:** a injustiça é de verdade, e o humor vem de reações, bordões e de um personagem cômico fixo (ex.: a vó). O karma do final pode ser **cômico** (a vilã passa vergonha), em vez de cruel: mais compartilhável e seguro para anunciantes. Nos arcos de suspense, pistas na parte 1 e revelação na parte 3 fazem o público palpitar nos comentários sem a gente pedir. **As vozes precisam ser expressivas** (timing de piada): isso pesa na escolha de voz do Passo 11. |
 | 7 | Fórmula e gatilhos | _pendente_ | |
 | 8 | Rotina e orçamento | _pendente_ | |
+
+
+## ✅ Pele / universo (13/12/2026)
+**Padaria:** personagens híbridos (cabeça de salgado com rosto esculpido no material + corpo humano adulto), qualidade de cinema padrão Illumination. Decidido pelo dono.

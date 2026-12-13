@@ -23,7 +23,7 @@
 | 2 | **Plataformas** | YouTube, TikTok, Instagram/Facebook, Kwai | ✅ Todas |
 | 3 | **Público** | Mulheres 25–55 · jovens · religioso · amplo | ✅ Amplo |
 | 4 | **Nicho / formato** | A) Novela de bairro · B) O Disfarce (karma) · C) Novelão diário · D) Bichos | ✅ **Elenco fixo + histórias soltas em arcos de 3 partes.** Base inicial no bairro (🟡 provisória), expansível para outros lugares |
-| 5 | **Universo / "pele"** | Humanos estilizados · objetos/bichos personificados (Padaria, Quintal da Vó, Festa, Casa, Caramelos) · estilo próprio (crochê, massinha) | 🟡 ✅ **estilo de referência: padrão Illumination/"O Lorax"** (pedido do dono) · universo (humanos, criaturas ou misto) ⬜ · **dono quer estilo "tipo Lorax" (Illumination), sem copiar personagens; testar humano e criatura original** (`docs/testes/teste-estilo-lorax.md`) · dono gostou da criatura lilás (V2 adulta), mas **só como teste: a Tati e o elenco ainda não foram definidos** (`docs/testes/teste-criatura-adulta.md`) · **teste das 3 peles feito (humana forte; coxinha e rosa saíram como "fantasia")** (`docs/testes/teste-3-peles.md`) · ideias em `docs/03-ideias-identidade.md` |
+| 5 | **Universo / "pele"** | Humanos · criaturas · objetos/comida personificados | ✅ **Padaria (13/12/2026)**: personagens **híbridos**, com cabeça de salgado/quitute e **rosto esculpido no próprio material** + **corpo humano adulto** (comprido, roupa comum), acabamento de cinema padrão Illumination/"O Lorax". Referências: novelinhas de frutas (`docs/referencias/`). Histórico dos testes em `docs/testes/` · onde vivem (bairro normal ou padaria) ⬜ |
 | 6 | **Tom das histórias** | Drama puro · drama com humor · suspense ("quem foi?") · mistura | ✅ **Drama com humor como base + arcos de suspense de vez em quando** |
 
 ## Fase 2: Identidade (a "cara" do canal)
@@ -71,8 +71,8 @@
 
 ### 👉 Plano até a construção (combinado em 13/12/2026)
 O Muse está aprovado (imagem, animação e voz). Agora a estrutura é terminada **antes** de mandar o Muse produzir:
-1. **Passo 5: universo** (humanos, criaturas ou misto) ← agora
-2. **Passo 9: elenco fixo** (quem é cada um, visual, figurino, personalidade)
+1. ~~Passo 5: universo~~ ✅ Padaria
+2. **Passo 9: elenco fixo** ← agora (quem é cada um, visual, figurino, personalidade)
 3. **Passo 10: cenários fixos**
 4. **Passo 11: vozes** (uma voz oficial do Muse por personagem)
 5. **Passos 7 e 8: nome e identidade visual** (com a parte gráfica do dono)
