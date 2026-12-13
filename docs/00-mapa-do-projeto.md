@@ -31,7 +31,7 @@
 |---|---|---|---|
 | 7 | **Nome do canal e da série** | Nome curto, fácil de buscar, livre como @ nas 4 plataformas | ⬜ |
 | 8 | **Identidade visual** | Estilo de arte, cores, logo, vinheta de abertura, capa, fonte e cor da legenda | ⬜ (o dono está desenvolvendo a parte gráfica) |
-| 9 | **Elenco fixo** ("bíblia" dos personagens) | Nome, personalidade, visual, figurino fixo, voz, bordão de cada um. Cada um com ficha mestre, turnaround, expressões e poses em fundo neutro | ⬜ · método 🟡 em `docs/08-biblia-visual.md` (ideia do dono) |
+| 9 | **Elenco fixo** ("bíblia" dos personagens) | Nome, personalidade, visual, figurino fixo, voz, bordão de cada um. Cada um com ficha mestre, turnaround, expressões e poses em fundo neutro | 🟡 **nomes ✅** (Kátia Piry, Kibelly, Dona Fubá, Seu Pururuca, Esfirlei, Pasquale Ventura, Polvílio) · fichas mestre pedidas ao Muse (`docs/pedidos-muse/01-fichas-elenco.md`) · `docs/09-elenco.md` · método 🟡 em `docs/08-biblia-visual.md` (ideia do dono) |
 | 10 | **Cenários fixos** (o "mapa do bairro") | Ex.: casa da família, padaria, salão, feira, escola, igreja/praça, mansão do rico. Cada um com folha de cenário (vários ângulos) | ⬜ |
 | 11 | **Vozes e narração** | Só diálogo · narrador + diálogo. Provedor: Minimax (Runpod) · Gemini · outro. Teste de vozes antes | ⬜ (o dono não gostou da narração do piloto) |
 
